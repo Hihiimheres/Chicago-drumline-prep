@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Online drumline lessons over Zoom or FaceTime: snare, tenors, bass and cymbals from a coach with 3 years of marching experience. From $20. In-person lessons in Chicagoland coming soon.">
+  <meta name="description" content="Drumline portfolio: snare, tenors, bass and cymbals. Playing clips, progress and marching experience with the Alabama State and Florida A&amp;M bands.">
   <link rel="canonical" href="https://bostondrumming.com/">
   <meta name="theme-color" content="#100B0B">
   <!-- Bump on every update: open pages compare this with the published copy and refresh -->
-  <meta name="site-version" content="2026-11-20.1">
+  <meta name="site-version" content="2026-12-10.1">
   <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Boston Drumming Co. — Learn. Practice. Play.">
-  <meta property="og:description" content="Online snare, tenor, bass and cymbal lessons over Zoom or FaceTime. Book a session in under a minute.">
+  <meta property="og:description" content="Drumline portfolio: playing clips, progress and marching experience.">
   <meta property="og:url" content="https://bostondrumming.com/">
   <meta property="og:image" content="https://bostondrumming.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Drumline Lessons in Chicago | Boston Drumming Co.</title>
+  <title>Drumline Portfolio | Boston Drumming Co.</title>
   <!-- Business details for search engines (no street address: lessons are online or at the student's location) -->
   <script type="application/ld+json">
 {
@@ -110,7 +110,7 @@
     /* Buttons and highlights follow the colour theme */
     .accent-grad { background-image: linear-gradient(90deg, var(--c1), var(--c2)); }
     .btn-accent {
-      background-image: linear-gradient(90deg, var(--c1), var(--c2)); color: #fff;
+      background-image: linear-gradient(90deg, var(--c1), color-mix(in srgb, var(--c2) 60%, #000)); color: #fff;
       text-shadow: 0 1px 2px rgba(0, 0, 0, .25);
       box-shadow: 0 6px 22px -6px color-mix(in srgb, var(--c1) 60%, transparent);
       transition: filter .2s, opacity .2s, transform .15s;
@@ -212,9 +212,9 @@
   </style>
 
   <!-- Tailwind styles, built from this page. After changing classes in index.html, run: npm run build:css -->
-  <link rel="stylesheet" href="assets/site.css?v=2026-11-20.1">
+  <link rel="stylesheet" href="assets/site.css?v=2026-12-10.1">
 </head>
-<body class="min-h-screen w-full text-[#F5EFE6] font-sans-custom antialiased p-0 flex bg-[#050404]">
+<body class="min-h-screen w-full text-[#F5EFE6] font-sans-custom antialiased p-0 flex flex-col bg-[#050404]">
 
   <!-- Cancellation & refund policy (opened from the footer and the booking form) -->
   <dialog id="policyDialog" aria-labelledby="policyTitle" class="w-[calc(100%-2rem)] max-w-md p-0 rounded-3xl bg-[#140D0D] text-[#F5EFE6] border border-red-500/30 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm">
@@ -310,7 +310,7 @@
           <img src="brand/logo-mark-animated.svg" alt="Boston Drumming logo" width="48" height="48" class="w-12 h-12 shrink-0 drop-shadow-[0_4px_14px_rgba(239,68,68,0.35)]">
         </picture>
         <div>
-          <span class="text-[10px] uppercase tracking-[0.22em] text-red-400 font-semibold block">Boston Drumming Co.</span>
+          <span class="text-xs uppercase tracking-[0.22em] text-red-300 font-semibold block">Boston Drumming Co.</span>
           <span class="text-xs text-stone-300/90 font-light">Drumming, coaching, and fun.</span>
         </div>
       </div>
@@ -323,19 +323,18 @@
         </h1>
 
         <p class="text-sm sm:text-base text-stone-200/90 font-light leading-relaxed max-w-sm mb-4">
-          We learn together as one: I learn from you, and you from me. We’re a community.
+          Snare, tenors, bass and cymbals. Clips, progress and the work behind them.
         </p>
 
         <div id="about" class="max-w-md mb-5 p-4 rounded-2xl bg-black/35 border border-white/10 backdrop-blur-sm">
-          <h2 class="text-[10px] uppercase tracking-[0.2em] text-red-400 font-semibold">About me</h2>
-          <p class="mt-1.5 text-[13px] text-stone-200/90 font-light leading-relaxed">
-            I’ve been marching for 3 years, training with the bands at Alabama State University and Florida A&amp;M University and taking part in their band camps. I bring what I learned there to every lesson.
+          <h2 class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">About me</h2>
+          <p class="mt-1.5 text-sm text-stone-200/90 font-light leading-relaxed">
+            I’ve been marching for 3 years, training with the bands at Alabama State University and Florida A&amp;M University and taking part in their band camps. This page is my progress so far, in public.
           </p>
-          <ul class="mt-3 flex flex-wrap gap-1.5 text-[10px] font-medium">
+          <ul class="mt-3 flex flex-wrap gap-1.5 text-xs font-medium">
             <li class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-stone-200">3 years marching</li>
             <li class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-stone-200">Alabama State</li>
             <li class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-stone-200">Florida A&amp;M</li>
-            <li class="px-2.5 py-1 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-200">🗓 Weekends · Weekdays after 5 PM</li>
           </ul>
         </div>
 
@@ -344,25 +343,23 @@
           <div id="reviewsList" class="space-y-2"></div>
         </div>
 
-        <button type="button" id="exploreBtn" class="px-7 py-3 rounded-full btn-accent font-bold text-xs tracking-wide shadow-xl transition transform active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">
-          Explore my services
-        </button>
+        <a href="#clips" class="inline-block px-7 py-3.5 rounded-full btn-accent font-bold text-sm tracking-wide shadow-xl transition active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Watch the clips</a>
       </div>
 
-      <div class="pt-3 border-t border-red-500/15 hidden lg:flex flex-wrap items-center justify-between gap-2 text-[10px] text-stone-400">
+      <div class="pt-3 border-t border-red-500/15 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs text-stone-300">
         <span>✦ Snare / Tenors / Bass / Cymbals</span>
-        <span class="flex flex-wrap items-center gap-x-4 gap-y-1.5 [&>*]:whitespace-nowrap">
-          <a href="https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00" target="_blank" rel="noopener" class="text-stone-300 hover:text-white hover:underline">Manage my plan</a>
-          <button type="button" data-open-review class="text-stone-300 hover:text-white hover:underline">Leave a review</button>
-          <button type="button" data-open-policy class="text-stone-300 hover:text-white hover:underline">Cancellation &amp; refunds</button>
-          <a data-questions-link href="mailto:Boston.drumming@icloud.com" class="text-red-400/90 font-medium hover:text-red-300 hover:underline">Questions? Email me →</a>
-          <span data-site-version class="text-white/40"></span>
-        </span>
+        <a data-questions-link href="mailto:Boston.drumming@icloud.com" class="text-red-300 font-medium hover:text-red-200 hover:underline">Email me →</a>
       </div>
     </section>
 
     <!-- RIGHT COLUMN: Booking panel -->
-    <section class="relative z-10 w-full lg:w-7/12 p-4 sm:p-8 lg:p-10 lg:pt-20 flex justify-center" aria-labelledby="bookingTitle">
+    <!-- RIGHT COLUMN: featured clip -->
+    <section class="relative z-10 w-full lg:w-7/12 p-4 sm:p-8 lg:p-10 lg:pt-20 flex justify-center items-center" aria-label="Featured clip">
+      <div id="featuredClip" class="w-full max-w-[640px]"></div>
+    </section>
+
+    <!-- Lessons booking: switched off while the site is a portfolio. Set CONFIG.lessonsEnabled to true to bring it back. -->
+    <section id="lessonsSection" style="display:none" class="relative z-10 w-full lg:w-7/12 p-4 sm:p-8 lg:p-10 lg:pt-20 flex justify-center" aria-labelledby="bookingTitle">
 
       <div id="bookingPanel" class="my-auto w-full max-w-[540px] bg-[#140D0D]/90 border border-red-500/25 rounded-[30px] p-5 sm:p-7 backdrop-blur-xl shadow-2xl transition-all duration-300 flex flex-col scroll-mt-4">
 
@@ -588,6 +585,126 @@
       </div>
     </section>
   </main>
+  <!-- PORTFOLIO -->
+  <div class="w-full bg-[#100B0B] lg:px-[max(0px,calc((100vw-1300px)/2))]">
+    <div class="px-6 sm:px-10 lg:px-12 py-16 space-y-20 max-w-[1300px] mx-auto">
+
+      <section id="clips" class="scroll-mt-6" aria-labelledby="clipsTitle">
+        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Playing</p>
+        <h2 id="clipsTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-3">Clips</h2>
+        <p class="text-base text-stone-300 font-light max-w-xl mb-8">Short takes, no edits. Each one is a piece I'm working on.</p>
+        <div id="clipGrid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <section id="progress" class="scroll-mt-6" aria-labelledby="progressTitle">
+        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Growth</p>
+        <h2 id="progressTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-3">Progress</h2>
+        <p class="text-base text-stone-300 font-light max-w-xl mb-8">Where I started, where I am, where I'm going.</p>
+        <ol id="progressList" class="grid gap-4 md:grid-cols-3"></ol>
+      </section>
+
+      <section id="rudiments" class="scroll-mt-6" aria-labelledby="rudTitle">
+        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Fundamentals</p>
+        <h2 id="rudTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-3">The 40 rudiments</h2>
+        <p class="text-base text-stone-300 font-light max-w-xl mb-2">Checked off once I can play it clean at tempo.</p>
+        <p id="rudCount" class="text-sm text-amber-200 font-medium mb-6"></p>
+        <ul id="rudList" class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3"></ul>
+      </section>
+
+      <section id="experience" class="scroll-mt-6" aria-labelledby="expTitle">
+        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Background</p>
+        <h2 id="expTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-8">Experience</h2>
+        <div class="grid gap-4 md:grid-cols-3">
+          <article class="rounded-2xl bg-black/35 border border-white/10 p-5">
+            <h3 class="text-base font-semibold text-[#FDFBF7]">3 years marching</h3>
+            <p class="mt-2 text-sm text-stone-300 font-light leading-relaxed">Drumline fundamentals, sectionals and show rehearsals. Add your section and years here.</p>
+          </article>
+          <article class="rounded-2xl bg-black/35 border border-white/10 p-5">
+            <h3 class="text-base font-semibold text-[#FDFBF7]">Alabama State University</h3>
+            <p class="mt-2 text-sm text-stone-300 font-light leading-relaxed">Trained with the band and took part in band camp. Add one thing you learned.</p>
+          </article>
+          <article class="rounded-2xl bg-black/35 border border-white/10 p-5">
+            <h3 class="text-base font-semibold text-[#FDFBF7]">Florida A&amp;M University</h3>
+            <p class="mt-2 text-sm text-stone-300 font-light leading-relaxed">Trained with the band and took part in band camp. Add one thing you learned.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="scroll-mt-6 rounded-3xl border border-red-500/25 bg-[#140D0D]/90 p-8 sm:p-10 text-center" aria-labelledby="contactTitle">
+        <h2 id="contactTitle" class="font-serif-custom text-3xl sm:text-4xl text-[#FDFBF7]">Want to jam, march together, or talk drums?</h2>
+        <p class="mt-3 text-base text-stone-300 font-light">Send me a message.</p>
+        <a data-questions-link href="mailto:Boston.drumming@icloud.com" class="mt-6 inline-block px-8 py-3.5 rounded-full btn-accent font-bold text-sm tracking-wide shadow-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Email me</a>
+        <p class="mt-6 text-sm text-stone-300">Lessons aren't open right now. <a href="https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00" target="_blank" rel="noopener" class="underline hover:text-white">Manage an existing plan</a></p>
+      </section>
+
+      <p class="text-xs text-white/50"><span>Boston Drumming Co.</span> · <span data-site-version></span></p>
+    </div>
+  </div>
+
+  <script>
+    /* ===== PORTFOLIO CONTENT: edit these lists, nothing else needs to change =====
+       CLIPS: add a YouTube video ID in `youtube` (the part after v= in the link) to replace a placeholder.
+       RUDIMENTS: add a name to DONE once it is clean at tempo. */
+    const CLIPS = [
+      { title: 'Snare cadence',      tag: 'Snare',   note: 'Add a short description, tempo and date.', youtube: '' },
+      { title: 'Rudiment run',       tag: 'Snare',   note: 'Add a short description, tempo and date.', youtube: '' },
+      { title: 'Tenor feature',      tag: 'Tenors',  note: 'Add a short description, tempo and date.', youtube: '' },
+      { title: 'Bass drum line',     tag: 'Bass',    note: 'Add a short description, tempo and date.', youtube: '' },
+      { title: 'Cymbal part',        tag: 'Cymbals', note: 'Add a short description, tempo and date.', youtube: '' },
+      { title: 'Then vs. now',       tag: 'Progress',note: 'Same piece, earlier and today.',           youtube: '' }
+    ];
+    const PROGRESS = [
+      { label: 'Where I started', text: 'Add a clip and a number, like "paradiddles at ___ bpm".' },
+      { label: 'Now',             text: 'Add what you can play today and your current tempo.' },
+      { label: 'Next goal',       text: 'Add the next milestone and a date.' }
+    ];
+    const RUDIMENTS = ['Single stroke roll','Single stroke four','Single stroke seven','Multiple bounce roll','Triple stroke roll','Double stroke open roll','Five stroke roll','Six stroke roll','Seven stroke roll','Nine stroke roll','Ten stroke roll','Eleven stroke roll','Thirteen stroke roll','Fifteen stroke roll','Seventeen stroke roll','Flam','Flam accent','Flam tap','Flammacue','Flam paradiddle','Single flammed mill','Flam paradiddle-diddle','Pataflafla','Swiss army triplet','Inverted flam tap','Flam drag','Drag (ruff)','Single drag tap','Double drag tap','Lesson 25','Single dragadiddle','Drag paradiddle #1','Drag paradiddle #2','Single ratamacue','Double ratamacue','Triple ratamacue','Single paradiddle','Double paradiddle','Triple paradiddle','Single paradiddle-diddle'];
+    const DONE = [];
+
+    (function () {
+      const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+      function clipCard(c, big) {
+        const box = h('figure', 'rounded-2xl overflow-hidden border border-white/10 bg-black/40');
+        const frame = h('div', 'relative aspect-video bg-gradient-to-br from-[#3a1010] via-[#1d0d0d] to-[#2a1a05] flex items-center justify-center');
+        if (c.youtube) {
+          const f = document.createElement('iframe');
+          f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.youtube);
+          f.title = c.title; f.loading = 'lazy'; f.allowFullscreen = true;
+          f.className = 'absolute inset-0 w-full h-full';
+          f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture';
+          frame.append(f);
+        } else {
+          const play = h('span', 'w-14 h-14 rounded-full bg-white/10 border border-white/30 flex items-center justify-center text-2xl text-white', '▶');
+          play.setAttribute('aria-hidden', 'true');
+          frame.append(play, h('span', 'absolute bottom-3 left-4 text-xs font-medium text-stone-200', 'Video coming soon'));
+        }
+        const cap = h('figcaption', 'p-4');
+        cap.append(h('span', 'text-xs uppercase tracking-[0.18em] text-red-300 font-semibold', c.tag),
+                   h('h3', (big ? 'text-xl' : 'text-lg') + ' font-semibold text-[#FDFBF7] mt-1', c.title),
+                   h('p', 'text-sm text-stone-300 font-light mt-1', c.note));
+        box.append(frame, cap);
+        return box;
+      }
+      document.getElementById('featuredClip').append(clipCard(Object.assign({}, CLIPS[0], { tag: 'Featured' }), true));
+      const grid = document.getElementById('clipGrid');
+      CLIPS.forEach((c) => grid.append(clipCard(c)));
+      const pl = document.getElementById('progressList');
+      PROGRESS.forEach((p, i) => {
+        const li = h('li', 'rounded-2xl bg-black/35 border border-white/10 p-5');
+        li.append(h('span', 'text-xs uppercase tracking-[0.18em] text-amber-200 font-semibold', (i + 1) + '. ' + p.label), h('p', 'mt-2 text-sm text-stone-300 font-light leading-relaxed', p.text));
+        pl.append(li);
+      });
+      const rl = document.getElementById('rudList');
+      RUDIMENTS.forEach((r, i) => {
+        const done = DONE.includes(r);
+        const li = h('li', 'flex items-center gap-3 rounded-xl px-4 py-2.5 border text-sm ' + (done ? 'border-amber-400/40 bg-amber-400/10 text-amber-100' : 'border-white/10 bg-black/30 text-stone-300'));
+        li.append(h('span', 'w-5 text-xs text-stone-400', String(i + 1)), h('span', 'flex-1', r), h('span', 'text-base', done ? '✓' : ''));
+        rl.append(li);
+      });
+      document.getElementById('rudCount').textContent = DONE.length + ' of ' + RUDIMENTS.length + (DONE.length ? '' : ': working through them now');
+    })();
+  </script>
+
 
   <script>
     /* ------------------------------------------------------------------
@@ -610,6 +727,7 @@
       formEndpoint: 'https://formspree.io/f/xnpdpvan',
       // In-person lessons: false = online only, with an "In-person coming soon" waitlist on step 1.
       // Set to true to offer them again (prices, travel fee and Stripe links below stay ready).
+      lessonsEnabled: false, // false = portfolio only; true brings back the booking box
       inPersonEnabled: false,
       sheetEndpoint: 'https://script.google.com/macros/s/AKfycbyZOyh7jh_K1-ufbwDOZlyAIXnDZuEtD6U-EjhJGXM9PUvHig6Ft4YbmrO88UiZMbSa/exec',
       contactEmail: 'Boston.drumming@icloud.com',
@@ -1714,6 +1832,7 @@
     }
 
     /* ---------------- Wire up ---------------- */
+    if (CONFIG.lessonsEnabled) { $('lessonsSection').style.display = ''; $('featuredClip').parentElement.style.display = 'none'; }
     if (!CONFIG.inPersonEnabled) document.querySelectorAll('[data-inperson-only]').forEach((n) => { n.hidden = true; });
     renderFormats();
     initSlider();
@@ -1794,7 +1913,6 @@
       goToPage(4);
     });
     $('bgSwitchBtn').addEventListener('click', cycleTheme);
-    $('exploreBtn').addEventListener('click', highlightServices);
 
     updateSubmitState();
     goToPage(1, { focus: false });
