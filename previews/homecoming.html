@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preview B: Homecoming Poster</title>
+<style>
+@font-face{font-family:Anton;src:url(../assets/fonts/anton-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:500;src:url(../assets/fonts/barlow-condensed-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../assets/fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+:root{--black:#0c0b0a;--gold:#f6b800;--orange:#ff5a1f;--cream:#f7efd9;--green:#0f7a43}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font:500 20px/1.4 "Barlow Condensed",system-ui,sans-serif;letter-spacing:.01em}
+::selection{background:var(--gold);color:var(--black)}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--cream);outline-offset:3px}
+.display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.005em}
+.ticker{background:var(--orange);color:var(--black);font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:15px;white-space:nowrap;overflow:hidden;padding:9px 0}
+.ticker span{display:inline-block;padding-right:3em;animation:tick 28s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+.wrap{max-width:1280px;margin:auto;padding:0 clamp(18px,4vw,48px)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(20px,4vw,56px);padding:clamp(32px,6vw,72px) 0 clamp(40px,6vw,80px);align-items:end}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+h1{font-size:clamp(84px,17vw,230px);line-height:.86;color:var(--gold)}
+h1 small{display:block;font-size:.17em;line-height:1;color:var(--cream);letter-spacing:.06em;margin-bottom:.15em}
+h1 .out{color:transparent;-webkit-text-stroke:3px var(--cream)}
+.side{border-top:6px solid var(--gold);padding-top:18px}
+.side p{font-size:clamp(22px,2.2vw,28px);line-height:1.25}
+.btn{display:inline-block;margin-top:22px;background:var(--gold);color:var(--black);font:400 24px Anton;text-transform:uppercase;letter-spacing:.06em;padding:16px 30px;text-decoration:none;transition:background .15s,transform .2s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{background:var(--cream);transform:translateY(-3px)}
+.band{background:var(--gold);color:var(--black)}
+.band .wrap{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(36px,5vw,64px)}
+h2{font-size:clamp(52px,9vw,120px);line-height:.9}
+.sub{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:16px;margin-top:8px}
+.lineup{list-style:none;padding:0;margin-top:32px;border-top:4px solid var(--black)}
+.lineup li{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:4px solid var(--black);transition:background .15s,padding .2s}
+.lineup li:hover{background:var(--black);color:var(--gold);padding-left:14px;padding-right:14px}
+.lineup .n{font:400 40px Anton;opacity:.55}
+.lineup .t{font:400 clamp(30px,4.6vw,58px)/1 Anton;text-transform:uppercase}
+.lineup .t small{display:block;font:500 17px "Barlow Condensed";text-transform:none;letter-spacing:.02em;margin-top:6px;opacity:.8}
+.lineup .time{font:700 18px "Barlow Condensed";letter-spacing:.14em;text-transform:uppercase;border:3px solid currentColor;padding:6px 12px;white-space:nowrap}
+.stage{margin-top:28px;aspect-ratio:16/9;max-height:560px;width:100%;background:repeating-linear-gradient(90deg,var(--black) 0 22px,#17150f 22px 44px);display:grid;place-items:center;border:6px solid var(--black);position:relative}
+.stage svg{width:88px;height:88px;color:var(--gold)}
+.stage b{position:absolute;left:18px;bottom:14px;font:700 17px "Barlow Condensed";letter-spacing:.16em;text-transform:uppercase;color:var(--cream)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:36px}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
+.col{border-top:6px solid var(--gold);padding-top:14px}
+.col h3{font:400 clamp(34px,4vw,48px)/1 Anton;text-transform:uppercase;color:var(--gold)}
+.col p{margin-top:10px;font-size:21px;line-height:1.3}
+.col .x{color:var(--orange);font-weight:700}
+.rud{columns:4 220px;column-gap:28px;list-style:none;padding:0;margin-top:26px;font-size:21px;font-weight:500}
+.rud li{display:flex;gap:10px;padding:7px 0;border-bottom:2px solid #f7efd933;break-inside:avoid}
+.rud b{color:var(--gold);width:32px;font-weight:700}
+.rud i{margin-left:auto;font-style:normal;color:var(--green)}
+.stub{background:var(--cream);color:var(--black);margin:clamp(48px,7vw,96px) 0 0;display:grid;grid-template-columns:1fr auto;position:relative}
+@media(max-width:760px){.stub{grid-template-columns:1fr}}
+.stub .l{padding:clamp(24px,4vw,48px)}
+.stub .r{background:var(--orange);padding:clamp(24px,4vw,48px);border-left:4px dashed var(--black);display:flex;align-items:center}
+@media(max-width:760px){.stub .r{border-left:0;border-top:4px dashed var(--black)}}
+.stub h2{font-size:clamp(44px,7vw,92px)}
+.stub .btn{background:var(--black);color:var(--gold);margin:0}
+.stub .btn:hover{background:var(--cream);color:var(--black)}
+footer{padding:28px 0 40px;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:#f7efd9aa}
+@media(prefers-reduced-motion:reduce){.ticker span{animation:none}*{transition:none!important}}
+</style></head><body>
+<div class="ticker" aria-hidden="true"><span>Snare · Tenors · Bass · Cymbals · Alabama State · Florida A&amp;M · 3 years marching · Learn · Practice · Play · &nbsp;&nbsp;Snare · Tenors · Bass · Cymbals · Alabama State · Florida A&amp;M · 3 years marching · Learn · Practice · Play ·</span><span>Snare · Tenors · Bass · Cymbals · Alabama State · Florida A&amp;M · 3 years marching · Learn · Practice · Play ·</span></div>
+<div class="wrap"><header class="hero">
+ <h1 class="display"><small>Boston Drumming Co. presents</small>Learn.<br>Practice.<br><span class="out">Play.</span></h1>
+ <div class="side"><p>Snare, tenors, bass and cymbals. Three years marching and training with the Alabama State and Florida A&amp;M bands. The work in progress, in public.</p><a class="btn" href="#lineup">See the lineup</a></div>
+</header></div>
+
+<section class="band" id="lineup"><div class="wrap">
+ <h2 class="display">The lineup</h2><p class="sub">Tonight's clips · more added every week</p>
+ <div class="stage" role="img" aria-label="Featured clip placeholder"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><b>Headliner · video coming soon</b></div>
+ <ol class="lineup">
+  <li><span class="n">01</span><span class="t">Snare cadence<small>Add a short description, tempo and date.</small></span><span class="time">__ bpm</span></li>
+  <li><span class="n">02</span><span class="t">Rudiment run<small>Add a short description, tempo and date.</small></span><span class="time">__ bpm</span></li>
+  <li><span class="n">03</span><span class="t">Tenor feature<small>Add a short description, tempo and date.</small></span><span class="time">__ bpm</span></li>
+  <li><span class="n">04</span><span class="t">Bass line<small>Add a short description, tempo and date.</small></span><span class="time">__ bpm</span></li>
+  <li><span class="n">05</span><span class="t">Cymbal part<small>Add a short description, tempo and date.</small></span><span class="time">__ bpm</span></li>
+ </ol></div></section>
+
+<div class="wrap"><section style="padding-top:clamp(48px,7vw,96px)" id="progress"><h2 class="display" style="color:var(--gold)">Progress</h2><p class="sub">Where I started · where I am · where I'm going</p>
+ <div class="cols"><div class="col"><h3>Started</h3><p>Add a clip and a number, like <span class="x">paradiddles at __ bpm</span>.</p></div>
+ <div class="col"><h3>Now</h3><p>Add what you can play today and your current tempo.</p></div>
+ <div class="col"><h3>Next</h3><p>Add the next milestone and a date.</p></div></div></section>
+
+<section style="padding-top:clamp(48px,7vw,96px)" id="rudiments"><h2 class="display" style="color:var(--gold)">The 40 rudiments</h2><p class="sub">0 of 40 · checked off when clean at tempo</p><ul class="rud" id="rud"></ul></section>
+
+<section style="padding-top:clamp(48px,7vw,96px)" id="about"><h2 class="display" style="color:var(--gold)">Where I learned</h2>
+ <div class="cols"><div class="col"><h3>3 years marching</h3><p>Add your section and years.</p></div>
+ <div class="col"><h3>Alabama State</h3><p>Trained with the band and took part in band camp. Add one thing you learned.</p></div>
+ <div class="col"><h3>Florida A&amp;M</h3><p>Trained with the band and took part in band camp. Add one thing you learned.</p></div></div></section>
+
+<section class="stub" id="contact"><div class="l"><h2 class="display">Jam. March. Talk drums.</h2><p style="font-size:24px;margin-top:8px">Send me a message.</p></div><div class="r"><a class="btn" href="mailto:Boston.drumming@icloud.com">Email me</a></div></section>
+<footer>© Boston Drumming Co. · Lessons aren't open right now · <a href="https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00">Manage an existing plan</a> · Preview B</footer></div>
+<script>
+const R=['Single stroke roll','Single stroke four','Single stroke seven','Multiple bounce roll','Triple stroke roll','Double stroke open roll','Five stroke roll','Six stroke roll','Seven stroke roll','Nine stroke roll','Ten stroke roll','Eleven stroke roll','Thirteen stroke roll','Fifteen stroke roll','Seventeen stroke roll','Flam','Flam accent','Flam tap','Flammacue','Flam paradiddle','Single flammed mill','Flam paradiddle-diddle','Pataflafla','Swiss army triplet','Inverted flam tap','Flam drag','Drag (ruff)','Single drag tap','Double drag tap','Lesson 25','Single dragadiddle','Drag paradiddle #1','Drag paradiddle #2','Single ratamacue','Double ratamacue','Triple ratamacue','Single paradiddle','Double paradiddle','Triple paradiddle','Single paradiddle-diddle'];
+document.getElementById('rud').innerHTML=R.map((r,i)=>'<li><b>'+String(i+1).padStart(2,'0')+'</b>'+r+'<i></i></li>').join('');
+</script></body></html>
