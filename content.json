@@ -1,0 +1,44 @@
+{
+  "intro": "Snare, tenors, bass and cymbals. Three years marching, training with the Alabama State and Florida A&M bands. This notebook is the work in progress, in public. One new clip every week. Come back to watch it improve.",
+  "clips": [
+    {
+      "week": "This week",
+      "instrument": "Snare",
+      "title": "",
+      "note": "Placeholder. This week's clip goes here.",
+      "youtube": ""
+    }
+  ],
+  "tempo": [
+    {
+      "name": "Single paradiddle",
+      "start": "",
+      "now": "",
+      "goal": ""
+    },
+    {
+      "name": "Double stroke roll",
+      "start": "",
+      "now": "",
+      "goal": ""
+    },
+    {
+      "name": "Flam accent",
+      "start": "",
+      "now": "",
+      "goal": ""
+    }
+  ],
+  "done": [],
+  "about": [
+    {
+      "title": "3 years marching",
+      "text": "Drumline fundamentals, sectionals and show rehearsals."
+    },
+    {
+      "title": "Alabama State · Florida A&M",
+      "text": "Trained with the bands and took part in band camp."
+    }
+  ],
+  "socials": []
+}

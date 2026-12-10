@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("bd-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}document.documentElement.classList.add("js")})()</script>
 <!-- Bump on every update: open pages compare this with version.txt and refresh -->
-<meta name="site-version" content="2026-12-10.9">
+<meta name="site-version" content="2026-12-10.10">
 <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
 <link rel="manifest" href="site.webmanifest">
@@ -159,7 +159,7 @@ nav a[aria-current=true]{border-color:var(--red)}
  <div>
   <h1><span class="ln">Learn.</span><span class="ln">Practice.</span><span class="ln"><em>Play.</em></span></h1>
   <p class="date">Entry · <b id="todayDate">Dec 10, 2026</b></p>
-  <p class="note">Snare, tenors, bass and cymbals. Three years marching, training with the Alabama State and Florida A&amp;M bands. This notebook is the work in progress, in public. One new clip every week. Come back to watch it improve.</p>
+  <p class="note" id="intro">Snare, tenors, bass and cymbals. Three years marching, training with the Alabama State and Florida A&amp;M bands. This notebook is the work in progress, in public. One new clip every week. Come back to watch it improve.</p>
   <div class="sticking" role="img" aria-label="Sticking pattern: right left right right left left right left, with accents"><span class="acc">R</span><span class="l">L</span><span>R</span><span class="acc">R</span><span class="l">L</span><span class="l">L</span><span class="acc">R</span><span class="l">L</span></div>
   <a class="btn" href="#tempo">See my progress</a>
  </div>
@@ -174,7 +174,7 @@ nav a[aria-current=true]{border-color:var(--red)}
 <section class="sec" id="rudiments" aria-labelledby="rudH"><h2 id="rudH">The 40 rudiments</h2><p class="note">Checked off once it's clean at tempo.</p><p class="count" id="rudCount"></p><details id="rudDet"><summary>Show all 40</summary><ul class="rud" id="rud"></ul></details></section>
 
 <section class="sec" id="about" aria-labelledby="aboutH"><h2 id="aboutH">Notes from the band room</h2>
- <div class="about"><div class="card"><h3>3 years marching</h3><p>Drumline fundamentals, sectionals and show rehearsals.</p></div>
+ <div class="about" id="aboutCards"><div class="card"><h3>3 years marching</h3><p>Drumline fundamentals, sectionals and show rehearsals.</p></div>
  <div class="card"><h3>Alabama State · Florida A&amp;M</h3><p>Trained with the bands and took part in band camp.</p></div></div></section>
 
 <section class="slip" id="contact" aria-labelledby="contactH"><h2 id="contactH">Want to jam, march together, or talk drums?</h2><p class="note">Drop me a line.</p>
@@ -185,34 +185,46 @@ nav a[aria-current=true]{border-color:var(--red)}
 </div>
 
 <script>
-/* ===== EDIT YOUR LOG HERE. Nothing else needs to change. =====
-   CLIPS:     add this week's clip at the TOP (see the example inside the list). YouTube ID in `youtube`,
-              or a phone video in the clips/ folder via `src`. Keep files under ~50 MB, H.264 .mp4.
-   TEMPO:     fill in started / now / goal as you measure them (e.g. '84 bpm').
-   DONE:      add a rudiment name from RUDIMENTS once it is clean at tempo.
-   SOCIALS:   add { label: 'Instagram', url: 'https://...' } to show links. */
-const CLIPS = [
-  /* Newest first. The first clip is shown big at the top ("This week"); the rest appear under "Past weeks".
-     Add a new line at the TOP each week. Example:
-     { week: 'Dec 15', instrument: 'Snare', title: 'Cadence', note: 'What I worked on.', youtube: 'abc123XYZ' }
-     or, for a phone video you put in clips/:  src: 'clips/snare-dec15.mp4'  (optional poster: 'clips/snare-dec15.jpg') */
-  { week: 'This week', instrument: 'Snare', title: '', note: 'Placeholder. This week\'s clip goes here.', youtube: '' }
-];
-const TEMPO = [
+/* ===== Your content lives in content.json (edit it on the admin page: /admin.html). =====
+   The values below are only a fallback if content.json can't be loaded. */
+let CLIPS = [{ week: 'This week', instrument: 'Snare', title: '', note: 'Placeholder. This week\'s clip goes here.', youtube: '' }];
+let TEMPO = [
   { name: 'Single paradiddle', start: '', now: '', goal: '' },
   { name: 'Double stroke roll', start: '', now: '', goal: '' },
   { name: 'Flam accent', start: '', now: '', goal: '' }
 ];
 const RUDIMENTS = ['Single stroke roll','Single stroke four','Single stroke seven','Multiple bounce roll','Triple stroke roll','Double stroke open roll','Five stroke roll','Six stroke roll','Seven stroke roll','Nine stroke roll','Ten stroke roll','Eleven stroke roll','Thirteen stroke roll','Fifteen stroke roll','Seventeen stroke roll','Flam','Flam accent','Flam tap','Flammacue','Flam paradiddle','Single flammed mill','Flam paradiddle-diddle','Pataflafla','Swiss army triplet','Inverted flam tap','Flam drag','Drag (ruff)','Single drag tap','Double drag tap','Lesson 25','Single dragadiddle','Drag paradiddle #1','Drag paradiddle #2','Single ratamacue','Double ratamacue','Triple ratamacue','Single paradiddle','Double paradiddle','Triple paradiddle','Single paradiddle-diddle'];
-const DONE = [];
-const SOCIALS = [];
+let DONE = [];
+let SOCIALS = [];
+let INTRO = '';
+let ABOUT = null;
 
-(function () {
+(async function () {
   const $ = (id) => document.getElementById(id);
   const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
   const blank = (v) => v || '__';
   const SKETCH = '<svg class="sketch" viewBox="0 0 320 180" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="160" cy="92" rx="92" ry="22"/><ellipse cx="160" cy="92" rx="78" ry="16" opacity=".5"/><path d="M68 92v34c0 14 41 26 92 26s92-12 92-26V92"/><path d="M96 112v32M124 118v34M160 120v34M196 118v34M224 112v32" opacity=".55"/><g class="stick stick-l"><path d="M70 28L142 84"/><circle cx="144" cy="85" r="3.5" fill="currentColor"/></g><g class="stick stick-r"><path d="M250 28L178 84"/><circle cx="176" cy="85" r="3.5" fill="currentColor"/></g></svg>';
   const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+
+  /* Load content.json (the admin page writes it). Falls back to the built-in defaults if it can't be read. */
+  try {
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 4000);
+    const res = await fetch('content.json?v=' + Date.now(), { cache: 'no-store', signal: ctl.signal }); clearTimeout(t);
+    if (res.ok) {
+      const d = await res.json();
+      if (Array.isArray(d.clips) && d.clips.length) CLIPS = d.clips;
+      if (Array.isArray(d.tempo)) TEMPO = d.tempo;
+      if (Array.isArray(d.done)) DONE = d.done;
+      if (Array.isArray(d.socials)) SOCIALS = d.socials;
+      if (typeof d.intro === 'string' && d.intro.trim()) INTRO = d.intro.trim();
+      if (Array.isArray(d.about) && d.about.length) ABOUT = d.about;
+    }
+  } catch (_) { /* keep defaults */ }
+  if (INTRO) $('intro').textContent = INTRO;
+  if (ABOUT) {
+    const box = $('aboutCards'); box.textContent = '';
+    ABOUT.forEach((a) => { const c = h('div', 'card'); c.append(h('h3', '', a.title || ''), h('p', '', a.text || '')); box.append(c); });
+  }
 
   $('todayDate').textContent = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 
