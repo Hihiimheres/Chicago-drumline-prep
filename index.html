@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("bd-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}document.documentElement.classList.add("js")})()</script>
 <!-- Bump on every update: open pages compare this with version.txt and refresh -->
-<meta name="site-version" content="2026-12-10.6">
+<meta name="site-version" content="2026-12-10.7">
 <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
 <link rel="manifest" href="site.webmanifest">
@@ -184,7 +184,7 @@ nav a[aria-current=true]{border-color:var(--red)}
 const CLIPS = [
   /* Newest first. The first clip is shown big at the top ("This week"); the rest appear under "Past weeks".
      Add a new line at the TOP each week. Example:
-     { week: 'Dec 15', instrument: 'Snare', title: 'Cadence', /* title is optional */ note: 'What I worked on.', youtube: 'abc123XYZ' }
+     { week: 'Dec 15', instrument: 'Snare', title: 'Cadence', note: 'What I worked on.', youtube: 'abc123XYZ' }
      or, for a phone video you put in clips/:  src: 'clips/snare-dec15.mp4'  (optional poster: 'clips/snare-dec15.jpg') */
   { week: 'This week', instrument: 'Snare', title: '', note: 'Placeholder. This week\'s clip goes here.', youtube: '' }
 ];
