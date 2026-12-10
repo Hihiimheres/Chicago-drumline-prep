@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("bd-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}document.documentElement.classList.add("js")})()</script>
 <!-- Bump on every update: open pages compare this with version.txt and refresh -->
-<meta name="site-version" content="2026-12-10.4">
+<meta name="site-version" content="2026-12-10.5">
 <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
 <link rel="manifest" href="site.webmanifest">
@@ -34,6 +34,7 @@
 :root{--paper:#f2ead6;--card:#fffdf5;--polaroid:#fff;--desk:#2a2622;--ink:#26231f;--pencil:#5b564e;--red:#b3261e;--btn:#b3261e;--tape:#e9d9a0;--line:rgba(60,90,120,.16);--rule:rgba(38,35,31,.3);--sel:#f1d34a;--ease:cubic-bezier(.16,1,.3,1)}
 [data-theme=dark]{--paper:#1f1d1a;--card:#2a2723;--polaroid:#2c2824;--desk:#0f0e0d;--ink:#efe6d0;--pencil:#b9af9b;--red:#ff7a6b;--btn:#c9352a;--tape:#8a7a45;--line:rgba(190,205,225,.075);--rule:rgba(239,230,208,.28);--sel:#8a6d12;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
+html.theming,html.theming *{transition:background-color .35s,color .35s,border-color .35s,box-shadow .35s!important}
 html{scroll-behavior:smooth;scrollbar-color:#8a7f6e var(--desk);-webkit-text-size-adjust:100%}
 body{background:var(--desk);color:var(--ink);font:400 17px/1.55 "Libre Franklin",system-ui,sans-serif;padding:clamp(8px,3vw,40px)}
 ::selection{background:var(--sel);color:var(--ink)}
@@ -44,7 +45,7 @@ a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--red)}
 .book::before{content:"";position:absolute;left:clamp(32px,6vw,86px);top:0;bottom:0;width:2px;background:color-mix(in srgb,var(--red) 45%,transparent)}
 .holes{position:absolute;left:10px;top:60px;bottom:60px;display:flex;flex-direction:column;justify-content:space-around}
 .holes i{width:16px;height:16px;border-radius:50%;background:var(--desk);box-shadow:inset 0 2px 3px #000a}
-@media(max-width:640px){.holes{display:none}.book{padding-left:clamp(40px,10vw,56px)}}
+@media(max-width:640px){.right,.right nav{width:100%}.right nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:4px 18px;padding-bottom:2px}.right nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap}.mode{font-size:21px;padding:0 10px;bottom:max(10px,env(safe-area-inset-bottom))}.holes{display:none}.book{padding-left:clamp(40px,10vw,56px)}}
 .bar{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
 .brand{display:inline-block;background:var(--ink);color:var(--paper);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;text-decoration:none}
 .right{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
@@ -79,8 +80,13 @@ h3{font:700 28px/1.1 Caveat,cursive}
 .hero-clip{animation:tapein .9s var(--ease) both .15s}
 @keyframes tapein{from{opacity:0;transform:translateY(-24px) rotate(7deg)}to{opacity:1;transform:translateY(0) rotate(var(--r,1.5deg))}}
 .screen{aspect-ratio:16/9;background:repeating-linear-gradient(135deg,#2b2622 0 14px,#332d28 14px 28px);display:grid;place-items:center;color:#e9dfc8;position:relative}
-.screen svg{width:58px;height:58px}
-.screen small{position:absolute;left:12px;bottom:10px;font-size:13px}
+.screen .sketch{width:min(78%,300px);height:auto;color:#cdbf9c;opacity:.9}
+.stick{transform-box:fill-box;transform-origin:50% 100%}
+.live .stick-l{animation:tapL 1.6s var(--ease) infinite}
+.live .stick-r{animation:tapR 1.6s var(--ease) infinite .8s}
+@keyframes tapL{0%,100%{transform:rotate(0)}12%{transform:rotate(-9deg)}22%{transform:rotate(0)}}
+@keyframes tapR{0%,100%{transform:rotate(0)}12%{transform:rotate(9deg)}22%{transform:rotate(0)}}
+.screen small{position:absolute;left:12px;bottom:10px;font:400 22px Caveat,cursive;color:#e9dfc8}
 .screen iframe,.screen video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
 .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px;font:700 27px/1.1 Caveat,cursive}
 .cap span{font:400 22px Caveat,cursive;color:var(--red);white-space:nowrap}
@@ -123,13 +129,14 @@ h2::after{content:"";display:block;height:4px;margin-top:6px;background:var(--re
 .js h2::after{transform:scaleX(0);transition:transform .7s var(--ease)}
 .js h2.in::after{transform:scaleX(1)}
 /* ---- nav: sticks to the top, current section is underlined ---- */
-.bar{position:sticky;top:0;z-index:5;margin:-8px -8px 0;padding:10px 8px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px)}
+.bar{position:sticky;top:0;z-index:5;margin:-8px -8px 0;padding:10px 8px;background:var(--paper);border-bottom:1.5px solid var(--rule)}
 nav a[aria-current=true]{border-color:var(--red)}
 .mode{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:20;box-shadow:0 8px 18px -8px #000a;font:700 26px Caveat,cursive;background:var(--card);border:2.5px solid var(--rule);color:var(--ink);border-radius:999px;padding:0 14px;cursor:pointer;line-height:1.5;transition:border-color .2s,background .2s}
 .mode:hover{border-color:var(--red)}
 /* ---- sticking pattern you can hear ---- */
 .sticking span{transition:transform .12s var(--ease),color .12s}
 .sticking span.hit{transform:translateY(-8px);color:var(--red)}
+.sticking span::before{pointer-events:none}
 .hear{display:inline-flex;align-items:center;gap:8px;margin:10px 0 0;background:none;border:2.5px solid var(--ink);color:var(--ink);border-radius:999px;padding:6px 16px;font:700 24px Caveat,cursive;cursor:pointer;transition:background .2s,color .2s}
 .hear:hover{background:var(--ink);color:var(--paper)}
 .hear[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
@@ -150,6 +157,12 @@ nav a[aria-current=true]{border-color:var(--red)}
 /* ---- clips settle in as they scroll into view (a list appearing as a list) ---- */
 .js .grid .taped{opacity:0;translate:0 26px;transition:opacity .6s var(--ease),translate .7s var(--ease),transform .3s var(--ease),box-shadow .3s}
 .js .grid .taped.in{opacity:1;translate:0 0}
+.sticking span::after{content:"";position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:2.5px solid var(--red);border-radius:50%;opacity:0;pointer-events:none}
+.sticking span.hit::after{animation:ring .45s var(--ease)}
+@keyframes ring{from{opacity:.9;transform:scale(.4)}to{opacity:0;transform:scale(1.5)}}
+.beats i.on{animation:pulse .35s var(--ease)}
+@keyframes pulse{from{transform:scale(1.7)}to{transform:scale(1)}}
+.snd{right:auto;left:max(14px,env(safe-area-inset-left))}
 .js .entry{opacity:0;translate:-14px 0;transition:opacity .5s var(--ease),translate .6s var(--ease)}
 .js .entry.in{opacity:1;translate:0 0}
 
@@ -158,6 +171,7 @@ nav a[aria-current=true]{border-color:var(--red)}
 </head>
 <body>
 <button class="mode" id="modeBtn" type="button" aria-pressed="false" aria-label="Dark mode">☾ Night</button>
+<button class="mode snd" id="sndBtn" type="button" aria-pressed="true" aria-label="Sound on">♪ Sound on</button>
 <div class="book"><div class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
 <div class="bar">
@@ -234,6 +248,7 @@ const SOCIALS = [];
   const $ = (id) => document.getElementById(id);
   const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
   const blank = (v) => v || '__';
+  const SKETCH = '<svg class="sketch" viewBox="0 0 320 180" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="160" cy="92" rx="92" ry="22"/><ellipse cx="160" cy="92" rx="78" ry="16" opacity=".5"/><path d="M68 92v34c0 14 41 26 92 26s92-12 92-26V92"/><path d="M96 112v32M124 118v34M160 120v34M196 118v34M224 112v32" opacity=".55"/><g class="stick stick-l"><path d="M70 28L142 84"/><circle cx="144" cy="85" r="3.5" fill="currentColor"/></g><g class="stick stick-r"><path d="M250 28L178 84"/><circle cx="176" cy="85" r="3.5" fill="currentColor"/></g></svg>';
   const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
 
   $('todayDate').textContent = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
@@ -254,8 +269,8 @@ const SOCIALS = [];
       f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture';
       screen.append(f);
     } else {
-      screen.innerHTML = PLAY;
-      screen.append(h('small', '', 'Video coming soon'));
+      screen.innerHTML = SKETCH;
+      screen.append(h('small', '', 'Clip coming soon'));
     }
     const cap = h('figcaption', 'cap', c.title);
     cap.append(h('span', '', c.tempo ? (/^\d/.test(c.tempo) ? c.tempo + ' bpm' : c.tempo) : '__ bpm'));
@@ -298,6 +313,7 @@ const SOCIALS = [];
   (function theme() {
     const btn = $('modeBtn'), root = document.documentElement, meta = document.querySelector('meta[name="theme-color"]');
     function apply(t, save) {
+      if (save) { root.classList.add('theming'); setTimeout(() => root.classList.remove('theming'), 450); }
       root.dataset.theme = t;
       btn.setAttribute('aria-pressed', String(t === 'dark'));
       btn.textContent = t === 'dark' ? '☀ Day' : '☾ Night';
@@ -310,17 +326,50 @@ const SOCIALS = [];
   })();
 
   /* ---------- sound (starts only after a tap) ---------- */
-  let ac = null;
-  function ctx() { if (!ac) { const A = window.AudioContext || window.webkitAudioContext; if (A) ac = new A(); } if (ac && ac.state === 'suspended') ac.resume(); return ac; }
-  function tick(accent) {
-    const a = ctx(); if (!a) return;
-    const t = a.currentTime, len = 0.06, buf = a.createBuffer(1, a.sampleRate * len, a.sampleRate), d = buf.getChannelData(0);
-    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 3);
-    const src = a.createBufferSource(); src.buffer = buf;
-    const f = a.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = accent ? 2200 : 1500; f.Q.value = 0.8;
-    const g = a.createGain(); g.gain.value = accent ? 1.1 : 0.55;
-    src.connect(f); f.connect(g); g.connect(a.destination); src.start(t);
+  let ac = null, master = null, soundOn = true;
+  try { soundOn = localStorage.getItem('bd-sound') !== 'off'; } catch (_) {}
+  function ctx() {
+    if (!ac) {
+      const A = window.AudioContext || window.webkitAudioContext; if (!A) return null;
+      ac = new A();
+      const comp = ac.createDynamicsCompressor(); master = ac.createGain(); master.gain.value = 0.9;
+      master.connect(comp); comp.connect(ac.destination);
+    }
+    if (ac.state === 'suspended') ac.resume();
+    return ac;
   }
+  function noise(a, len) {
+    const buf = a.createBuffer(1, Math.max(1, a.sampleRate * len), a.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    return buf;
+  }
+  /* A snare-ish hit: a short pitched "head" body plus bright, decaying snare-wire noise. Accents are louder and snappier. */
+  function drumHit(accent, left) {
+    if (!soundOn) return; const a = ctx(); if (!a) return;
+    const t = a.currentTime, vel = (accent ? 1 : 0.62) * (left ? 0.9 : 1), det = 1 + (Math.random() - 0.5) * 0.04;
+    const o = a.createOscillator(), og = a.createGain();
+    o.type = 'triangle'; o.frequency.setValueAtTime(240 * det, t); o.frequency.exponentialRampToValueAtTime(130, t + 0.07);
+    og.gain.setValueAtTime(0.55 * vel, t); og.gain.exponentialRampToValueAtTime(0.001, t + 0.11);
+    o.connect(og); og.connect(master); o.start(t); o.stop(t + 0.12);
+    const n = a.createBufferSource(); n.buffer = noise(a, 0.25);
+    const hp = a.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = accent ? 1500 : 1900;
+    const ng = a.createGain(); ng.gain.setValueAtTime(0.9 * vel, t); ng.gain.exponentialRampToValueAtTime(0.001, t + (accent ? 0.2 : 0.13));
+    n.connect(hp); hp.connect(ng); ng.connect(master); n.start(t); n.stop(t + 0.26);
+  }
+  /* Metronome click: a woodblock-style tone, higher on beat one. */
+  function click(accent) {
+    if (!soundOn) return; const a = ctx(); if (!a) return;
+    const t = a.currentTime, o = a.createOscillator(), g = a.createGain();
+    o.type = 'sine'; o.frequency.value = accent ? 1560 : 1040;
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(accent ? 0.9 : 0.55, t + 0.002); g.gain.exponentialRampToValueAtTime(0.001, t + 0.07);
+    o.connect(g); g.connect(master); o.start(t); o.stop(t + 0.08);
+  }
+  (function soundToggle() {
+    const b = $('sndBtn');
+    function paint() { b.setAttribute('aria-pressed', String(soundOn)); b.textContent = soundOn ? '♪ Sound on' : '♪ Sound off'; b.setAttribute('aria-label', soundOn ? 'Sound on, tap to mute' : 'Sound off, tap to unmute'); }
+    paint();
+    b.addEventListener('click', () => { soundOn = !soundOn; try { localStorage.setItem('bd-sound', soundOn ? 'on' : 'off'); } catch (_) {} paint(); if (soundOn) click(true); });
+  })();
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- sticking pattern ---------- */
@@ -334,7 +383,7 @@ const SOCIALS = [];
       btn.setAttribute('aria-pressed', 'true'); btn.textContent = '■ Stop'; i = 0;
       const step = () => {
         spans.forEach((s) => s.classList.remove('hit'));
-        spans[i].classList.add('hit'); tick(accents[i]);
+        spans[i].classList.add('hit'); drumHit(accents[i], spans[i].classList.contains('l'));
         i = (i + 1) % spans.length;
       };
       step(); timer = setInterval(step, 60000 / 110 / 2);
@@ -346,7 +395,7 @@ const SOCIALS = [];
     const btn = $('metroBtn'), range = $('bpm'), out = $('bpmOut'), dots = [...document.querySelectorAll('#beats i')];
     let timer = null, n = 0;
     const ms = () => 60000 / +range.value;
-    function beat() { dots.forEach((d, k) => d.classList.toggle('on', k === n % 4)); tick(n % 4 === 0); n++; }
+    function beat() { dots.forEach((d, k) => d.classList.toggle('on', k === n % 4)); click(n % 4 === 0); n++; }
     function start() { n = 0; beat(); timer = setInterval(beat, ms()); btn.setAttribute('aria-pressed', 'true'); btn.textContent = '■ Stop'; }
     function stop() { clearInterval(timer); timer = null; dots.forEach((d) => d.classList.remove('on')); btn.setAttribute('aria-pressed', 'false'); btn.textContent = '▶ Start'; }
     btn.addEventListener('click', () => (timer ? stop() : start()));
@@ -370,6 +419,8 @@ const SOCIALS = [];
       io.observe(el);
     });
     if (!('IntersectionObserver' in window)) return;
+    const live = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('live', e.isIntersecting)), { threshold: 0.2 });
+    document.querySelectorAll('.screen').forEach((el) => live.observe(el));
     const links = [...document.querySelectorAll('#nav a')];
     const spy = new IntersectionObserver((es) => es.forEach((e) => {
       if (e.isIntersecting) links.forEach((a) => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + e.target.id)));
