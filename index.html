@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://bostondrumming.com/">
 <meta name="theme-color" content="#2a2622">
 <!-- Bump on every update: open pages compare this with version.txt and refresh -->
-<meta name="site-version" content="2026-12-10.2">
+<meta name="site-version" content="2026-12-10.3">
 <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
 <link rel="manifest" href="site.webmanifest">
@@ -74,7 +74,7 @@ h3{font:700 28px/1.1 Caveat,cursive}
 .screen{aspect-ratio:16/9;background:repeating-linear-gradient(135deg,#2b2622 0 14px,#332d28 14px 28px);display:grid;place-items:center;color:#e9dfc8;position:relative}
 .screen svg{width:58px;height:58px}
 .screen small{position:absolute;left:12px;bottom:10px;font-size:13px}
-.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.screen iframe,.screen video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
 .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px;font:700 27px/1.1 Caveat,cursive}
 .cap span{font:400 22px Caveat,cursive;color:var(--red);white-space:nowrap}
 .cap-note{font-size:15px;color:var(--pencil);margin-top:4px}
@@ -150,7 +150,9 @@ noscript p{margin-top:24px}
 
 <script>
 /* ===== EDIT YOUR LOG HERE. Nothing else needs to change. =====
-   CLIPS:     paste a YouTube video ID (the part after v= in the link) into `youtube`.
+   CLIPS:     paste a YouTube video ID (the part after v= in the link) into `youtube`,
+              OR put a video file from your phone in the clips/ folder and set src: 'clips/snare-1.mp4'
+              (optional poster: 'clips/snare-1.jpg'). Keep files under ~50 MB and H.264 .mp4.
    JOURNEY:   add an entry at the TOP of the list each time something changes.
    TEMPO:     fill in started / now / goal as you measure them (e.g. '84 bpm').
    DONE:      add a rudiment name from RUDIMENTS once it is clean at tempo.
@@ -187,7 +189,13 @@ const SOCIALS = [];
   function clip(c, extra) {
     const fig = h('figure', 'taped' + (extra ? ' ' + extra : ''));
     const screen = h('div', 'screen');
-    if (c.youtube) {
+    if (c.src) {
+      const vid = document.createElement('video');
+      vid.src = c.src; vid.controls = true; vid.playsInline = true; vid.preload = 'metadata';
+      if (c.poster) vid.poster = c.poster;
+      vid.setAttribute('aria-label', c.title);
+      screen.append(vid);
+    } else if (c.youtube) {
       const f = document.createElement('iframe');
       f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.youtube);
       f.title = c.title; f.loading = 'lazy'; f.allowFullscreen = true;
