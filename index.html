@@ -1,1968 +1,264 @@
 <!DOCTYPE html>
-<html lang="en" class="bg-[#050404]" data-theme="ember">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Drumline portfolio: snare, tenors, bass and cymbals. Playing clips, progress and marching experience with the Alabama State and Florida A&amp;M bands.">
-  <link rel="canonical" href="https://bostondrumming.com/">
-  <meta name="theme-color" content="#100B0B">
-  <!-- Bump on every update: open pages compare this with the published copy and refresh -->
-  <meta name="site-version" content="2026-12-10.1">
-  <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
-  <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Boston Drumming Co. — Learn. Practice. Play.">
-  <meta property="og:description" content="Drumline portfolio: playing clips, progress and marching experience.">
-  <meta property="og:url" content="https://bostondrumming.com/">
-  <meta property="og:image" content="https://bostondrumming.com/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <title>Drumline Portfolio | Boston Drumming Co.</title>
-  <!-- Business details for search engines (no street address: lessons are online or at the student's location) -->
-  <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "MusicSchool",
-    "name": "Boston Drumming Co.",
-    "slogan": "Learn. Practice. Play.",
-    "description": "Online drumline lessons (snare, tenors, bass, cymbals) over Zoom or FaceTime. In-person lessons in the Chicagoland area coming soon.",
-    "url": "https://bostondrumming.com/",
-    "logo": "https://bostondrumming.com/brand/logo-mark.png",
-    "image": "https://bostondrumming.com/og-image.png",
-    "email": "Boston.drumming@icloud.com",
-    "priceRange": "$20–$40",
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Chicago"
-      },
-      {
-        "@type": "AdministrativeArea",
-        "name": "Chicagoland"
-      }
-    ],
-    "makesOffer": [
-      {
-        "@type": "Offer",
-        "price": "20",
-        "priceCurrency": "USD",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Digital drumline lesson, 30 min"
-        }
-      },
-      {
-        "@type": "Offer",
-        "price": "30",
-        "priceCurrency": "USD",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Digital drumline lesson, 60 min"
-        }
-      },
-      {
-        "@type": "Offer",
-        "price": "40",
-        "priceCurrency": "USD",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Digital drumline lesson, 90 min"
-        }
-      },
-      {"@type": "Offer", "price": "72", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Weekly digital drumline lessons, 30 min (4 per month)"}},
-      {"@type": "Offer", "price": "108", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Weekly digital drumline lessons, 60 min (4 per month)"}},
-      {"@type": "Offer", "price": "144", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Weekly digital drumline lessons, 90 min (4 per month)"}}
-    ]
-  }
-  </script>
-
-  <!-- Fonts are served from this site (assets/fonts, SIL Open Font License); the two used first are fetched early -->
-  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-
-  <style>
-    @font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/instrument-serif-latin-400-normal.woff2) format('woff2'); }
-    @font-face { font-family: 'Instrument Serif'; font-style: italic; font-weight: 400; font-display: swap; src: url(assets/fonts/instrument-serif-latin-400-italic.woff2) format('woff2'); }
-    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 300; font-display: swap; src: url(assets/fonts/plus-jakarta-sans-latin-300-normal.woff2) format('woff2'); }
-    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/plus-jakarta-sans-latin-400-normal.woff2) format('woff2'); }
-    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url(assets/fonts/plus-jakarta-sans-latin-500-normal.woff2) format('woff2'); }
-    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url(assets/fonts/plus-jakarta-sans-latin-600-normal.woff2) format('woff2'); }
-    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url(assets/fonts/plus-jakarta-sans-latin-700-normal.woff2) format('woff2'); }
-    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 800; font-display: swap; src: url(assets/fonts/plus-jakarta-sans-latin-800-normal.woff2) format('woff2'); }
-
-    .font-serif-custom { font-family: 'Instrument Serif', serif; }
-    .font-sans-custom  { font-family: 'Plus Jakarta Sans', sans-serif; }
-
-    .film-grain {
-      background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0);
-      background-size: 24px 24px;
-    }
-
-    /* ---- Animated gradient-wave background ----
-       Colours come from --c1/--c2/--c3, set per theme on <html> and <main data-theme="..."> */
-    [data-theme="ember"]    { --c1: #dc2626; --c2: #f59e0b; --c3: #7f1d1d; }
-    [data-theme="sunset"]   { --c1: #e11d48; --c2: #fb923c; --c3: #7c3aed; }
-    [data-theme="midnight"] { --c1: #4f46e5; --c2: #c026d3; --c3: #0e7490; }
-
-    /* Buttons and highlights follow the colour theme */
-    .accent-grad { background-image: linear-gradient(90deg, var(--c1), var(--c2)); }
-    .btn-accent {
-      background-image: linear-gradient(90deg, var(--c1), color-mix(in srgb, var(--c2) 60%, #000)); color: #fff;
-      text-shadow: 0 1px 2px rgba(0, 0, 0, .25);
-      box-shadow: 0 6px 22px -6px color-mix(in srgb, var(--c1) 60%, transparent);
-      transition: filter .2s, opacity .2s, transform .15s;
-    }
-    .btn-accent:hover:not(:disabled) { filter: brightness(1.1); }
-
-    .bg-waves { background: radial-gradient(120% 90% at 80% 100%, color-mix(in srgb, var(--c3) 35%, #0c0808), #0c0808 70%); transition: background 0.8s; }
-
-    .blob {
-      position: absolute; border-radius: 9999px; filter: blur(90px);
-      opacity: 0.45; will-change: transform; transition: background-color 0.8s;
-    }
-    .blob-1 { width: 55%; aspect-ratio: 1; left: -10%; top: -20%; background: var(--c1); animation: drift1 22s ease-in-out infinite alternate; }
-    .blob-2 { width: 50%; aspect-ratio: 1; right: -12%; top: 10%;  background: var(--c2); animation: drift2 26s ease-in-out infinite alternate; opacity: 0.35; }
-    .blob-3 { width: 60%; aspect-ratio: 1; left: 25%;  bottom: -35%; background: var(--c3); animation: drift3 30s ease-in-out infinite alternate; }
-    @keyframes drift1 { to { transform: translate(18%, 22%) scale(1.15); } }
-    @keyframes drift2 { to { transform: translate(-22%, 18%) scale(0.9); } }
-    @keyframes drift3 { to { transform: translate(-15%, -20%) scale(1.1); } }
-
-    .wave {
-      position: absolute; left: 0; bottom: 0; width: 200%; will-change: transform;
-      animation: waveFlow linear infinite;
-    }
-    .wave path { transition: fill 0.8s; }
-    .wave-1 { height: 46%; opacity: 0.30; animation-duration: 38s; }
-    .wave-2 { height: 36%; opacity: 0.35; animation-duration: 26s; animation-direction: reverse; }
-    .wave-3 { height: 24%; opacity: 0.45; animation-duration: 18s; }
-    .wave-1 path { fill: var(--c3); }
-    .wave-2 path { fill: var(--c1); }
-    .wave-3 path { fill: var(--c2); }
-    @keyframes waveFlow { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-    /* Phones and tablets (full-screen): the background is pinned to the screen so the waves stay
-       in view while scrolling, and raised so the top wave line sits a little below the middle */
-    @media (max-width: 1023px), (hover: none) and (pointer: coarse) {
-      /* top-anchored and taller than the screen, so it keeps going under Safari's see-through
-         toolbar (iOS 26) instead of stopping above it and leaving a black strip */
-      .bg-waves { position: fixed !important; top: 0; left: 0; right: 0; bottom: auto; height: calc(100vh + 160px); height: calc(100lvh + 160px); }
-      .wave { bottom: 160px; }
-      /* anything Safari still shows past the page (toolbar area, overscroll) uses the theme's warm tone, not black */
-      html[data-theme], html[data-theme] body { background-color: color-mix(in srgb, var(--c3) 28%, #0c0808); }
-      .blob   { filter: blur(70px); opacity: 0.5; }
-      .blob-1 { width: 130%; left: -40%; top: -4%; }
-      .blob-2 { width: 120%; right: -50%; top: 28%; }
-      .blob-3 { width: 140%; left: -20%; bottom: -8%; }
-      .wave-1 { height: 46vh; height: 46svh; width: 400%; }
-      .wave-2 { height: 36vh; height: 36svh; width: 400%; }
-      .wave-3 { height: 25vh; height: 25svh; width: 400%; }
-    }
-    /* Wide touch tablets: the waves don't need to be stretched as far */
-    @media (min-width: 1024px) and (hover: none) and (pointer: coarse) {
-      .blob-1 { width: 55%; left: -10%; top: -20%; }
-      .blob-2 { width: 50%; right: -12%; top: 10%; }
-      .blob-3 { width: 60%; left: 25%; bottom: -35%; }
-      .wave-1, .wave-2, .wave-3 { width: 200%; }
-    }
-
-    /* Fade-in for the booking step being shown (hidden steps use the `hidden` attribute,
-       so they take up no space at all, which avoids iOS Safari sizing the card around them) */
-    .step-enter { animation: stepIn 0.28s cubic-bezier(0.4, 0, 0.2, 1); }
-    @keyframes stepIn { from { opacity: 0; transform: translateY(6px) scale(0.99); } }
-
-    [hidden] { display: none !important; }
-
-    /* Per session | Subscription switch: sliding knob, options glide in */
-    .mode-knob { transition: transform .35s cubic-bezier(.3,1.25,.5,1); }
-    .slide-from-right { animation: slideFromRight .35s cubic-bezier(.2,.8,.2,1); }
-    .slide-from-left  { animation: slideFromLeft .35s cubic-bezier(.2,.8,.2,1); }
-    @keyframes slideFromRight { from { opacity: 0; transform: translateX(28px); } }
-    @keyframes slideFromLeft  { from { opacity: 0; transform: translateX(-28px); } }
-
-
-    /* Full-screen on phones and tablets: pad for the notch and home-bar area (0 on computers) */
-    main { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
-    /* Touch tablets held sideways are as wide as laptops: keep them full-screen too */
-    @media (min-width: 1024px) and (hover: none) and (pointer: coarse) {
-      body { padding: 0 !important; }
-      main { max-width: none !important; min-height: 100svh !important; border-radius: 0 !important; border: 0 !important; box-shadow: none !important; }
-    }
-
-    /* "Pick a date / time" hints: only iPhone/iPad leave empty pickers blank, so show them there only */
-    [data-empty-hint] { display: none; }
-    /* Make the native date picker icon visible on the dark background */
-    input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.85); cursor: pointer; }
-    input[type="date"], input[type="time"] { color-scheme: dark; min-width: 0; max-width: 100%; }
-    /* iOS Safari gives date inputs a built-in minimum width and centred text; make them behave like the other fields */
-    @supports (-webkit-touch-callout: none) {
-      input[type="date"], input[type="time"] { -webkit-appearance: none; appearance: none; display: block; min-height: 2.9rem; }
-      input[type="date"]::-webkit-date-and-time-value, input[type="time"]::-webkit-date-and-time-value { text-align: left; }
-      [data-empty-hint] { display: block; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .blob, .wave { animation: none !important; }
-      .step-enter { animation: none !important; }
-      #hThumb, .mode-knob { transition: none !important; }
-      .slide-from-left, .slide-from-right { animation: none !important; }
-    }
-  </style>
-
-  <!-- Tailwind styles, built from this page. After changing classes in index.html, run: npm run build:css -->
-  <link rel="stylesheet" href="assets/site.css?v=2026-12-10.1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Boston Drumming Co. | A drummer's practice log</title>
+<meta name="description" content="Follow a drummer's journey: practice clips, tempo progress and the 40 rudiments. Snare, tenors, bass and cymbals, trained with the Alabama State and Florida A&amp;M bands.">
+<link rel="canonical" href="https://bostondrumming.com/">
+<meta name="theme-color" content="#2a2622">
+<!-- Bump on every update: open pages compare this with version.txt and refresh -->
+<meta name="site-version" content="2026-12-10.2">
+<link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Boston Drumming Co. | A drummer's practice log">
+<meta property="og:description" content="Practice clips, tempo progress and the 40 rudiments. Follow the journey.">
+<meta property="og:url" content="https://bostondrumming.com/">
+<meta property="og:image" content="https://bostondrumming.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Boston Drumming Co.","url":"https://bostondrumming.com/","description":"A drummer's practice log: clips, progress and the 40 rudiments.","slogan":"Learn. Practice. Play.","email":"Boston.drumming@icloud.com"}
+</script>
+<link rel="preload" href="assets/fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@font-face{font-family:Caveat;font-weight:400;font-display:swap;src:url(assets/fonts/caveat-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Caveat;font-weight:700;font-display:swap;src:url(assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-weight:400;font-display:swap;src:url(assets/fonts/libre-franklin-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-weight:600;font-display:swap;src:url(assets/fonts/libre-franklin-latin-600-normal.woff2) format("woff2")}
+:root{--paper:#f2ead6;--card:#fffdf5;--desk:#2a2622;--ink:#26231f;--pencil:#5b564e;--red:#b3261e;--tape:#e9d9a0;--line:rgba(60,90,120,.16);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scrollbar-color:#8a7f6e var(--desk);-webkit-text-size-adjust:100%}
+body{background:var(--desk);color:var(--ink);font:400 17px/1.55 "Libre Franklin",system-ui,sans-serif;padding:clamp(8px,3vw,40px)}
+::selection{background:#f1d34a;color:var(--ink)}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
+.book{max-width:1180px;margin:auto;background:var(--paper);border-radius:6px 14px 14px 6px;box-shadow:0 2px 0 #0003,0 24px 40px -12px #000a;position:relative;
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px;padding:clamp(18px,4vw,56px) clamp(18px,5vw,64px) 56px clamp(44px,8vw,110px)}
+.book::before{content:"";position:absolute;left:clamp(32px,6vw,86px);top:0;bottom:0;width:2px;background:#b3261e66}
+.holes{position:absolute;left:10px;top:60px;bottom:60px;display:flex;flex-direction:column;justify-content:space-around}
+.holes i{width:16px;height:16px;border-radius:50%;background:var(--desk);box-shadow:inset 0 2px 3px #000a}
+@media(max-width:640px){.holes{display:none}.book{padding-left:clamp(40px,10vw,56px)}}
+.bar{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.brand{display:inline-block;background:var(--ink);color:var(--paper);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;font:700 26px Caveat,cursive}
+nav a{text-decoration:none;padding:2px 2px;border-bottom:2.5px solid transparent;transition:border-color .2s}
+nav a:hover{border-color:var(--red)}
+h1{font:700 clamp(64px,11vw,148px)/.82 Caveat,cursive;margin:28px 0 8px}
+h1 em{font-style:normal;color:var(--red);display:inline-block;transform:rotate(-3deg);text-decoration:underline wavy var(--red) 3px;text-underline-offset:10px}
+h2{font:700 clamp(40px,6vw,64px)/1 Caveat,cursive;margin-bottom:6px}
+h3{font:700 28px/1.1 Caveat,cursive}
+.sec{margin-top:clamp(64px,9vw,110px);scroll-margin-top:16px}
+.note{color:var(--pencil);max-width:48ch}
+.top{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center;margin-top:24px}
+@media(max-width:860px){.top{grid-template-columns:1fr}}
+.date{font:400 28px Caveat,cursive;color:var(--pencil);margin-top:34px}
+.date b{color:var(--red)}
+.sticking{margin:26px 0 4px;display:flex;gap:10px;flex-wrap:wrap;font:700 34px Caveat,cursive}
+.sticking span{width:38px;text-align:center;border-bottom:3px solid var(--ink);position:relative}
+.sticking .acc::before{content:">";position:absolute;top:-24px;left:0;right:0;color:var(--red);font:700 26px Caveat,cursive}
+.sticking .l{color:var(--pencil)}
+.btn{display:inline-block;margin-top:22px;background:var(--red);color:#fff;font-weight:600;font-size:16px;padding:14px 26px;border-radius:4px;text-decoration:none;box-shadow:0 6px 14px -6px #b3261e99;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 18px -8px #b3261eaa}
+.taped{position:relative;background:#fff;padding:14px 14px 18px;box-shadow:0 10px 22px -10px #0008,0 1px 2px #0004;transform:rotate(var(--r,1.5deg));transition:transform .3s var(--ease)}
+.taped:hover{transform:rotate(0) translateY(-4px)}
+.taped::before,.taped::after{content:"";position:absolute;width:86px;height:26px;background:var(--tape);opacity:.88;top:-12px;box-shadow:0 1px 2px #0003}
+.taped::before{left:-18px;transform:rotate(-38deg)}
+.taped::after{right:-18px;transform:rotate(36deg)}
+@media(max-width:480px){.taped::before{left:-8px}.taped::after{right:-8px}}
+.hero-clip{animation:tapein .9s var(--ease) both .15s}
+@keyframes tapein{from{opacity:0;transform:translateY(-24px) rotate(7deg)}to{opacity:1;transform:translateY(0) rotate(var(--r,1.5deg))}}
+.screen{aspect-ratio:16/9;background:repeating-linear-gradient(135deg,#2b2622 0 14px,#332d28 14px 28px);display:grid;place-items:center;color:#e9dfc8;position:relative}
+.screen svg{width:58px;height:58px}
+.screen small{position:absolute;left:12px;bottom:10px;font-size:13px}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px;font:700 27px/1.1 Caveat,cursive}
+.cap span{font:400 22px Caveat,cursive;color:var(--red);white-space:nowrap}
+.cap-note{font-size:15px;color:var(--pencil);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:48px 34px;margin-top:42px}
+.grid .taped:nth-child(3n+1){--r:-1.6deg}.grid .taped:nth-child(3n+2){--r:1.2deg}.grid .taped:nth-child(3n){--r:-.5deg}
+.entries{list-style:none;padding:0;margin-top:30px;max-width:760px}
+.entry{display:grid;grid-template-columns:120px 1fr;gap:6px 24px;padding:22px 0;border-bottom:1.5px solid #26231f44}
+@media(max-width:560px){.entry{grid-template-columns:1fr}}
+.entry time{font:700 28px/1.1 Caveat,cursive;color:var(--red)}
+.entry p{color:var(--pencil);margin-top:4px}
+.entry.next h3,.entry.next p{opacity:.75}
+.tablewrap{overflow-x:auto;margin-top:26px}
+table{border-collapse:collapse;width:100%;max-width:720px;font:400 25px Caveat,cursive}
+th{font:600 13px "Libre Franklin",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-align:left;color:var(--pencil);padding:6px 10px;border-bottom:2px solid var(--ink)}
+td{padding:6px 10px;border-bottom:1.5px solid #26231f55}
+td:nth-child(n+2){color:var(--red);width:22%}
+.rud{columns:3 250px;column-gap:40px;margin-top:26px;list-style:none;padding:0;font:400 24px/1.55 Caveat,cursive}
+.rud li{display:flex;gap:12px;align-items:center;break-inside:avoid;border-bottom:1.5px solid #26231f33}
+.rud i{width:19px;height:19px;border:2.5px solid var(--ink);border-radius:3px;flex:none;display:grid;place-items:center;color:var(--red);font:700 24px/1 Caveat,cursive;font-style:normal}
+.rud li.done{color:var(--red)}
+.rud li.done i{border-color:var(--red)}
+.count{font:700 30px Caveat,cursive;color:var(--red);margin-top:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.card{background:var(--card);padding:24px 26px;box-shadow:0 8px 18px -10px #0007;transform:rotate(-1deg);border-top:6px solid var(--red)}
+.card:nth-child(2){transform:rotate(1.2deg)}
+.card h3{font-size:32px;margin-bottom:6px}
+.slip{margin-top:clamp(64px,9vw,110px);background:var(--card);padding:clamp(24px,4vw,44px) clamp(24px,4vw,44px) 60px;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),96% 100%,92% calc(100% - 10px),88% 100%,84% calc(100% - 10px),80% 100%,76% calc(100% - 10px),72% 100%,68% calc(100% - 10px),64% 100%,60% calc(100% - 10px),56% 100%,52% calc(100% - 10px),48% 100%,44% calc(100% - 10px),40% 100%,36% calc(100% - 10px),32% 100%,28% calc(100% - 10px),24% 100%,20% calc(100% - 10px),16% 100%,12% calc(100% - 10px),8% 100%,4% calc(100% - 10px),0 100%)}
+.slip .links{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 22px;font:700 26px Caveat,cursive}
+.foot{margin-top:56px;color:var(--pencil);font-size:14px}
+noscript p{margin-top:24px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="min-h-screen w-full text-[#F5EFE6] font-sans-custom antialiased p-0 flex flex-col bg-[#050404]">
+<body>
+<div class="book"><div class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
-  <!-- Cancellation & refund policy (opened from the footer and the booking form) -->
-  <dialog id="policyDialog" aria-labelledby="policyTitle" class="w-[calc(100%-2rem)] max-w-md p-0 rounded-3xl bg-[#140D0D] text-[#F5EFE6] border border-red-500/30 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm">
-    <div class="p-6 sm:p-7 space-y-4">
-      <div class="flex items-start justify-between gap-4">
-        <h2 id="policyTitle" class="font-serif-custom text-3xl leading-none">Cancellation &amp; refunds</h2>
-        <button type="button" id="policyClose" class="text-stone-400 hover:text-white text-2xl leading-none -mt-3 -mr-3 p-3" aria-label="Close">×</button>
-      </div>
-      <ul class="space-y-3 text-sm text-stone-200 font-light leading-relaxed">
-        <li class="flex gap-3"><span aria-hidden="true">✅</span><span><strong class="font-semibold text-white">Cancel at least 24 hours before your lesson</strong> and you’ll get a full refund.</span></li>
-        <li class="flex gap-3"><span aria-hidden="true">⏰</span><span>Cancellations made less than 24 hours before the lesson aren’t refunded.</span></li>
-        <li class="flex gap-3"><span aria-hidden="true">🔁</span><span><strong class="font-semibold text-white">If I can’t make your lesson</strong> on the scheduled day, we’ll reschedule it for a time that works for you.</span></li>
-        <li class="flex gap-3"><span aria-hidden="true">📅</span><span><strong class="font-semibold text-white">Weekly plans:</strong> billed monthly for 4 lessons. Cancel anytime from <a class="text-red-300 underline" href="https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00" target="_blank" rel="noopener">your plan page</a>; your plan runs to the end of the month you’ve paid for, and that month isn’t refunded.</span></li>
-        <li data-inperson-only class="flex gap-3"><span aria-hidden="true">🚗</span><span><strong class="font-semibold text-white">In-person travel:</strong> free within 10 driving miles, then $1 per mile, up to 15 miles. The travel fee is added to your online payment, or paid at the lesson if you pay in person.</span></li>
-        <li class="flex gap-3"><span aria-hidden="true">✉️</span><span>To cancel, email <a class="text-red-300 underline" href="mailto:Boston.drumming@icloud.com">Boston.drumming@icloud.com</a> with your booking number (for example BD-1205-K7Q2).</span></li>
-        <li class="flex gap-3"><span aria-hidden="true">💳</span><span>Refunds go back to the card or account you paid with, usually within 5–10 business days.</span></li>
-      </ul>
-      <button type="button" id="policyOk" class="w-full py-3 rounded-full btn-accent font-bold text-xs uppercase tracking-wider">Got it</button>
-    </div>
-  </dialog>
+<div class="bar">
+ <a class="brand" href="./">Boston Drumming Co. · Practice log</a>
+ <nav aria-label="Sections"><a href="#clips">Clips</a><a href="#journey">Journey</a><a href="#tempo">Tempo</a><a href="#rudiments">Rudiments</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div>
 
-  <!-- Review form (footer link, or open the site with ?review to show it straight away) -->
-  <dialog id="reviewDialog" aria-labelledby="reviewTitle" class="w-[calc(100%-2rem)] max-w-md p-0 rounded-3xl bg-[#140D0D] text-[#F5EFE6] border border-red-500/30 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm">
-    <form id="reviewForm" class="p-6 sm:p-7 space-y-4" novalidate>
-      <div class="flex items-start justify-between gap-4">
-        <h2 id="reviewTitle" class="font-serif-custom text-3xl leading-none">Leave a review</h2>
-        <button type="button" data-close-dialog class="text-stone-400 hover:text-white text-2xl leading-none -mt-3 -mr-3 p-3" aria-label="Close">×</button>
-      </div>
-      <div id="reviewFields" class="space-y-3">
-        <fieldset>
-          <legend class="text-[10px] uppercase tracking-wider text-stone-400 font-semibold block mb-1">Your rating</legend>
-          <div id="reviewStars" class="flex gap-1" role="radiogroup" aria-label="Rating out of 5"></div>
-        </fieldset>
-        <div>
-          <label for="reviewName" class="text-[10px] uppercase tracking-wider text-stone-400 font-semibold block mb-1">Your name</label>
-          <input type="text" id="reviewName" autocomplete="name" maxlength="60" placeholder="e.g. Jordan T." class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-base sm:text-xs text-[#FDFBF7] focus:border-red-400 focus:outline-none" />
-        </div>
-        <div>
-          <label for="reviewText" class="text-[10px] uppercase tracking-wider text-stone-400 font-semibold block mb-1">Your review</label>
-          <textarea id="reviewText" rows="4" maxlength="800" placeholder="How did your lessons go?" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-base sm:text-xs text-[#FDFBF7] focus:border-red-400 focus:outline-none resize-none"></textarea>
-        </div>
-        <label class="flex items-start gap-2 text-[11px] text-stone-300 cursor-pointer">
-          <input type="checkbox" id="reviewConsent" checked class="accent-red-500 w-3.5 h-3.5 mt-0.5"> It’s OK to show my review and first name on the website
-        </label>
-        <input type="text" id="reviewHp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
-        <button type="submit" id="reviewSubmit" disabled class="w-full py-3 rounded-full btn-accent font-bold text-xs uppercase tracking-wider disabled:opacity-35 disabled:cursor-not-allowed">Pick a rating</button>
-        <p id="reviewError" class="hidden text-[11px] text-red-300 text-center" role="alert"></p>
-      </div>
-      <div id="reviewThanks" class="space-y-3 text-center" hidden>
-        <p class="text-4xl" aria-hidden="true">🥁</p>
-        <p class="text-sm text-stone-200">Thank you! Your review was sent.</p>
-        <button type="button" data-close-dialog class="w-full py-3 rounded-full btn-accent font-bold text-xs uppercase tracking-wider">Close</button>
-      </div>
-    </form>
-  </dialog>
+<header class="top">
+ <div>
+  <h1>Learn.<br>Practice.<br><em>Play.</em></h1>
+  <p class="date">Entry · <b id="todayDate">Dec 10, 2026</b></p>
+  <p class="note">Snare, tenors, bass and cymbals. Three years marching, training with the Alabama State and Florida A&amp;M bands. This notebook is the work in progress, in public. Come back to watch it improve.</p>
+  <div class="sticking" role="img" aria-label="Sticking pattern: right left right right left left right left, with accents"><span class="acc">R</span><span class="l">L</span><span>R</span><span class="acc">R</span><span class="l">L</span><span class="l">L</span><span class="acc">R</span><span class="l">L</span></div>
+  <a class="btn" href="#clips">Flip to the clips</a>
+ </div>
+ <div id="featured"></div>
+</header>
 
-  <!-- Shown when Stripe sends the student back with ?paid=1 -->
-  <div id="paidBanner" role="status" hidden class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-md px-4 py-3 rounded-2xl bg-emerald-500/15 border border-emerald-400/40 backdrop-blur-xl text-emerald-100 text-xs font-medium shadow-2xl flex items-center gap-3">
-    <span class="text-lg" aria-hidden="true">✅</span>
-    <span id="paidBannerText" class="flex-1">Payment received. Thank you! Stripe has emailed your receipt, and I’ll be in touch to confirm your lesson.</span>
-    <button type="button" id="paidBannerClose" class="text-emerald-200 hover:text-white text-base leading-none" aria-label="Dismiss">×</button>
-  </div>
+<section class="sec" id="clips" aria-labelledby="clipsH"><h2 id="clipsH">This week's reps</h2><p class="note">Short takes, no edits. Taped in as I record them.</p><div class="grid" id="clipGrid"></div></section>
 
-  <!-- MAIN CARD -->
-  <main data-theme="ember" class="relative w-full min-h-[100svh] overflow-hidden flex flex-col lg:flex-row bg-[#100B0B] lg:px-[max(0px,calc((100vw-1300px)/2))]">
+<section class="sec" id="journey" aria-labelledby="journeyH"><h2 id="journeyH">The journey so far</h2><p class="note">One entry each time something changes. Newest first.</p><ol class="entries" id="entries"></ol></section>
 
-    <!-- Animated gradient-wave background -->
-    <div class="bg-waves absolute inset-0 z-0 overflow-hidden pointer-events-none" aria-hidden="true">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-      <svg class="wave wave-1" viewBox="0 0 2880 320" preserveAspectRatio="none"><path d="M0 160 C 240 80, 480 80, 720 160 S 1200 240, 1440 160 S 1920 80, 2160 160 S 2640 240, 2880 160 V 320 H 0 Z"/></svg>
-      <svg class="wave wave-2" viewBox="0 0 2880 320" preserveAspectRatio="none"><path d="M0 160 C 240 80, 480 80, 720 160 S 1200 240, 1440 160 S 1920 80, 2160 160 S 2640 240, 2880 160 V 320 H 0 Z"/></svg>
-      <svg class="wave wave-3" viewBox="0 0 2880 320" preserveAspectRatio="none"><path d="M0 160 C 240 80, 480 80, 720 160 S 1200 240, 1440 160 S 1920 80, 2160 160 S 2640 240, 2880 160 V 320 H 0 Z"/></svg>
-      <!-- Darken behind the headline so text stays readable -->
-      <div class="absolute inset-0 bg-gradient-to-r from-[#0C0808]/85 via-[#0C0808]/35 to-transparent"></div>
-      <div class="absolute inset-0 film-grain"></div>
-    </div>
+<section class="sec" id="tempo" aria-labelledby="tempoH"><h2 id="tempoH">Tempo log</h2><p class="note">Where I started, where I am, where I'm going. Blanks get filled in as I measure them.</p>
+ <div class="tablewrap"><table><thead><tr><th scope="col">Rudiment</th><th scope="col">Started</th><th scope="col">Now</th><th scope="col">Goal</th></tr></thead><tbody id="tempoRows"></tbody></table></div></section>
 
-    <!-- Colour theme switcher -->
-    <div class="absolute top-4 right-5 z-30">
-      <button type="button" id="bgSwitchBtn" class="px-3.5 py-1.5 rounded-full bg-black/50 hover:bg-black/70 border border-red-500/30 text-[10px] font-medium text-red-200/90 backdrop-blur-md transition flex items-center gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-red-400" aria-label="Change colour theme">
-        <span aria-hidden="true">🎨</span> <span id="bgLabel">Ember</span>
-      </button>
-    </div>
+<section class="sec" id="rudiments" aria-labelledby="rudH"><h2 id="rudH">The 40 rudiments</h2><p class="note">Checked off once it's clean at tempo.</p><p class="count" id="rudCount"></p><ul class="rud" id="rud"></ul></section>
 
-    <!-- LEFT COLUMN: Intro -->
-    <section class="relative z-10 w-full lg:w-5/12 p-6 pt-16 sm:p-10 sm:pt-16 lg:p-12 flex flex-col justify-between gap-8 [@media(min-width:1024px)_and_(max-height:820px)]:py-8 [@media(min-width:1024px)_and_(max-height:820px)]:gap-5">
+<section class="sec" id="about" aria-labelledby="aboutH"><h2 id="aboutH">Notes from the band room</h2>
+ <div class="about"><div class="card"><h3>3 years marching</h3><p>Drumline fundamentals, sectionals and show rehearsals.</p></div>
+ <div class="card"><h3>Alabama State · Florida A&amp;M</h3><p>Trained with the bands and took part in band camp.</p></div></div></section>
 
-      <div class="flex items-center gap-3">
-        <picture class="shrink-0">
-          <source srcset="brand/logo-mark.svg" media="(prefers-reduced-motion: reduce)">
-          <img src="brand/logo-mark-animated.svg" alt="Boston Drumming logo" width="48" height="48" class="w-12 h-12 shrink-0 drop-shadow-[0_4px_14px_rgba(239,68,68,0.35)]">
-        </picture>
-        <div>
-          <span class="text-xs uppercase tracking-[0.22em] text-red-300 font-semibold block">Boston Drumming Co.</span>
-          <span class="text-xs text-stone-300/90 font-light">Drumming, coaching, and fun.</span>
-        </div>
-      </div>
+<section class="slip" id="contact" aria-labelledby="contactH"><h2 id="contactH">Want to jam, march together, or talk drums?</h2><p class="note">Drop me a line.</p>
+ <a class="btn" href="mailto:Boston.drumming@icloud.com">Email me</a><div class="links" id="socials"></div>
+ <p class="foot" style="margin-top:22px">Lessons aren't open right now. <a href="https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00" target="_blank" rel="noopener">Manage an existing plan</a></p></section>
+<p class="foot">© Boston Drumming Co. · <span data-site-version></span></p>
+<noscript><p>This page needs JavaScript to show the clips and the log.</p></noscript>
+</div>
 
-      <div class="lg:my-auto py-2">
-        <h1 class="font-serif-custom text-5xl sm:text-6xl lg:text-[clamp(52px,8.5vh,72px)] text-[#FDFBF7] leading-[0.96] tracking-tight mb-4">
-          Learn.<br>
-          Practice.<br>
-          <span class="italic bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 bg-clip-text text-transparent drop-shadow-[0_2px_15px_rgba(251,191,36,0.35)]">Play.</span>
-        </h1>
+<script>
+/* ===== EDIT YOUR LOG HERE. Nothing else needs to change. =====
+   CLIPS:     paste a YouTube video ID (the part after v= in the link) into `youtube`.
+   JOURNEY:   add an entry at the TOP of the list each time something changes.
+   TEMPO:     fill in started / now / goal as you measure them (e.g. '84 bpm').
+   DONE:      add a rudiment name from RUDIMENTS once it is clean at tempo.
+   SOCIALS:   add { label: 'Instagram', url: 'https://...' } to show links. */
+const CLIPS = [
+  { title: 'Snare cadence', tempo: '', note: 'Latest take. Add the date and what I am fixing next.', youtube: '' },
+  { title: 'Rudiment run',  tempo: '', note: 'Add the date and one thing to fix.', youtube: '' },
+  { title: 'Tenor feature', tempo: '', note: 'Add the date and one thing to fix.', youtube: '' },
+  { title: 'Bass line',     tempo: '', note: 'Add the date and one thing to fix.', youtube: '' },
+  { title: 'Cymbal part',   tempo: '', note: 'Add the date and one thing to fix.', youtube: '' },
+  { title: 'Then vs. now',  tempo: 'side by side', note: 'Same piece, earlier and today.', youtube: '' }
+];
+const JOURNEY = [
+  { date: 'Next', title: 'Record the first clip', note: 'Film one short snare take and tape it in above. Placeholder: replace this entry.', next: true },
+  { date: 'Dec 10, 2026', title: 'Started this practice log', note: 'Rebuilt my site as a notebook so you can follow the work, not just the highlights.' }
+];
+const TEMPO = [
+  { name: 'Single paradiddle', start: '', now: '', goal: '' },
+  { name: 'Double stroke roll', start: '', now: '', goal: '' },
+  { name: 'Flam accent', start: '', now: '', goal: '' }
+];
+const RUDIMENTS = ['Single stroke roll','Single stroke four','Single stroke seven','Multiple bounce roll','Triple stroke roll','Double stroke open roll','Five stroke roll','Six stroke roll','Seven stroke roll','Nine stroke roll','Ten stroke roll','Eleven stroke roll','Thirteen stroke roll','Fifteen stroke roll','Seventeen stroke roll','Flam','Flam accent','Flam tap','Flammacue','Flam paradiddle','Single flammed mill','Flam paradiddle-diddle','Pataflafla','Swiss army triplet','Inverted flam tap','Flam drag','Drag (ruff)','Single drag tap','Double drag tap','Lesson 25','Single dragadiddle','Drag paradiddle #1','Drag paradiddle #2','Single ratamacue','Double ratamacue','Triple ratamacue','Single paradiddle','Double paradiddle','Triple paradiddle','Single paradiddle-diddle'];
+const DONE = [];
+const SOCIALS = [];
 
-        <p class="text-sm sm:text-base text-stone-200/90 font-light leading-relaxed max-w-sm mb-4">
-          Snare, tenors, bass and cymbals. Clips, progress and the work behind them.
-        </p>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+  const blank = (v) => v || '__';
+  const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
 
-        <div id="about" class="max-w-md mb-5 p-4 rounded-2xl bg-black/35 border border-white/10 backdrop-blur-sm">
-          <h2 class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">About me</h2>
-          <p class="mt-1.5 text-sm text-stone-200/90 font-light leading-relaxed">
-            I’ve been marching for 3 years, training with the bands at Alabama State University and Florida A&amp;M University and taking part in their band camps. This page is my progress so far, in public.
-          </p>
-          <ul class="mt-3 flex flex-wrap gap-1.5 text-xs font-medium">
-            <li class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-stone-200">3 years marching</li>
-            <li class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-stone-200">Alabama State</li>
-            <li class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-stone-200">Florida A&amp;M</li>
-          </ul>
-        </div>
+  $('todayDate').textContent = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 
-        <div id="reviewsSection" class="max-w-md mb-5 space-y-2" hidden>
-          <h2 class="text-[10px] uppercase tracking-[0.2em] text-red-400 font-semibold">What students say</h2>
-          <div id="reviewsList" class="space-y-2"></div>
-        </div>
-
-        <a href="#clips" class="inline-block px-7 py-3.5 rounded-full btn-accent font-bold text-sm tracking-wide shadow-xl transition active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Watch the clips</a>
-      </div>
-
-      <div class="pt-3 border-t border-red-500/15 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs text-stone-300">
-        <span>✦ Snare / Tenors / Bass / Cymbals</span>
-        <a data-questions-link href="mailto:Boston.drumming@icloud.com" class="text-red-300 font-medium hover:text-red-200 hover:underline">Email me →</a>
-      </div>
-    </section>
-
-    <!-- RIGHT COLUMN: Booking panel -->
-    <!-- RIGHT COLUMN: featured clip -->
-    <section class="relative z-10 w-full lg:w-7/12 p-4 sm:p-8 lg:p-10 lg:pt-20 flex justify-center items-center" aria-label="Featured clip">
-      <div id="featuredClip" class="w-full max-w-[640px]"></div>
-    </section>
-
-    <!-- Lessons booking: switched off while the site is a portfolio. Set CONFIG.lessonsEnabled to true to bring it back. -->
-    <section id="lessonsSection" style="display:none" class="relative z-10 w-full lg:w-7/12 p-4 sm:p-8 lg:p-10 lg:pt-20 flex justify-center" aria-labelledby="bookingTitle">
-
-      <div id="bookingPanel" class="my-auto w-full max-w-[540px] bg-[#140D0D]/90 border border-red-500/25 rounded-[30px] p-5 sm:p-7 backdrop-blur-xl shadow-2xl transition-all duration-300 flex flex-col scroll-mt-4">
-
-        <div class="flex-1 flex flex-col justify-between min-w-0">
-
-          <!-- Header + step dots -->
-          <div class="flex items-center justify-between border-b border-red-500/15 pb-3 mb-4">
-            <div>
-              <span class="text-[10px] uppercase tracking-[0.2em] text-red-400 font-bold block" id="stepSubtitle" aria-live="polite">Step 1 of 3 • Format</span>
-              <h2 id="bookingTitle" class="font-serif-custom text-2xl sm:text-3xl text-[#FDFBF7] leading-none mt-0.5">Book a session</h2>
-            </div>
-            <nav class="flex items-center gap-1.5" aria-label="Booking steps">
-              <button type="button" data-step-dot="1" class="w-5 h-1.5 rounded-full bg-red-500 transition-all" aria-label="Step 1: Format"></button>
-              <button type="button" data-step-dot="2" class="w-2 h-1.5 rounded-full bg-white/20 transition-all" aria-label="Step 2: Duration"></button>
-              <button type="button" data-step-dot="3" class="w-2 h-1.5 rounded-full bg-white/20 transition-all" aria-label="Step 3: When and where"></button>
-              <button type="button" data-step-dot="4" class="w-2 h-1.5 rounded-full bg-white/20 transition-all" aria-label="Step 4: Your details"></button>
-            </nav>
-          </div>
-
-          <!-- Instrument picker -->
-          <div class="mb-4">
-            <span id="hRailLabel" class="text-[10px] uppercase tracking-wider text-stone-400 font-semibold block mb-1.5">Instrument focus</span>
-            <div id="hRail" role="radiogroup" aria-labelledby="hRailLabel" class="relative grid grid-cols-4 p-1 rounded-full bg-white/[0.04] border border-white/10 select-none">
-              <div id="hThumb" aria-hidden="true" class="absolute top-1 bottom-1 left-0 rounded-full accent-grad shadow-[0_2px_12px_rgba(239,68,68,0.4)] transition-transform duration-200 ease-out"></div>
-              <!-- Buttons are rendered from the `instruments` array -->
-            </div>
-          </div>
-
-          <!-- Pages -->
-          <div class="relative sm:min-h-[250px] flex flex-col sm:justify-center">
-
-            <!-- PAGE 1: Format -->
-            <div id="page1" class="step-page space-y-3">
-              <p class="text-xs text-stone-300 font-medium">Choose session format:</p>
-              <div id="formatButtonsContainer" class="space-y-3"></div>
-            </div>
-
-            <!-- PAGE 2: Duration -->
-            <div id="page2" class="step-page space-y-3" hidden>
-              <button type="button" data-go="1" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-white/15 bg-white/[0.04] hover:border-red-400/70 hover:bg-red-500/10 text-[11px] font-semibold text-stone-200 transition" aria-label="Back to format">← Back</button>
-              <p class="text-xs text-stone-300 font-medium" id="page2FormatTitle">Select session length:</p>
-              <div id="rateButtonsContainer" class="space-y-2.5"></div>
-            </div>
-
-            <form id="bookingForm" novalidate>
-            <!-- PAGE 3: When & where -->
-            <div id="page3" class="step-page space-y-4" hidden>
-              <button type="button" data-go="2" class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-white/15 bg-white/[0.04] hover:border-red-400/70 hover:bg-red-500/10 text-xs font-semibold text-stone-200 transition" aria-label="Back to lesson length">← Back</button>
-              <p id="choiceSummary" class="text-sm font-semibold text-red-200 bg-red-500/10 border border-red-500/25 rounded-xl px-3 py-1.5 leading-snug w-fit max-w-full">—</p>
-
-              <div>
-                <label for="sessionDateInput" id="dateLabel" class="text-xs uppercase tracking-wider text-stone-400 font-semibold block mb-1.5">Preferred date &amp; time</label>
-                <div class="grid grid-cols-[minmax(0,1fr)_9.5rem] max-[379px]:grid-cols-1 sm:grid-cols-[minmax(0,1fr)_11rem] gap-2">
-                  <div class="relative min-w-0">
-                    <input type="date" id="sessionDateInput" required aria-describedby="availHint" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none min-h-[3.25rem]" />
-                    <span data-empty-hint="sessionDateInput" class="absolute left-4 top-1/2 -translate-y-1/2 text-base text-stone-500 pointer-events-none" aria-hidden="true">Pick a date</span>
-                  </div>
-                  <!-- Apple's own time wheel on iPhone/iPad; the site checks the time is within lesson hours -->
-                  <label for="timeInput" class="sr-only">Lesson start time</label>
-                  <div class="relative min-w-0">
-                    <input type="time" id="timeInput" step="1800" disabled aria-describedby="timeError availHint" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none min-h-[3.25rem] disabled:opacity-50" />
-                    <span data-empty-hint="timeInput" class="absolute left-4 top-1/2 -translate-y-1/2 text-base text-stone-500 pointer-events-none" aria-hidden="true">Pick a time</span>
-                  </div>
-                </div>
-                <p id="timeError" class="mt-1.5 text-sm text-red-300" role="alert" hidden></p>
-                <label class="mt-2 flex items-center gap-2.5 text-sm text-stone-300 cursor-pointer w-fit">
-                  <input type="checkbox" id="flexibleTime" class="accent-red-500 w-4 h-4"> I’m flexible on time
-                </label>
-                <p id="availHint" class="mt-1.5 text-xs text-stone-400">Book at least a day ahead · Weekdays 5–9 PM · Weekends 9 AM–8 PM</p>
-              </div>
-
-              <fieldset id="addressBlock" class="space-y-2" hidden>
-                <legend class="text-xs uppercase tracking-wider text-stone-400 font-semibold block mb-1.5">Lesson address</legend>
-                <div>
-                  <label for="clientStreet" class="sr-only">Street address</label>
-                  <input type="text" id="clientStreet" autocomplete="address-line1" placeholder="Street address" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                </div>
-                <div class="grid grid-cols-[1fr_8rem] gap-2">
-                  <div>
-                    <label for="clientCity" class="sr-only">City</label>
-                    <input type="text" id="clientCity" autocomplete="address-level2" placeholder="City" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                  </div>
-                  <div>
-                    <label for="clientZip" class="sr-only">ZIP code</label>
-                    <input type="text" id="clientZip" autocomplete="postal-code" inputmode="numeric" maxlength="10" placeholder="ZIP" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                  </div>
-                </div>
-                <p class="text-xs text-stone-400">I travel up to 15 driving miles. Free within 10 miles, then $1 per mile.</p>
-                <div id="travelInfo" role="status" aria-live="polite" class="text-sm rounded-xl px-3 py-2 border border-white/10 bg-white/[0.03] text-stone-300" hidden></div>
-              </fieldset>
-
-              <button type="button" id="nextBtn" disabled class="w-full py-4 rounded-full btn-accent font-bold text-sm uppercase tracking-wider shadow-lg disabled:opacity-35 disabled:cursor-not-allowed transition transform active:scale-[0.98]">Pick a date to continue</button>
-            </div>
-
-            <!-- PAGE 4: Your details -->
-            <div id="page4" class="step-page space-y-4" hidden>
-              <button type="button" data-go="3" class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-white/15 bg-white/[0.04] hover:border-red-400/70 hover:bg-red-500/10 text-xs font-semibold text-stone-200 transition" aria-label="Back to date and time">← Back</button>
-              <p id="whenSummary" class="text-sm font-semibold text-red-200 bg-red-500/10 border border-red-500/25 rounded-xl px-3 py-1.5 leading-snug w-fit max-w-full">—</p>
-
-              <div class="grid grid-cols-2 gap-2">
-                <div>
-                  <label for="clientFirst" class="text-xs uppercase tracking-wider text-stone-400 font-semibold block mb-1.5">First name</label>
-                  <input type="text" id="clientFirst" autocomplete="given-name" autocapitalize="words" required placeholder="Alex" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                </div>
-                <div>
-                  <label for="clientLast" class="text-xs uppercase tracking-wider text-stone-400 font-semibold block mb-1.5">Last name</label>
-                  <input type="text" id="clientLast" autocomplete="family-name" autocapitalize="words" required placeholder="Rivera" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                </div>
-              </div>
-
-              <fieldset>
-                <legend class="text-xs uppercase tracking-wider text-stone-400 font-semibold block mb-1.5">Email or phone <span class="normal-case tracking-normal font-normal text-stone-500">(one is enough)</span></legend>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                  <div>
-                    <label for="clientEmail" class="sr-only">Email</label>
-                    <input type="email" id="clientEmail" autocomplete="email" inputmode="email" placeholder="Email" aria-describedby="contactHint" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                  </div>
-                  <div>
-                    <label for="clientPhone" class="sr-only">Phone</label>
-                    <input type="tel" id="clientPhone" autocomplete="tel" inputmode="tel" placeholder="Phone" aria-describedby="contactHint" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                  </div>
-                </div>
-                <p id="contactHint" class="mt-1.5 text-xs text-red-300" aria-live="polite" hidden></p>
-              </fieldset>
-
-              <div class="space-y-2">
-                <label class="flex items-center gap-2.5 text-sm text-stone-300 cursor-pointer w-fit">
-                  <input type="checkbox" id="isMinor" class="accent-red-500 w-4 h-4"> The student is under 18
-                </label>
-                <fieldset id="guardianBlock" class="space-y-2" hidden>
-                  <legend class="text-xs uppercase tracking-wider text-stone-400 font-semibold block mb-1.5">Parent or guardian</legend>
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                    <div>
-                      <label for="guardianName" class="sr-only">Parent or guardian name</label>
-                      <input type="text" id="guardianName" autocomplete="off" autocapitalize="words" placeholder="Full name" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                    </div>
-                    <div>
-                      <label for="guardianPhone" class="sr-only">Parent or guardian phone</label>
-                      <input type="tel" id="guardianPhone" autocomplete="off" inputmode="tel" placeholder="Phone" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none" />
-                    </div>
-                  </div>
-                  <p class="text-xs text-stone-400">I’ll confirm lesson details with a parent or guardian.</p>
-                </fieldset>
-              </div>
-
-              <div>
-                <button type="button" id="noteToggle" aria-expanded="false" aria-controls="clientNotes" class="text-sm text-red-300 hover:underline py-2">+ Add a note (experience, goals, audition date)</button>
-                <label for="clientNotes" class="sr-only">Note for your coach</label>
-                <textarea id="clientNotes" rows="3" maxlength="500" hidden placeholder="e.g. 2 years on snare, auditioning for a college line in March" class="mt-2 w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none resize-none"></textarea>
-              </div>
-
-              <!-- Spam trap: hidden from people, bots tend to fill it in -->
-              <input type="text" id="hpField" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
-
-              <div class="space-y-2">
-                <button type="submit" id="submitBtn" data-pay="online" disabled class="w-full py-4 rounded-full btn-accent font-bold text-sm uppercase tracking-wider shadow-lg disabled:opacity-35 disabled:cursor-not-allowed transition transform active:scale-[0.98]">Add your first and last name</button>
-                <button type="submit" id="submitLessonBtn" data-pay="lesson" class="w-full py-4 rounded-full border border-white/20 bg-white/[0.04] hover:border-amber-300/60 text-[#F7F2DC] font-bold text-sm uppercase tracking-wider transition transform active:scale-[0.98]" hidden>Request · pay at the lesson</button>
-              </div>
-              <p class="text-xs text-stone-400 text-center">Full refund if you cancel at least 24 hours before your lesson. <button type="button" data-open-policy class="underline text-stone-300 hover:text-white py-1.5">See policy</button></p>
-              <p class="text-[11px] text-stone-500 text-center">Your details are remembered on this device for next time. <button type="button" id="forgetBtn" class="underline hover:text-stone-300 py-1.5">Forget them</button></p>
-              <p id="submitError" class="hidden text-sm text-red-300 text-center" role="alert"></p>
-            </div>
-            </form>
-
-            <!-- PAGE 5: Sent -->
-            <div id="page5" class="step-page space-y-3.5" hidden>
-              <div class="flex items-center justify-between gap-2">
-                <button type="button" id="editBookingBtn" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-white/15 bg-white/[0.04] hover:border-red-400/70 hover:bg-red-500/10 text-[11px] font-semibold text-stone-200 transition">← Back to edit</button>
-                <button type="button" id="bookAnotherBtn" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-red-400/40 bg-red-500/10 hover:bg-red-500/20 hover:border-red-400/70 text-[11px] font-semibold text-red-200 transition">+ Book another</button>
-              </div>
-              <p class="text-[10px] uppercase tracking-widest text-red-400 font-bold">✓ Request ready</p>
-
-              <dl class="grid grid-cols-2 gap-2 text-xs">
-                <div class="p-2.5 rounded-xl bg-black/40 border border-white/5 min-w-0">
-                  <dt class="text-[9px] text-stone-400">Format</dt>
-                  <dd id="outFormat" class="font-bold text-[#FDFBF7] break-words">-</dd>
-                </div>
-                <div class="p-2.5 rounded-xl bg-black/40 border border-white/5 min-w-0">
-                  <dt class="text-[9px] text-stone-400">Length &amp; rate</dt>
-                  <dd id="outRate" class="font-bold text-red-300 break-words">-</dd>
-                </div>
-                <div class="p-2.5 rounded-xl bg-black/40 border border-white/5 min-w-0">
-                  <dt class="text-[9px] text-stone-400">Instrument focus</dt>
-                  <dd id="outFocus" class="font-bold text-amber-200 break-words">-</dd>
-                </div>
-                <div class="p-2.5 rounded-xl bg-black/40 border border-white/5 min-w-0">
-                  <dt class="text-[9px] text-stone-400">Date &amp; time</dt>
-                  <dd id="outDate" class="font-bold text-[#FDFBF7] break-words">-</dd>
-                </div>
-                <div class="col-span-2 p-2.5 rounded-xl bg-black/40 border border-white/5 min-w-0">
-                  <dt class="text-[9px] text-stone-400">Contact</dt>
-                  <dd id="outContact" class="font-bold text-[#FDFBF7] break-words">-</dd>
-                </div>
-                <div id="outAddressRow" class="col-span-2 p-2.5 rounded-xl bg-black/40 border border-white/5 min-w-0" hidden>
-                  <dt class="text-[9px] text-stone-400">Lesson address</dt>
-                  <dd id="outAddress" class="font-bold text-[#FDFBF7] break-words">-</dd>
-                </div>
-              </dl>
-
-              <p id="successMsg" class="p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-[11px] text-red-200 text-center font-medium"></p>
-
-              <div id="payBlock" class="space-y-1.5" hidden>
-                <a id="payBtn" href="#" class="block w-full text-center py-3 rounded-full accent-grad hover:brightness-110 text-white font-bold text-xs uppercase tracking-wider shadow-[0_4px_18px_rgba(239,68,68,0.35)] transition transform active:scale-[0.98]">Pay securely →</a>
-                <p class="text-[10px] text-stone-400 text-center">🔒 Secure checkout by Stripe · Card, Apple Pay, Google Pay</p>
-              </div>
-              <p id="bookingRef" class="text-[10px] text-stone-500 text-center"></p>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Phones and upright tablets: footer links sit at the bottom of the booking box -->
-        <footer class="lg:hidden mt-6 pt-4 border-t border-red-500/15 flex flex-col items-start gap-2.5 text-xs text-stone-400">
-          <span>✦ Snare / Tenors / Bass / Cymbals</span>
-          <span class="flex flex-wrap items-center gap-x-4 gap-y-1.5 [&>*]:whitespace-nowrap">
-            <a href="https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00" target="_blank" rel="noopener" class="text-stone-300 hover:text-white hover:underline">Manage my plan</a>
-            <button type="button" data-open-review class="text-stone-300 hover:text-white hover:underline">Leave a review</button>
-            <button type="button" data-open-policy class="text-stone-300 hover:text-white hover:underline">Cancellation &amp; refunds</button>
-            <a data-questions-link href="mailto:Boston.drumming@icloud.com" class="text-red-400/90 font-medium hover:text-red-300 hover:underline">Questions? Email me →</a>
-          </span>
-          <span data-site-version class="text-[10px] text-white/35"></span>
-        </footer>
-      </div>
-    </section>
-  </main>
-  <!-- PORTFOLIO -->
-  <div class="w-full bg-[#100B0B] lg:px-[max(0px,calc((100vw-1300px)/2))]">
-    <div class="px-6 sm:px-10 lg:px-12 py-16 space-y-20 max-w-[1300px] mx-auto">
-
-      <section id="clips" class="scroll-mt-6" aria-labelledby="clipsTitle">
-        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Playing</p>
-        <h2 id="clipsTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-3">Clips</h2>
-        <p class="text-base text-stone-300 font-light max-w-xl mb-8">Short takes, no edits. Each one is a piece I'm working on.</p>
-        <div id="clipGrid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
-      </section>
-
-      <section id="progress" class="scroll-mt-6" aria-labelledby="progressTitle">
-        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Growth</p>
-        <h2 id="progressTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-3">Progress</h2>
-        <p class="text-base text-stone-300 font-light max-w-xl mb-8">Where I started, where I am, where I'm going.</p>
-        <ol id="progressList" class="grid gap-4 md:grid-cols-3"></ol>
-      </section>
-
-      <section id="rudiments" class="scroll-mt-6" aria-labelledby="rudTitle">
-        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Fundamentals</p>
-        <h2 id="rudTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-3">The 40 rudiments</h2>
-        <p class="text-base text-stone-300 font-light max-w-xl mb-2">Checked off once I can play it clean at tempo.</p>
-        <p id="rudCount" class="text-sm text-amber-200 font-medium mb-6"></p>
-        <ul id="rudList" class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3"></ul>
-      </section>
-
-      <section id="experience" class="scroll-mt-6" aria-labelledby="expTitle">
-        <p class="text-xs uppercase tracking-[0.2em] text-red-300 font-semibold">Background</p>
-        <h2 id="expTitle" class="font-serif-custom text-4xl sm:text-5xl text-[#FDFBF7] leading-none mt-2 mb-8">Experience</h2>
-        <div class="grid gap-4 md:grid-cols-3">
-          <article class="rounded-2xl bg-black/35 border border-white/10 p-5">
-            <h3 class="text-base font-semibold text-[#FDFBF7]">3 years marching</h3>
-            <p class="mt-2 text-sm text-stone-300 font-light leading-relaxed">Drumline fundamentals, sectionals and show rehearsals. Add your section and years here.</p>
-          </article>
-          <article class="rounded-2xl bg-black/35 border border-white/10 p-5">
-            <h3 class="text-base font-semibold text-[#FDFBF7]">Alabama State University</h3>
-            <p class="mt-2 text-sm text-stone-300 font-light leading-relaxed">Trained with the band and took part in band camp. Add one thing you learned.</p>
-          </article>
-          <article class="rounded-2xl bg-black/35 border border-white/10 p-5">
-            <h3 class="text-base font-semibold text-[#FDFBF7]">Florida A&amp;M University</h3>
-            <p class="mt-2 text-sm text-stone-300 font-light leading-relaxed">Trained with the band and took part in band camp. Add one thing you learned.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="scroll-mt-6 rounded-3xl border border-red-500/25 bg-[#140D0D]/90 p-8 sm:p-10 text-center" aria-labelledby="contactTitle">
-        <h2 id="contactTitle" class="font-serif-custom text-3xl sm:text-4xl text-[#FDFBF7]">Want to jam, march together, or talk drums?</h2>
-        <p class="mt-3 text-base text-stone-300 font-light">Send me a message.</p>
-        <a data-questions-link href="mailto:Boston.drumming@icloud.com" class="mt-6 inline-block px-8 py-3.5 rounded-full btn-accent font-bold text-sm tracking-wide shadow-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Email me</a>
-        <p class="mt-6 text-sm text-stone-300">Lessons aren't open right now. <a href="https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00" target="_blank" rel="noopener" class="underline hover:text-white">Manage an existing plan</a></p>
-      </section>
-
-      <p class="text-xs text-white/50"><span>Boston Drumming Co.</span> · <span data-site-version></span></p>
-    </div>
-  </div>
-
-  <script>
-    /* ===== PORTFOLIO CONTENT: edit these lists, nothing else needs to change =====
-       CLIPS: add a YouTube video ID in `youtube` (the part after v= in the link) to replace a placeholder.
-       RUDIMENTS: add a name to DONE once it is clean at tempo. */
-    const CLIPS = [
-      { title: 'Snare cadence',      tag: 'Snare',   note: 'Add a short description, tempo and date.', youtube: '' },
-      { title: 'Rudiment run',       tag: 'Snare',   note: 'Add a short description, tempo and date.', youtube: '' },
-      { title: 'Tenor feature',      tag: 'Tenors',  note: 'Add a short description, tempo and date.', youtube: '' },
-      { title: 'Bass drum line',     tag: 'Bass',    note: 'Add a short description, tempo and date.', youtube: '' },
-      { title: 'Cymbal part',        tag: 'Cymbals', note: 'Add a short description, tempo and date.', youtube: '' },
-      { title: 'Then vs. now',       tag: 'Progress',note: 'Same piece, earlier and today.',           youtube: '' }
-    ];
-    const PROGRESS = [
-      { label: 'Where I started', text: 'Add a clip and a number, like "paradiddles at ___ bpm".' },
-      { label: 'Now',             text: 'Add what you can play today and your current tempo.' },
-      { label: 'Next goal',       text: 'Add the next milestone and a date.' }
-    ];
-    const RUDIMENTS = ['Single stroke roll','Single stroke four','Single stroke seven','Multiple bounce roll','Triple stroke roll','Double stroke open roll','Five stroke roll','Six stroke roll','Seven stroke roll','Nine stroke roll','Ten stroke roll','Eleven stroke roll','Thirteen stroke roll','Fifteen stroke roll','Seventeen stroke roll','Flam','Flam accent','Flam tap','Flammacue','Flam paradiddle','Single flammed mill','Flam paradiddle-diddle','Pataflafla','Swiss army triplet','Inverted flam tap','Flam drag','Drag (ruff)','Single drag tap','Double drag tap','Lesson 25','Single dragadiddle','Drag paradiddle #1','Drag paradiddle #2','Single ratamacue','Double ratamacue','Triple ratamacue','Single paradiddle','Double paradiddle','Triple paradiddle','Single paradiddle-diddle'];
-    const DONE = [];
-
-    (function () {
-      const h = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
-      function clipCard(c, big) {
-        const box = h('figure', 'rounded-2xl overflow-hidden border border-white/10 bg-black/40');
-        const frame = h('div', 'relative aspect-video bg-gradient-to-br from-[#3a1010] via-[#1d0d0d] to-[#2a1a05] flex items-center justify-center');
-        if (c.youtube) {
-          const f = document.createElement('iframe');
-          f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.youtube);
-          f.title = c.title; f.loading = 'lazy'; f.allowFullscreen = true;
-          f.className = 'absolute inset-0 w-full h-full';
-          f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture';
-          frame.append(f);
-        } else {
-          const play = h('span', 'w-14 h-14 rounded-full bg-white/10 border border-white/30 flex items-center justify-center text-2xl text-white', '▶');
-          play.setAttribute('aria-hidden', 'true');
-          frame.append(play, h('span', 'absolute bottom-3 left-4 text-xs font-medium text-stone-200', 'Video coming soon'));
-        }
-        const cap = h('figcaption', 'p-4');
-        cap.append(h('span', 'text-xs uppercase tracking-[0.18em] text-red-300 font-semibold', c.tag),
-                   h('h3', (big ? 'text-xl' : 'text-lg') + ' font-semibold text-[#FDFBF7] mt-1', c.title),
-                   h('p', 'text-sm text-stone-300 font-light mt-1', c.note));
-        box.append(frame, cap);
-        return box;
-      }
-      document.getElementById('featuredClip').append(clipCard(Object.assign({}, CLIPS[0], { tag: 'Featured' }), true));
-      const grid = document.getElementById('clipGrid');
-      CLIPS.forEach((c) => grid.append(clipCard(c)));
-      const pl = document.getElementById('progressList');
-      PROGRESS.forEach((p, i) => {
-        const li = h('li', 'rounded-2xl bg-black/35 border border-white/10 p-5');
-        li.append(h('span', 'text-xs uppercase tracking-[0.18em] text-amber-200 font-semibold', (i + 1) + '. ' + p.label), h('p', 'mt-2 text-sm text-stone-300 font-light leading-relaxed', p.text));
-        pl.append(li);
-      });
-      const rl = document.getElementById('rudList');
-      RUDIMENTS.forEach((r, i) => {
-        const done = DONE.includes(r);
-        const li = h('li', 'flex items-center gap-3 rounded-xl px-4 py-2.5 border text-sm ' + (done ? 'border-amber-400/40 bg-amber-400/10 text-amber-100' : 'border-white/10 bg-black/30 text-stone-300'));
-        li.append(h('span', 'w-5 text-xs text-stone-400', String(i + 1)), h('span', 'flex-1', r), h('span', 'text-base', done ? '✓' : ''));
-        rl.append(li);
-      });
-      document.getElementById('rudCount').textContent = DONE.length + ' of ' + RUDIMENTS.length + (DONE.length ? '' : ': working through them now');
-    })();
-  </script>
-
-
-  <script>
-    /* ------------------------------------------------------------------
-     * CONFIG — edit these before going live.
-     * formEndpoint: a form backend (Formspree, Getform, Basin, your own
-     *   API...) that accepts a JSON POST. When set, bookings are sent there.
-     * sheetEndpoint: web address of the Google Sheet script (see google-sheet/SETUP.md).
-     *   When set, every request that reaches the email inbox is also saved as a row
-     *   in the booking sheet. Leave empty to skip.
-     * contactEmail: used as a fallback when no endpoint is set — the
-     *   visitor's mail app opens with the booking details pre-filled.
-     * paymentLinks: one Stripe Payment Link per lesson (https://buy.stripe.com/...).
-     *   Leave one empty and students are told you'll send a payment link instead.
-     *   In Stripe, set each link's "After payment" to redirect to:
-     *   https://bostondrumming.com/?paid=1
-     * travelFeeLinks: Stripe links for an in-person lesson plus a $1–$5 travel fee
-     *   (free within 10 miles, $1/mile after, 15 miles max, so the fee is never more than $5).
-     * ------------------------------------------------------------------ */
-    const CONFIG = {
-      formEndpoint: 'https://formspree.io/f/xnpdpvan',
-      // In-person lessons: false = online only, with an "In-person coming soon" waitlist on step 1.
-      // Set to true to offer them again (prices, travel fee and Stripe links below stay ready).
-      lessonsEnabled: false, // false = portfolio only; true brings back the booking box
-      inPersonEnabled: false,
-      sheetEndpoint: 'https://script.google.com/macros/s/AKfycbyZOyh7jh_K1-ufbwDOZlyAIXnDZuEtD6U-EjhJGXM9PUvHig6Ft4YbmrO88UiZMbSa/exec',
-      contactEmail: 'Boston.drumming@icloud.com',
-      // Which option the digital "Per session | Subscription" switch starts on: 'plan' or 'single'
-      defaultRateMode: 'single',
-      // Stripe customer portal: subscribers log in with their email to cancel or update their card
-      planPortal: 'https://billing.stripe.com/p/login/14A28rddm9lH6UM3gyasg00',
-      paymentLinks: {
-        'digital-30-plan': 'https://buy.stripe.com/5kQ6oHb5edBX0wo18qasg0y',   // Weekly 30 min — $72/month
-        'digital-60-plan': 'https://buy.stripe.com/4gMdR94GQ1Tfgvm3gyasg0z',   // Weekly 60 min — $108/month
-        'digital-90-plan': 'https://buy.stripe.com/00wdR90qA1Tf7YQdVcasg0A',   // Weekly 90 min — $144/month
-        'digital-30':  'https://buy.stripe.com/14A9ATgpy69v3IA3gyasg0t',   // Digital 30 min  — $20
-        'digital-60':  'https://buy.stripe.com/9B68wPgpycxT3IA18qasg0u',   // Digital 60 min  — $30
-        'digital-90':  'https://buy.stripe.com/4gM5kD3CM9lHdja6sKasg0v',   // Digital 90 min  — $40
-        'inperson-60': 'https://buy.stripe.com/5kQ28rddmeG1enebN4asg0w',   // In-person 60 min — $40
-        'inperson-90': 'https://buy.stripe.com/fZudR98X6apLbb2g3kasg0x',   // In-person 90 min — $55
-      },
-      // In-person lesson + travel fee in one checkout: travelFeeLinks[lesson][fee in $]
-      travelFeeLinks: {
-        'inperson-60': {
-           1: 'https://buy.stripe.com/5kQaEXc9i41n3IAeZgasg0B',   // $41
-           2: 'https://buy.stripe.com/cNifZh7T2gO9cf6eZgasg0C',   // $42
-           3: 'https://buy.stripe.com/14A5kDc9i69vdja04masg0D',   // $43
-           4: 'https://buy.stripe.com/cNiaEXa1afK55QIcR8asg0E',   // $44
-           5: 'https://buy.stripe.com/6oU3cv1uE55r4MEcR8asg0F',   // $45
-        },
-        'inperson-90': {
-           1: 'https://buy.stripe.com/9B628rehq41n2Ew7wOasg0L',   // $56
-           2: 'https://buy.stripe.com/cNicN5a1a7dz0wo6sKasg0M',   // $57
-           3: 'https://buy.stripe.com/28EeVd0qA7dz5QI18qasg0N',   // $58
-           4: 'https://buy.stripe.com/fZuaEX1uE1Tfbb28ASasg0O',   // $59
-           5: 'https://buy.stripe.com/28E14n2yI8hDbb2bN4asg0P',   // $60
-        },
-      },
-    };
-
-    /* ---------------- Reviews shown on the site ----------------
-       Reviews sent through the form arrive by email; add the ones you approve here, e.g.
-       { name: 'Jordan T.', stars: 5, text: 'Great lessons!' } */
-    const REVIEWS = [];
-
-    /* ---------------- Data ---------------- */
-    const instruments = ['Snare', 'Tenors', 'Bass', 'Cymbals'];
-    // Lesson hours (24-hour 'HH:MM'). The latest start time still lets the lesson finish by `end`.
-    // If you change these, also update the "Weekdays 5–9 PM · Weekends 9 AM–8 PM" note on step 3.
-    const HOURS = {
-      weekday: { start: '17:00', end: '21:00' },   // Mon–Fri: 5 PM – 9 PM
-      weekend: { start: '09:00', end: '20:00' },   // Sat–Sun: 9 AM – 8 PM
-    };
-    const FLEXIBLE = 'Flexible';
-    const STORAGE_KEY = 'bd-contact';
-
-    /* ---------------- Travel (in-person lessons) ----------------
-       Distance is measured from the centre of ZIP 60636 (not a street address).
-       Driving miles come from free OpenStreetMap services; if they can't be reached,
-       a straight-line estimate from the student's ZIP code is used instead. */
-    const TRAVEL = {
-      origin: [41.776, -87.6674],   // centre of ZIP 60636
-      freeMiles: 10,                // no fee up to here
-      perMile: 1,                   // $ per mile after freeMiles
-      maxMiles: 15,                 // farthest I travel (fee tops out at $5)
-      roadFactor: 1.25,             // straight-line -> rough driving estimate
-    };
-    // ZIP code centres within 25 straight-line miles (US Census ZCTA data via the "zipcodes" package);
-    // farther ZIPs are always outside the 15-mile travel area
-    const ZIPS = {"46311":[41.492,-87.511],"46312":[41.635,-87.463],"46319":[41.533,-87.423],"46320":[41.61,-87.508],"46321":[41.554,-87.501],"46322":[41.55,-87.457],"46323":[41.588,-87.453],"46324":[41.584,-87.503],"46327":[41.633,-87.511],"46373":[41.45,-87.476],"46375":[41.492,-87.46],"46394":[41.679,-87.501],"46401":[41.591,-87.32],"46402":[41.6,-87.338],"46403":[41.604,-87.259],"46404":[41.59,-87.373],"46406":[41.588,-87.406],"46407":[41.58,-87.335],"46408":[41.542,-87.359],"46409":[41.541,-87.327],"60007":[42.008,-87.993],"60009":[42.004,-87.97],"60016":[42.047,-87.886],"60017":[42.029,-87.894],"60018":[42.016,-87.869],"60019":[42.024,-87.907],"60025":[42.076,-87.822],"60026":[42.07,-87.788],"60029":[42.058,-87.792],"60043":[42.088,-87.716],"60053":[42.043,-87.79],"60056":[42.062,-87.938],"60068":[42.012,-87.842],"60076":[42.036,-87.733],"60077":[42.035,-87.754],"60082":[42.116,-87.812],"60091":[42.077,-87.725],"60093":[42.105,-87.754],"60101":[41.934,-88.005],"60104":[41.883,-87.879],"60105":[41.955,-87.94],"60106":[41.95,-87.945],"60108":[41.948,-88.078],"60117":[41.84,-88.089],"60126":[41.893,-87.941],"60128":[41.84,-88.089],"60130":[41.874,-87.811],"60131":[41.934,-87.873],"60132":[41.84,-88.089],"60137":[41.866,-88.065],"60138":[41.877,-88.067],"60139":[41.92,-88.079],"60141":[41.862,-87.835],"60143":[41.972,-88.02],"60148":[41.872,-88.016],"60153":[41.879,-87.843],"60154":[41.852,-87.885],"60155":[41.858,-87.856],"60157":[41.981,-88.051],"60160":[41.9,-87.858],"60161":[41.901,-87.857],"60162":[41.873,-87.902],"60163":[41.889,-87.909],"60164":[41.921,-87.892],"60165":[41.903,-87.881],"60171":[41.928,-87.839],"60176":[41.956,-87.869],"60181":[41.88,-87.978],"60187":[41.872,-88.112],"60189":[41.84,-88.089],"60191":[41.96,-87.981],"60199":[41.84,-88.089],"60201":[42.055,-87.694],"60202":[42.03,-87.686],"60203":[42.048,-87.718],"60204":[42.041,-87.69],"60208":[42.059,-87.684],"60209":[42.05,-87.679],"60290":[41.85,-87.65],"60301":[41.889,-87.799],"60302":[41.892,-87.79],"60303":[41.885,-87.784],"60304":[41.873,-87.788],"60305":[41.895,-87.816],"60399":[41.955,-87.938],"60402":[41.835,-87.791],"60406":[41.658,-87.68],"60409":[41.615,-87.548],"60411":[41.509,-87.59],"60412":[41.506,-87.636],"60415":[41.702,-87.777],"60417":[41.439,-87.603],"60418":[41.645,-87.742],"60419":[41.626,-87.598],"60422":[41.541,-87.684],"60423":[41.509,-87.825],"60425":[41.547,-87.613],"60426":[41.61,-87.653],"60428":[41.6,-87.691],"60429":[41.574,-87.685],"60430":[41.556,-87.662],"60438":[41.566,-87.545],"60439":[41.707,-87.976],"60440":[41.698,-88.087],"60441":[41.593,-88.051],"60443":[41.51,-87.741],"60445":[41.635,-87.736],"60446":[41.64,-88.07],"60448":[41.534,-87.891],"60451":[41.507,-87.963],"60452":[41.608,-87.754],"60453":[41.714,-87.752],"60454":[41.812,-87.687],"60455":[41.743,-87.807],"60456":[41.731,-87.731],"60457":[41.726,-87.829],"60458":[41.745,-87.835],"60459":[41.745,-87.77],"60461":[41.513,-87.674],"60462":[41.619,-87.842],"60463":[41.662,-87.793],"60464":[41.662,-87.852],"60465":[41.7,-87.826],"60466":[41.479,-87.683],"60467":[41.602,-87.89],"60469":[41.628,-87.687],"60471":[41.482,-87.724],"60472":[41.642,-87.709],"60473":[41.598,-87.594],"60475":[41.469,-87.639],"60476":[41.573,-87.608],"60477":[41.583,-87.805],"60478":[41.564,-87.725],"60480":[41.736,-87.879],"60482":[41.69,-87.786],"60484":[41.442,-87.71],"60487":[41.564,-87.834],"60491":[41.603,-87.96],"60499":[41.812,-87.687],"60501":[41.78,-87.824],"60513":[41.822,-87.849],"60514":[41.797,-87.957],"60515":[41.803,-88.014],"60516":[41.76,-88.016],"60517":[41.752,-88.049],"60521":[41.8,-87.929],"60522":[41.84,-88.089],"60523":[41.837,-87.964],"60525":[41.784,-87.869],"60526":[41.832,-87.874],"60527":[41.745,-87.933],"60532":[41.786,-88.088],"60534":[41.813,-87.824],"60540":[41.766,-88.141],"60546":[41.838,-87.821],"60558":[41.805,-87.9],"60559":[41.773,-87.976],"60561":[41.743,-87.981],"60565":[41.733,-88.128],"60566":[41.84,-88.089],"60567":[41.786,-88.147],"60570":[41.84,-87.9],"60598":[41.84,-88.089],"60599":[41.84,-88.089],"60601":[41.886,-87.618],"60602":[41.883,-87.632],"60603":[41.88,-87.629],"60604":[41.879,-87.633],"60605":[41.871,-87.628],"60606":[41.887,-87.639],"60607":[41.872,-87.658],"60608":[41.852,-87.669],"60609":[41.81,-87.653],"60610":[41.903,-87.634],"60611":[41.897,-87.622],"60612":[41.88,-87.687],"60613":[41.954,-87.657],"60614":[41.923,-87.648],"60615":[41.802,-87.601],"60616":[41.843,-87.631],"60617":[41.726,-87.556],"60618":[41.946,-87.704],"60619":[41.746,-87.605],"60620":[41.741,-87.654],"60621":[41.775,-87.642],"60622":[41.902,-87.678],"60623":[41.849,-87.716],"60624":[41.88,-87.722],"60625":[41.97,-87.704],"60626":[42.01,-87.669],"60628":[41.693,-87.624],"60629":[41.778,-87.707],"60630":[41.97,-87.76],"60631":[41.995,-87.808],"60632":[41.809,-87.705],"60633":[41.664,-87.561],"60634":[41.946,-87.806],"60636":[41.776,-87.667],"60637":[41.781,-87.605],"60638":[41.781,-87.77],"60639":[41.92,-87.754],"60640":[41.972,-87.662],"60641":[41.945,-87.747],"60642":[41.901,-87.653],"60643":[41.7,-87.663],"60644":[41.883,-87.758],"60645":[42.009,-87.695],"60646":[41.993,-87.76],"60647":[41.921,-87.704],"60649":[41.762,-87.57],"60651":[41.903,-87.739],"60652":[41.745,-87.713],"60653":[41.82,-87.613],"60654":[41.892,-87.637],"60655":[41.695,-87.704],"60656":[41.974,-87.866],"60657":[41.94,-87.653],"60659":[41.997,-87.717],"60660":[41.991,-87.663],"60661":[41.881,-87.643],"60663":[41.87,-87.63],"60664":[41.812,-87.687],"60666":[41.85,-87.65],"60668":[41.812,-87.687],"60669":[41.812,-87.687],"60670":[41.812,-87.687],"60673":[41.812,-87.687],"60674":[41.812,-87.687],"60675":[41.812,-87.687],"60677":[41.812,-87.687],"60678":[41.812,-87.687],"60679":[41.87,-87.63],"60680":[41.812,-87.687],"60681":[41.812,-87.687],"60682":[41.837,-87.685],"60684":[41.812,-87.687],"60685":[41.812,-87.687],"60686":[41.876,-87.638],"60687":[41.812,-87.687],"60688":[41.872,-87.669],"60689":[41.874,-87.635],"60690":[41.812,-87.687],"60691":[41.812,-87.687],"60693":[41.85,-87.65],"60694":[41.812,-87.687],"60695":[41.884,-87.632],"60696":[41.868,-87.665],"60697":[41.812,-87.687],"60699":[41.812,-87.687],"60701":[41.812,-87.687],"60706":[41.964,-87.816],"60707":[41.923,-87.819],"60712":[42.008,-87.736],"60714":[42.031,-87.811],"60803":[41.672,-87.736],"60804":[41.838,-87.76],"60805":[41.722,-87.702],"60827":[41.65,-87.63]};
-
-    const formats = {
-      digital: {
-        icon: '💻',
-        title: 'Digital (Zoom / FaceTime)',
-        label: 'Digital (Zoom / FaceTime)',
-        note: 'Online payment required',
-        noteClass: 'text-red-300/80',
-        page2Title: 'Digital length (online payment):',
-        rates: [
-          { id: 'digital-30', minutes: 30, price: 20 },
-          { id: 'digital-60', minutes: 60, price: 30 },
-          { id: 'digital-90', minutes: 90, price: 40 },
-          // Monthly plans: 4 lessons a month (one a week), about 10% off, billed monthly, cancel anytime
-          { id: 'digital-30-plan', minutes: 30, price: 72, plan: true, single: 20 },
-          { id: 'digital-60-plan', minutes: 60, price: 108, plan: true, single: 30 },
-          { id: 'digital-90-plan', minutes: 90, price: 144, plan: true, single: 40 },
-        ],
-      },
-      inperson: {
-        icon: '🤝',
-        title: 'In-Person (Chicagoland Area)',
-        label: 'In-Person (Chicagoland)',
-        note: 'Pay online or in person',
-        noteClass: 'text-stone-400',
-        page2Title: 'In-person length (Chicagoland area):',
-        rates: [
-          { id: 'inperson-60', minutes: 60, price: 40 },
-          { id: 'inperson-90', minutes: 90, price: 55, tag: 'Audition Block' },
-        ],
-      },
-    };
-
-    // Colour themes for the wave background (colours live in the CSS, keyed by id)
-    const themes = [
-      { id: 'ember',    label: 'Ember' },
-      { id: 'sunset',   label: 'Sunset' },
-      { id: 'midnight', label: 'Midnight' },
-    ];
-    const THEME_KEY = 'bd-theme';
-
-    /* ---------------- State ---------------- */
-    const initialState = () => ({
-      page: 1,
-      format: null,
-      rate: null,
-      instIndex: 0,
-      date: '',
-      time: '',
-      notes: '',
-      pay: 'online',
-      first: '',
-      last: '',
-      name: '',
-      street: '',
-      city: '',
-      zip: '',
-      email: '',
-      phone: '',
-      minor: false,
-      lastBookingId: '',   // the booking shown on the confirmation step
-      correctionOf: '',    // set when "Back to edit" is used after sending
-      guardianName: '',
-      guardianPhone: '',
-    });
-    let state = initialState();
-
-    const $ = (id) => document.getElementById(id);
-
-    /* ---------------- Helpers ---------------- */
-    // Local date as YYYY-MM-DD, `days` from today
-    function isoDaysFromToday(days = 0) {
-      const d = new Date();
-      d.setDate(d.getDate() + days);
-      d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); // local date, not UTC
-      return d.toISOString().slice(0, 10);
+  function clip(c, extra) {
+    const fig = h('figure', 'taped' + (extra ? ' ' + extra : ''));
+    const screen = h('div', 'screen');
+    if (c.youtube) {
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.youtube);
+      f.title = c.title; f.loading = 'lazy'; f.allowFullscreen = true;
+      f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture';
+      screen.append(f);
+    } else {
+      screen.innerHTML = PLAY;
+      screen.append(h('small', '', 'Video coming soon'));
     }
-    const earliestBookingISO = () => isoDaysFromToday(1); // lessons are booked at least a day ahead
+    const cap = h('figcaption', 'cap', c.title);
+    cap.append(h('span', '', c.tempo ? (/^\d/.test(c.tempo) ? c.tempo + ' bpm' : c.tempo) : '__ bpm'));
+    fig.append(screen, cap, h('p', 'cap-note', c.note));
+    return fig;
+  }
+  $('featured').append(clip(CLIPS[0], 'hero-clip'));
+  CLIPS.slice(1).forEach((c) => $('clipGrid').append(clip(c)));
 
-    function formatDate(iso) {
-      if (!iso) return '';
-      const [y, m, d] = iso.split('-').map(Number);
-      return new Date(y, m - 1, d).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
-    }
+  JOURNEY.forEach((e) => {
+    const li = h('li', 'entry' + (e.next ? ' next' : ''));
+    const time = h('time', '', e.date);
+    const body = h('div');
+    body.append(h('h3', '', e.title), h('p', '', e.note));
+    li.append(time, body);
+    $('entries').append(li);
+  });
 
-    const isValidEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
-    const phoneDigits  = (v) => v.replace(/\D/g, '');
-    const isValidPhone = (v) => { const n = phoneDigits(v).length; return n >= 10 && n <= 15; };
+  TEMPO.forEach((r) => {
+    const tr = h('tr');
+    tr.append(h('td', '', r.name), h('td', '', blank(r.start)), h('td', '', blank(r.now)), h('td', '', blank(r.goal)));
+    $('tempoRows').append(tr);
+  });
 
-    function formatUSPhone(v) {
-      const d = phoneDigits(v);
-      if (v.trim().startsWith('+') || d.length > 10) return v; // leave international numbers alone
-      if (d.length < 4) return d;
-      if (d.length < 7) return `(${d.slice(0, 3)}) ${d.slice(3)}`;
-      return `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`;
-    }
+  RUDIMENTS.forEach((r) => {
+    const done = DONE.includes(r);
+    const li = h('li', done ? 'done' : '');
+    const box = h('i', '', done ? '✓' : '');
+    box.setAttribute('aria-hidden', 'true');
+    li.append(box, document.createTextNode(r));
+    if (done) li.append(h('span', 'sr-only', ' (done)'));
+    $('rud').append(li);
+  });
+  $('rudCount').textContent = DONE.length + ' of ' + RUDIMENTS.length + (DONE.length ? '' : ': working through them now');
 
-    const rateLabel = (r) => r.plan ? `Weekly ${r.minutes} min plan` : `${r.minutes} min${r.tag ? ` (${r.tag})` : ''}`;
-    const priceLabel = (r) => r.plan ? `$${r.price}/mo` : `$${r.price}`;
-    const isPlan = () => Boolean(state.rate && state.rate.plan);
+  SOCIALS.forEach((s) => { const a = h('a', '', s.label); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; $('socials').append(a); });
 
-    function el(tag, className, text) {
-      const node = document.createElement(tag);
-      if (className) node.className = className;
-      if (text != null) node.textContent = text;
-      return node;
-    }
+  const v = document.querySelector('meta[name="site-version"]')?.content || '';
+  document.querySelectorAll('[data-site-version]').forEach((n) => { n.textContent = v && 'Version ' + v; });
 
-    /* ---------------- Navigation ---------------- */
-    const subtitles = {
-      1: 'Step 1 of 4 • Format',
-      2: 'Step 2 of 4 • Length',
-      3: 'Step 3 of 4 • When & where',
-      4: 'Step 4 of 4 • Your details',
-      5: 'Almost done',
-    };
-    const LAST_STEP = 4, SENT_PAGE = 5;
-
-    function canGoTo(page) {
-      if (page >= 2 && !state.format) return false;
-      if (page >= 3 && !state.rate) return false;
-      if (page >= 4) { readContact(); if (whenReason()) return false; }
-      return true;
-    }
-
-    function goToPage(page, { focus = true } = {}) {
-      if (!canGoTo(page)) return;
-      state.page = page;
-      $('stepSubtitle').textContent = subtitles[page];
-
-      if (page === 4) $('whenSummary').textContent = whenSummaryText();
-      [1, 2, 3, 4, 5].forEach((n) => {
-        const p = $('page' + n);
-        const active = n === page;
-        p.hidden = !active; // hidden steps take no space and are skipped by keyboard and screen readers
-        if (active) {
-          p.classList.remove('step-enter');
-          void p.offsetWidth; // restart the fade-in
-          p.classList.add('step-enter');
-        }
-      });
-
-      document.querySelectorAll('[data-step-dot]').forEach((dot) => {
-        const d = Number(dot.dataset.stepDot);
-        const current = d === page || (page === SENT_PAGE && d === LAST_STEP);
-        dot.className = 'h-1.5 rounded-full transition-all ' + (
-          current ? 'w-5 bg-red-500' : d < page ? 'w-2 bg-red-500/50' : 'w-2 bg-white/20'
-        );
-        dot.disabled = page === SENT_PAGE || !canGoTo(d); // "Book another" starts a fresh booking
-        dot.style.cursor = dot.disabled ? 'not-allowed' : 'pointer';
-        if (current) dot.setAttribute('aria-current', 'step'); else dot.removeAttribute('aria-current');
-      });
-
-      if (focus) {
-        const first = $('page' + page).querySelector('input, select, button:not([data-go])');
-        if (first) setTimeout(() => first.focus({ preventScroll: true }), 50);
-        // If the top of the booking box is now above the screen, bring it back into view
-        const panel = $('bookingPanel');
-        if (panel.getBoundingClientRect().top < 0) {
-          const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          panel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-        }
-      }
-    }
-
-    /* ---------------- Step 1: format ---------------- */
-    function renderFormats() {
-      const container = $('formatButtonsContainer');
-      Object.entries(formats).forEach(([key, f]) => {
-        if (key === 'inperson' && !CONFIG.inPersonEnabled) return;
-        const from = Math.min(...f.rates.map((r) => r.price));
-        const btn = el('button', 'w-full text-left p-4 rounded-2xl border border-white/10 bg-white/[0.03] hover:border-red-400/60 transition flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3 group');
-        btn.type = 'button';
-        btn.dataset.format = key;
-
-        const text = el('div', 'min-w-0');
-        text.append(
-          el('span', 'text-sm font-bold text-[#FDFBF7] group-hover:text-red-300 block', `${f.icon} ${f.title}`),
-          el('span', `text-[11px] block mt-0.5 ${f.noteClass}`, f.note),
-        );
-        const price = el('span', 'shrink-0 text-xs font-extrabold text-red-400 bg-red-500/10 px-3 py-1.5 rounded-full border border-red-500/25', `From $${from} →`);
-        btn.append(text, price);
-        btn.addEventListener('click', () => chooseFormat(key));
-        container.append(btn);
-      });
-      if (!CONFIG.inPersonEnabled) container.append(waitlistCard());
-    }
-
-    /* In-person "coming soon" card with a short waitlist form (sent like a booking request, by email) */
-    function waitlistCard() {
-      const card = el('div', 'p-4 rounded-2xl border border-dashed border-white/15 bg-white/[0.02] space-y-3');
-      const head = el('div', 'flex items-center justify-between gap-3');
-      const text = el('div', 'min-w-0');
-      text.append(
-        el('span', 'text-sm font-bold text-stone-300 block', '🤝 In-person (Chicagoland)'),
-        el('span', 'text-[11px] block mt-0.5 text-stone-400', 'Coming soon. Join the waitlist and I’ll let you know first.'),
-      );
-      const open = el('button', 'shrink-0 text-xs font-bold text-amber-200 bg-amber-400/10 px-3 py-1.5 rounded-full border border-amber-400/30', 'Join waitlist');
-      open.type = 'button';
-      head.append(text, open);
-      const form = el('form', 'grid gap-2');
-      form.hidden = true;
-      form.noValidate = true;
-      const input = (id, ph, type, auto) => {
-        const i = el('input', 'w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-base text-[#FDFBF7] placeholder:text-stone-500 focus:border-red-400 focus:outline-none');
-        i.id = id; i.placeholder = ph; i.type = type; i.autocomplete = auto;
-        const l = el('label', 'sr-only', ph); l.htmlFor = id;
-        form.append(l, i);
-        return i;
-      };
-      const name = input('wlName', 'Your name', 'text', 'name');
-      const contact = input('wlContact', 'Email or phone', 'text', 'email');
-      const zip = input('wlZip', 'ZIP code', 'text', 'postal-code');
-      zip.inputMode = 'numeric';
-      const msg = el('p', 'text-xs text-stone-400');
-      const send = el('button', 'w-full py-3 rounded-full btn-accent font-bold text-xs uppercase tracking-wider', 'Join the waitlist');
-      send.type = 'submit';
-      form.append(send, msg);
-      open.addEventListener('click', () => { form.hidden = !form.hidden; open.textContent = form.hidden ? 'Join waitlist' : 'Close'; if (!form.hidden) name.focus(); });
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const c = contact.value.trim();
-        if (!name.value.trim() || !(isValidEmail(c) || isValidPhone(c))) { msg.textContent = 'Add your name and an email or phone number.'; return; }
-        send.disabled = true; send.textContent = 'Sending…';
-        try {
-          const res = await fetch(CONFIG.formEndpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            body: JSON.stringify({
-              form: 'in-person waitlist', name: name.value.trim(), contact: c, zip: zip.value.trim(),
-              instrument: instruments[state.instIndex],
-              ...(isValidEmail(c) ? { email: c } : {}),
-              _subject: `In-person waitlist: ${name.value.trim()}${zip.value.trim() ? ' (' + zip.value.trim() + ')' : ''}`,
-            }),
-          });
-          if (!res.ok) throw new Error('HTTP ' + res.status);
-          form.replaceChildren(el('p', 'text-sm text-emerald-200', '✅ You’re on the list. I’ll reach out when in-person lessons open.'));
-          open.hidden = true;
-        } catch (_) {
-          send.disabled = false; send.textContent = 'Join the waitlist';
-          msg.textContent = 'Couldn’t send. Check your connection and try again.';
-        }
-      });
-      card.append(head, form);
-      return card;
-    }
-
-    function chooseFormat(key) {
-      const f = formats[key];
-      state.format = key;
-      state.rate = null;
-
-      document.querySelectorAll('[data-format]').forEach((b) => {
-        const on = b.dataset.format === key;
-        b.classList.toggle('border-red-400', on);
-        b.classList.toggle('bg-red-500/10', on);
-        b.setAttribute('aria-pressed', on);
-      });
-
-      $('page2FormatTitle').textContent = f.page2Title;
-      syncPayChoice();
-      const container = $('rateButtonsContainer');
-      container.replaceChildren();
-      // Formats with plans get a "Per session | Subscription" pill switch; only the chosen group shows
-      const hasPlans = f.rates.some((r) => r.plan);
-      const groups = { single: el('div', 'space-y-2.5'), plan: el('div', 'space-y-2.5') };
-      if (hasPlans) {
-        // Two-option switch with one gradient pill that slides between the options
-        const sw = el('div', 'relative grid grid-cols-2 p-1 rounded-full bg-white/[0.04] border border-white/10');
-        sw.setAttribute('role', 'group');
-        sw.setAttribute('aria-label', 'Pay per session or subscribe');
-        sw.style.touchAction = 'pan-y'; // let sideways swipes reach the switch instead of scrolling
-        const knob = el('div', 'mode-knob accent-grad absolute top-1 bottom-1 left-1 rounded-full shadow-[0_2px_12px_rgba(239,68,68,0.35)]');
-        knob.setAttribute('aria-hidden', 'true');
-        sw.append(knob);
-        const modes = [['single', 'Per session', ''], ['plan', 'Subscription', 'Save 10%']];
-        const pills = modes.map(([mode, text, badge]) => {
-          const b = el('button', 'relative z-10 py-2.5 px-2 rounded-full text-[13px] leading-tight font-semibold transition-colors duration-300 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5');
-          b.type = 'button';
-          b.dataset.rateMode = mode;
-          b.append(text);
-          if (badge) b.append(el('span', 'px-1.5 py-0.5 rounded-full bg-amber-400/20 text-amber-200 text-[10px] font-bold whitespace-nowrap transition-colors duration-300', badge));
-          b.addEventListener('click', () => showMode(mode));
-          sw.append(b);
-          return b;
-        });
-        const note = el('p', 'text-[11px] text-stone-400 -mt-0.5');
-        let current = null;
-        function showMode(mode) {
-          if (mode === current) return;
-          const first = current === null;
-          current = mode;
-          const i = mode === 'plan' ? 1 : 0;
-          knob.style.width = 'calc(50% - 4px)';
-          knob.style.transform = `translateX(${i * 100}%)`;
-          pills.forEach((b) => {
-            const on = b.dataset.rateMode === mode;
-            b.classList.toggle('text-white', on);
-            b.classList.toggle('text-stone-400', !on);
-            b.setAttribute('aria-pressed', on);
-          });
-          groups.single.hidden = mode !== 'single';
-          groups.plan.hidden = mode !== 'plan';
-          // the new options glide in from the side the knob moved towards
-          if (!first) {
-            const g = groups[mode];
-            g.classList.remove('slide-from-left', 'slide-from-right');
-            void g.offsetWidth;
-            g.classList.add(mode === 'plan' ? 'slide-from-right' : 'slide-from-left');
-          }
-          note.textContent = mode === 'plan' ? '4 lessons a month, one a week. Billed monthly, cancel anytime.' : 'Pay for one lesson at a time.';
-        }
-        // swipe left/right on the switch to change it
-        let startX = null;
-        sw.addEventListener('pointerdown', (e) => { startX = e.clientX; });
-        sw.addEventListener('pointerup', (e) => {
-          if (startX === null) return;
-          const dx = e.clientX - startX; startX = null;
-          if (Math.abs(dx) > 30) showMode(dx < 0 ? 'single' : 'plan');
-        });
-        container.append(sw, note);
-        showMode(CONFIG.defaultRateMode === 'plan' ? 'plan' : 'single');
-      }
-      container.append(groups.single, groups.plan);
-      f.rates.forEach((r) => {
-        const btn = el('button', 'rate-btn w-full px-5 py-5 sm:py-4 rounded-2xl border transition flex items-center justify-between gap-3 ' +
-          (r.plan ? 'border-amber-400/30 bg-amber-400/[0.06] hover:border-amber-300' : 'border-white/10 bg-white/[0.03] hover:border-red-400'));
-        btn.type = 'button';
-        btn.setAttribute('aria-pressed', 'false');
-        const label = el('span', 'text-left');
-        label.append(el('span', 'block text-base sm:text-sm font-bold text-white', r.plan ? `Weekly · ${r.minutes} min` : rateLabel(r)));
-        if (r.plan) label.append(el('span', 'block text-[11px] text-amber-200/80', `4 lessons for $${r.price} (instead of $${r.single * 4})`));
-        btn.append(label, el('span', 'shrink-0 text-xl sm:text-base font-extrabold ' + (r.plan ? 'text-amber-200' : 'text-red-300'), `${priceLabel(r)} →`));
-        btn.addEventListener('click', () => chooseRate(r, btn));
-        groups[r.plan ? 'plan' : 'single'].append(btn);
-      });
-
-      updateSubmitState();
-      goToPage(2);
-    }
-
-    /* ---------------- Step 2: length ---------------- */
-    function chooseRate(rate, btn) {
-      setTimeout(renderTimeOptions, 200);
-      setTimeout(() => { readContact(); scheduleTravelCheck(); }, 150);
-      state.rate = rate;
-      $('choiceSummary').textContent = `${formats[state.format].label} • ${rateLabel(rate)} • ${priceLabel(rate)}`;
-      // Plans pick a first lesson date; the same weekday/time repeats each week
-      $('dateLabel').textContent = rate.plan ? 'First lesson date & time (repeats weekly)' : 'Preferred date & time';
-      document.querySelectorAll('.rate-btn').forEach((b) => {
-        const on = b === btn;
-        b.classList.toggle('border-red-400', on);
-        b.classList.toggle('bg-red-500/20', on);
-        b.setAttribute('aria-pressed', on);
-      });
-      updateSubmitState();
-      setTimeout(() => goToPage(3), 120);
-    }
-
-    /* ---------------- Step 3: date & contact ---------------- */
-    function readContact() {
-      state.date  = $('sessionDateInput').value;
-      state.first = $('clientFirst').value.trim();
-      state.last  = $('clientLast').value.trim();
-      state.name  = `${state.first} ${state.last}`.trim();
-      state.street = $('clientStreet').value.trim();
-      state.city   = $('clientCity').value.trim();
-      state.zip    = $('clientZip').value.trim();
-      state.email = $('clientEmail').value.trim();
-      state.phone = $('clientPhone').value.trim();
-      state.notes = $('clientNotes').value.trim();
-      const tv = $('timeInput').value;
-      state.time = $('flexibleTime').checked ? FLEXIBLE : (tv ? clockText(toMin(tv)) : '');
-      state.minor = $('isMinor').checked;
-      state.guardianName = $('guardianName').value.trim();
-      state.guardianPhone = $('guardianPhone').value.trim();
-    }
-
-    function weekdayName(iso) {
-      const [y, m, d] = iso.split('-').map(Number);
-      return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long' });
-    }
-
-    function isWeekend(iso) {
-      const [y, m, d] = iso.split('-').map(Number);
-      const day = new Date(y, m - 1, d).getDay();
-      return day === 0 || day === 6;
-    }
-
-    const toMin = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
-    function clockText(min) {
-      const h = Math.floor(min / 60), m = min % 60;
-      return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
-    }
-
-
-    const timeText = (t) => (t === FLEXIBLE ? 'flexible time' : t);
-
-    const hhmm = (min) => `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`;
-
-    // Earliest and latest start time (minutes after midnight) for a date, leaving room for the lesson
-    function timeWindow(iso) {
-      const h = isWeekend(iso) ? HOURS.weekend : HOURS.weekday;
-      const length = state.rate ? state.rate.minutes : 30;
-      return { first: toMin(h.start), last: toMin(h.end) - length };
-    }
-
-    // Why the picked time can't be used, or null when it's fine
-    function timeProblem() {
-      if (state.time === FLEXIBLE) return null;
-      const v = $('timeInput').value;
-      if (!v) return 'Pick a time';
-      if (!state.date) return null;
-      const t = toMin(v), w = timeWindow(state.date);
-      const day = isWeekend(state.date) ? 'weekends' : 'weekdays';
-      if (t < w.first || t > w.last) return `On ${day}, pick a start time from ${clockText(w.first)} to ${clockText(w.last)}`;
-      return null;
-    }
-
-    function renderTimeOptions() {
-      const iso = $('sessionDateInput').value;
-      const flex = $('flexibleTime').checked;
-      $('timeInput').disabled = !iso || flex;
-      if (iso) {
-        const w = timeWindow(iso);
-        $('timeInput').min = hhmm(w.first); // computers use these; iPhone/iPad ignore them, so we also check below
-        $('timeInput').max = hhmm(w.last);
-      }
-      updateSubmitState();
-    }
-
-    /* ---------------- Payment ---------------- */
-    function syncPayChoice() {
-      if (state.format === 'digital') state.pay = 'online';
-      $('addressBlock').hidden = state.format !== 'inperson';
-    }
-
-    function makeBookingId(iso) {
-      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-      let code = '';
-      for (let i = 0; i < 4; i++) code += chars[Math.floor(Math.random() * chars.length)];
-      return `BD-${iso.slice(5, 7)}${iso.slice(8, 10)}-${code}`;
-    }
-
-    // Travel fee (whole dollars) that's being charged in this booking's online checkout, or 0
-    function onlineTravelFee() {
-      if (state.pay !== 'online' || !needsAddress() || !travel.fee) return 0;
-      const links = CONFIG.travelFeeLinks[state.rate.id];
-      return links && links[travel.fee] ? travel.fee : 0;
-    }
-
-    function paymentUrl(data) {
-      const fee = onlineTravelFee();
-      const base = fee ? CONFIG.travelFeeLinks[state.rate.id][fee] : CONFIG.paymentLinks[state.rate.id];
-      if (!base) return '';
-      const url = new URL(base);
-      if (data.email) url.searchParams.set('prefilled_email', data.email);
-      url.searchParams.set('client_reference_id', data.booking_id);
-      return url.toString();
-    }
-
-    function showPaidBannerIfReturning() {
-      const params = new URLSearchParams(location.search);
-      if (!params.has('paid')) return;
-      if (params.has('plan')) {
-        $('paidBannerText').replaceChildren(
-          'You’re subscribed! Your weekly lessons are set. Stripe has emailed your receipt. ',
-          Object.assign(el('a', 'underline font-semibold', 'Manage or cancel your plan'), { href: CONFIG.planPortal, target: '_blank', rel: 'noopener' }),
-        );
-      }
-      $('paidBanner').hidden = false;
-      history.replaceState(null, '', location.pathname); // tidy the address bar
-    }
-
-    function setNoteOpen(open) {
-      $('clientNotes').hidden = !open;
-      $('noteToggle').setAttribute('aria-expanded', open);
-      $('noteToggle').textContent = open ? '− Hide note' : '+ Add a note (experience, goals, audition date)';
-      if (open) $('clientNotes').focus();
-    }
-
-    /* Remember contact details on this device only (the page works fine without it) */
-    function loadSavedContact() {
+  /* Stay up to date: when the tab opens or returns, compare with version.txt and reload if the site was updated. */
+  (function keepFresh() {
+    if (!v || location.protocol === 'file:') return;
+    let last = 0;
+    async function check() {
+      if (Date.now() - last < 30000) return;
+      last = Date.now();
       try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-        if (!saved) return;
-        // older saves stored one "name" field
-        if (saved.name && !saved.first) {
-          const [first, ...rest] = saved.name.split(' ');
-          saved.first = first;
-          saved.last = rest.join(' ');
-        }
-        [['first', 'clientFirst'], ['last', 'clientLast'], ['email', 'clientEmail'], ['phone', 'clientPhone'],
-         ['street', 'clientStreet'], ['city', 'clientCity'], ['zip', 'clientZip']].forEach(([k, id]) => {
-          if (saved[k] && !$(id).value) $(id).value = saved[k];
-        });
+        const res = await fetch('version.txt?check=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return;
+        const live = (await res.text()).trim();
+        if (!live || live === v) return;
+        let seen = null; try { seen = sessionStorage.getItem('bd-reloaded-for'); } catch (_) {}
+        if (seen === live) return;
+        try { sessionStorage.setItem('bd-reloaded-for', live); } catch (_) {}
+        location.reload();
       } catch (_) {}
     }
-
-    function saveContact() {
-      try {
-        const { first, last, email, phone, street, city, zip } = state;
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({ first, last, email, phone, street, city, zip }));
-      } catch (_) {}
-    }
-
-    function contactProblem() {
-      const { email, phone } = state;
-      if (!email && !phone) return 'Add an email or phone number so I can reach you.';
-      if (email && !isValidEmail(email)) return 'That email doesn’t look quite right.';
-      if (phone && !isValidPhone(phone)) return 'Phone numbers need at least 10 digits.';
-      return null;
-    }
-
-    const isValidZip = (v) => /^\d{5}(-\d{4})?$/.test(v);
-
-    // travel = { status: 'idle'|'checking'|'ok'|'far', miles, fee, method: 'driving'|'estimate' }
-    let travel = { status: 'idle' };
-    const travelCache = new Map();
-    let travelTimer = null, travelSeq = 0;
-
-    function straightMiles(a, b) {
-      const rad = (d) => (d * Math.PI) / 180;
-      const dLat = rad(b[0] - a[0]), dLon = rad(b[1] - a[1]);
-      const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(dLon / 2) ** 2;
-      return 2 * 3958.8 * Math.asin(Math.sqrt(h));
-    }
-
-    async function fetchJson(url, ms = 7000) {
-      const ctl = new AbortController();
-      const t = setTimeout(() => ctl.abort(), ms);
-      try {
-        const res = await fetch(url, { signal: ctl.signal, headers: { Accept: 'application/json' } });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        return await res.json();
-      } finally { clearTimeout(t); }
-    }
-
-    async function measureTravel({ street, city, zip }) {
-      const zip5 = zip.slice(0, 5);
-      const zipCentre = ZIPS[zip5];
-      // 1) find the address on the map
-      let point = null;
-      try {
-        const q = new URLSearchParams({ format: 'json', limit: '1', countrycodes: 'us', street, city, postalcode: zip5 });
-        const hits = await fetchJson('https://nominatim.openstreetmap.org/search?' + q);
-        if (hits[0]) point = [Number(hits[0].lat), Number(hits[0].lon)];
-      } catch (_) { /* fall back below */ }
-      // A match more than 15 miles from the ZIP's centre is probably the wrong place; use the ZIP instead
-      if (point && zipCentre && straightMiles(point, zipCentre) > 15) point = null;
-      if (!point && !zipCentre) return { far: true, miles: null, method: 'zip' }; // ZIP far outside the area
-      const target = point || zipCentre;
-      // 2) driving distance along roads
-      if (point) {
-        try {
-          const o = TRAVEL.origin;
-          const route = await fetchJson(`https://router.project-osrm.org/route/v1/driving/${o[1]},${o[0]};${point[1]},${point[0]}?overview=false`);
-          if (route.code === 'Ok' && route.routes && route.routes[0]) {
-            return { miles: route.routes[0].distance / 1609.344, method: 'driving' };
-          }
-        } catch (_) { /* fall back below */ }
-      }
-      // 3) estimate: straight line x road factor
-      return { miles: straightMiles(TRAVEL.origin, target) * TRAVEL.roadFactor, method: 'estimate' };
-    }
-
-    function travelFee(miles) {
-      return Math.max(0, Math.round(miles) - TRAVEL.freeMiles) * TRAVEL.perMile;
-    }
-
-    function renderTravel() {
-      const box = $('travelInfo');
-      box.hidden = travel.status === 'idle';
-      const tone = {
-        checking: 'border-white/10 bg-white/[0.03] text-stone-300',
-        ok: 'border-emerald-400/30 bg-emerald-500/10 text-emerald-100',
-        far: 'border-red-400/40 bg-red-500/10 text-red-200',
-      }[travel.status] || '';
-      box.className = 'text-[11px] rounded-xl px-3 py-2 border ' + tone;
-      if (travel.status === 'checking') box.textContent = '📍 Checking distance…';
-      if (travel.status === 'ok') {
-        const about = travel.method === 'driving' ? '' : 'about ';
-        const what = travel.method === 'driving' ? 'driving miles' : 'miles (estimate)';
-        box.textContent = `📍 ${about}${travel.miles.toFixed(1)} ${what} · ` +
-          (travel.fee ? `Travel fee $${travel.fee}` : 'No travel fee');
-      }
-      if (travel.status === 'far') {
-        box.replaceChildren(
-          el('span', '', travel.miles
-            ? `🚫 That’s about ${travel.miles.toFixed(1)} miles away. I travel up to ${TRAVEL.maxMiles} miles. `
-            : `🚫 That ZIP code is outside my ${TRAVEL.maxMiles}-mile travel area. `),
-        );
-        const sw = el('button', 'underline font-semibold text-white', 'Book a digital lesson instead');
-        sw.type = 'button';
-        sw.addEventListener('click', () => chooseFormat('digital'));
-        box.append(sw);
-      }
-    }
-
-    function scheduleTravelCheck() {
-      if (state.format !== 'inperson') return;
-      const { street, city, zip } = state;
-      const ready = street.length >= 4 && city && isValidZip(zip);
-      const key = [street, city, zip.slice(0, 5)].join('|').toLowerCase();
-      if (!ready) { travelSeq++; clearTimeout(travelTimer); travel = { status: 'idle' }; renderTravel(); return; }
-      if (travel.key === key && travel.status !== 'idle') return;
-      clearTimeout(travelTimer);
-      if (travelCache.has(key)) { travel = travelCache.get(key); renderTravel(); updateSubmitState(); return; }
-      travel = { status: 'checking', key };
-      renderTravel();
-      updateSubmitState();
-      const seq = ++travelSeq;
-      // wait until typing pauses, so the map services get one request per address
-      travelTimer = setTimeout(async () => {
-        const res = await measureTravel({ street, city, zip });
-        if (seq !== travelSeq) return; // address changed meanwhile
-        const far = res.far || res.miles > TRAVEL.maxMiles;
-        travel = far
-          ? { status: 'far', key, miles: res.miles, method: res.method }
-          : { status: 'ok', key, miles: res.miles, method: res.method, fee: travelFee(res.miles) };
-        travelCache.set(key, travel);
-        renderTravel();
-        updateSubmitState();
-      }, 900);
-    }
-    const needsAddress = () => state.format === 'inperson';
-    const addressOk = () => !needsAddress() || (state.street.length >= 4 && state.city && isValidZip(state.zip));
-    const lessonAddress = () => `${state.street}, ${state.city} ${state.zip}`;
-
-    // Why step 3 (date, time, address) isn't finished yet, or null when it is
-    function whenReason() {
-      const dateOk = state.date && state.date >= earliestBookingISO();
-      if (!state.date) return 'Pick a date to continue';
-      if (!dateOk) return 'Pick a date from tomorrow on';
-      const tp = timeProblem();
-      if (tp) return tp.startsWith('On ') ? 'Change the time to continue' : tp;
-      if (!addressOk()) return 'Add the lesson address';
-      if (needsAddress() && travel.status === 'checking') return 'Checking distance…';
-      if (needsAddress() && travel.status === 'far') return 'Outside my travel area';
-      if (needsAddress() && travel.status !== 'ok') return 'Add the lesson address';
-      return null;
-    }
-
-    function whenSummaryText() {
-      if (!state.rate) return '—';
-      const when = isPlan() ? `Weekly from ${formatDate(state.date)}` : formatDate(state.date);
-      return `${rateLabel(state.rate)} • ${when}, ${timeText(state.time)}`;
-    }
-
-    function updateSubmitState() {
-      readContact();
-      const tp = state.date && $('timeInput').value ? timeProblem() : null;
-      $('timeError').hidden = !tp;
-      $('timeError').textContent = tp || '';
-      $('timeInput').classList.toggle('border-red-400', Boolean(tp));
-      // Step 3
-      const wr = whenReason();
-      $('nextBtn').disabled = Boolean(wr) || !state.rate;
-      $('nextBtn').textContent = wr || 'Continue →';
-
-      // Step 4
-      const problem = contactProblem();
-      const touched = state.email || state.phone;
-      $('contactHint').hidden = !(touched && problem);
-      $('contactHint').textContent = touched && problem ? problem : '';
-
-      const nameOk = state.first && state.last;
-      const guardianOk = !state.minor || (state.guardianName.length >= 2 && isValidPhone(state.guardianPhone));
-      const detailsReason = !nameOk ? 'Add your first and last name'
-        : problem ? (touched ? 'Check your email or phone' : 'Add email or phone to continue')
-        : !guardianOk ? 'Add a parent or guardian name and phone'
-        : null;
-      const ready = state.format && state.rate && !wr && !detailsReason;
-      const btn = $('submitBtn');
-      btn.disabled = !ready;
-      const fee = needsAddress() && travel.status === 'ok' ? travel.fee : 0;
-      const total = state.rate ? state.rate.price + fee : 0;
-      btn.textContent = !ready ? (wr || detailsReason || 'Continue')
-        : isPlan() ? `Start weekly plan • ${priceLabel(state.rate)}`
-        : `Request & pay online • $${total}`;
-      // In-person lessons can also be paid at the lesson
-      const lessonBtn = $('submitLessonBtn');
-      lessonBtn.hidden = !(ready && state.format === 'inperson');
-      lessonBtn.disabled = !ready;
-      lessonBtn.textContent = `Request · pay at the lesson ($${total})`;
-    }
-
-    function bookingSummary() {
-      const f = formats[state.format];
-      return {
-        format: f.label,
-        booking_id: makeBookingId(state.date),
-        replaces_booking: state.correctionOf ? `#${state.correctionOf}` : '',
-        payment: state.pay === 'online' ? 'Online (Stripe)' : 'At the lesson',
-        length: rateLabel(state.rate),
-        price: priceLabel(state.rate),
-        plan: isPlan() ? `Weekly plan: 4 × ${state.rate.minutes} min a month, $${state.rate.price}/month, cancel anytime` : '',
-        weekly_slot: isPlan() ? `${weekdayName(state.date)}s at ${state.time === FLEXIBLE ? 'a flexible time' : state.time}, starting ${formatDate(state.date)}` : '',
-        instrument: instruments[state.instIndex],
-        date: state.date,
-        time: state.time === FLEXIBLE ? 'Flexible' : state.time,
-        first_name: state.first,
-        last_name: state.last,
-        name: state.name,
-        address: needsAddress() ? lessonAddress() : '',
-        // Both links go in the booking email; tap the one for your map app
-        directions_apple_maps: needsAddress() ? `https://maps.apple.com/?daddr=${encodeURIComponent(lessonAddress())}&dirflg=d` : '',
-        directions_google_maps: needsAddress() ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(lessonAddress())}&travelmode=driving` : '',
-        travel_miles: needsAddress() && travel.miles ? `${travel.miles.toFixed(1)} mi (${travel.method === 'driving' ? 'driving' : 'estimate'})` : '',
-        travel_fee: needsAddress() ? (travel.fee ? `$${travel.fee} (${onlineTravelFee() ? 'included in online payment' : 'paid at the lesson'})` : 'None') : '',
-        email: state.email,
-        phone: state.phone,
-        notes: state.notes,
-        under_18: state.minor ? 'Yes' : '',
-        guardian_name: state.minor ? state.guardianName : '',
-        guardian_phone: state.minor ? state.guardianPhone : '',
-      };
-    }
-
-    // "$35" or "$39 ($35 lesson + $4 travel)" for pay-at-lesson messages
-    function feeTotal(data) {
-      const fee = needsAddress() && travel.fee ? travel.fee : 0;
-      return fee ? `$${state.rate.price + fee} ($${state.rate.price} lesson + $${fee} travel)` : data.price;
-    }
-
-    // Save a copy of the request as a row in the booking sheet (Google Apps Script web app).
-    // Fire-and-forget: the email already went out, so a sheet hiccup never blocks the student.
-    function sendToSheet(data) {
-      if (!CONFIG.sheetEndpoint) return;
-      try {
-        fetch(CONFIG.sheetEndpoint, {
-          method: 'POST',
-          mode: 'no-cors',                                   // Apps Script doesn't send CORS headers; we don't need its reply
-          headers: { 'Content-Type': 'text/plain;charset=utf-8' }, // keeps this a "simple" request (no preflight)
-          body: JSON.stringify({ ...data, _gotcha: $('hpField').value }),
-          keepalive: true,
-        }).catch(() => {});
-      } catch (_) {}
-    }
-
-    let sending = false; // blocks a second tap while a request is on its way
-
-    async function submitBooking(e) {
-      e.preventDefault();
-      if (sending) return;
-      // Enter pressed on step 3 moves on instead of sending
-      if (state.page !== LAST_STEP) { if (state.page === 3 && canGoTo(4)) goToPage(4); return; }
-      state.pay = state.format === 'digital' ? 'online' : ((e.submitter && e.submitter.dataset.pay) || 'online');
-      updateSubmitState();
-      if ($('submitBtn').disabled) return;
-
-      const data = bookingSummary();
-      saveContact();
-      const btn = $('submitBtn');
-      const err = $('submitError');
-      err.classList.add('hidden');
-
-      let message;
-      if (CONFIG.formEndpoint) {
-        sending = true;
-        btn.disabled = true;
-        $('submitLessonBtn').disabled = true;
-        (state.pay === 'online' ? btn : $('submitLessonBtn')).textContent = 'Sending…';
-        try {
-          const res = await fetch(CONFIG.formEndpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            // Drop empty fields (Formspree rejects an empty `email`) and add a readable subject line
-            body: JSON.stringify({
-              ...Object.fromEntries(Object.entries(data).filter(([, v]) => v)),
-              ...($('hpField').value ? { _gotcha: $('hpField').value } : {}),
-              _subject: `${state.correctionOf ? `Correction to ${state.correctionOf} → ` : isPlan() ? 'NEW WEEKLY PLAN ' : 'Lesson request '}${data.booking_id}: ${data.instrument}, ${formatDate(data.date)} (${data.payment})`,
-            }),
-          });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          sendToSheet(data);
-          message = state.pay === 'online'
-            ? (isPlan()
-              ? `🎉 Request sent! Start your plan below. You’ll be billed $${state.rate.price} each month until you cancel, and can cancel anytime.`
-              : '🎉 Request sent! Complete your payment below to lock in your lesson.')
-            : `🎉 Request received! Bring ${feeTotal(data)} to your lesson. I’ll reach out to confirm the details.`;
-          if (state.pay === 'online' && travel.fee && needsAddress() && !onlineTravelFee()) message += ` The $${travel.fee} travel fee is paid at the lesson.`;
-        } catch (_) {
-          err.textContent = 'Couldn’t send your request. Check your connection and try again.';
-          err.classList.remove('hidden');
-          updateSubmitState();
-          return;
-        } finally {
-          sending = false;
-        }
-      } else {
-        const details = [
-          `Booking: ${data.booking_id}`,
-          data.replaces_booking && `This replaces booking ${data.replaces_booking}`,
-          `Format: ${data.format}`,
-          `Payment: ${data.payment}`,
-          `Length: ${data.length} — ${data.price}`,
-          data.plan && `Plan: ${data.plan}`,
-          data.weekly_slot && `Weekly slot: ${data.weekly_slot}`,
-          `Instrument focus: ${data.instrument}`,
-          `Preferred date: ${formatDate(data.date)} (${data.date}), ${data.time}`,
-          data.name  && `Name: ${data.name}`,
-          data.address && `Lesson address: ${data.address}`,
-          data.directions_apple_maps && `Directions (Apple Maps / iPhone): ${data.directions_apple_maps}`,
-          data.directions_google_maps && `Directions (Google Maps / Android): ${data.directions_google_maps}`,
-          data.travel_miles && `Distance: ${data.travel_miles}`,
-          data.travel_fee && `Travel fee: ${data.travel_fee}`,
-          data.email && `Email: ${data.email}`,
-          data.phone && `Phone: ${data.phone}`,
-          data.under_18 && `Under 18: yes. Parent/guardian: ${data.guardian_name}, ${data.guardian_phone}`,
-          data.notes && `Note: ${data.notes}`,
-        ].filter(Boolean);
-        const lines = ['Hi! I’d like to book a drumming session.', '', ...details];
-        const subject = `Lesson request: ${data.instrument}, ${formatDate(data.date)}`;
-        window.location.href = `mailto:${CONFIG.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
-        message = `📨 Your email app should open with these details. Hit send to finish, or email ${CONFIG.contactEmail} directly.`;
-      }
-
-      $('outFormat').textContent  = data.format;
-      $('outRate').textContent    = `${data.length} • ${data.price}` + (needsAddress() && travel.fee ? ` + $${travel.fee} travel` : '');
-      $('outFocus').textContent   = data.instrument;
-      $('outDate').textContent    = isPlan() ? `Weekly from ${formatDate(data.date)} • ${data.time}` : `${formatDate(data.date)} • ${data.time}`;
-      $('outContact').textContent = [data.name, data.email, data.phone].filter(Boolean).join(' • ');
-      $('outAddressRow').hidden = !data.address;
-      $('outAddress').textContent = data.address + (data.travel_miles ? ` (${data.travel_miles})` : '');
-      $('successMsg').textContent = message;
-      $('bookingRef').textContent = `Booking #${data.booking_id}`;
-
-      const payUrl = state.pay === 'online' ? paymentUrl(data) : '';
-      $('payBlock').hidden = !payUrl;
-      if (payUrl) {
-        $('payBtn').href = payUrl;
-        const fee = onlineTravelFee();
-        $('payBtn').textContent = isPlan() ? `Start plan · $${state.rate.price}/month →` : `Pay $${state.rate.price + fee} securely →`;
-      } else if (state.pay === 'online' && CONFIG.formEndpoint) {
-        $('successMsg').textContent = '🎉 Request received! I’ll send you a secure payment link with your confirmation.';
-      }
-      if (state.correctionOf) {
-        $('bookingRef').textContent = `Booking #${data.booking_id} (replaces #${state.correctionOf})`;
-        $('successMsg').textContent += ` This replaces booking #${state.correctionOf}. If you already paid for that one, you don’t need to pay again. I’ll sort it out.`;
-      }
-      state.lastBookingId = data.booking_id;
-      state.correctionOf = '';
-      goToPage(SENT_PAGE);
-    }
-
-    function resetBooking() {
-      const keepInst = state.instIndex;
-      state = initialState();
-      state.instIndex = keepInst;
-      $('bookingForm').reset();
-      syncEmptyHints();
-      $('flexibleTime').checked = false;
-      $('sessionDateInput').min = earliestBookingISO();
-      $('guardianBlock').hidden = true;
-      loadSavedContact();
-      renderTimeOptions();
-      syncPayChoice();
-      $('payBlock').hidden = true;
-      setNoteOpen(false);
-      travel = { status: 'idle' };
-      renderTravel();
-      $('submitError').classList.add('hidden');
-      $('rateButtonsContainer').replaceChildren();
-      document.querySelectorAll('[data-format]').forEach((b) => {
-        b.classList.remove('border-red-400', 'bg-red-500/10');
-        b.setAttribute('aria-pressed', 'false');
-      });
-      updateSubmitState();
-      goToPage(1);
-    }
-
-    /* ---------------- Instrument picker ---------------- */
-    const hRail = $('hRail');
-    const hThumb = $('hThumb');
-    let hButtons = [];
-
-    function renderHorizontalPicker() {
-      hButtons = instruments.map((name, i) => {
-        const b = el('button', 'relative z-10 py-2 rounded-full text-[12px] font-semibold transition-colors', name);
-        b.type = 'button';
-        b.setAttribute('role', 'radio');
-        b.addEventListener('click', () => setInstrumentStop(i));
-        b.addEventListener('keydown', (e) => {
-          const map = { ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1 };
-          if (e.key in map) { e.preventDefault(); setInstrumentStop(state.instIndex + map[e.key]); hButtons[state.instIndex].focus(); }
-        });
-        hRail.append(b);
-        return b;
-      });
-    }
-
-    function positionThumb() {
-      const hb = hButtons[state.instIndex];
-      if (hb) {
-        hThumb.style.width = hb.offsetWidth + 'px';
-        hThumb.style.transform = `translateX(${hb.offsetLeft}px)`;
-      }
-    }
-
-    function setInstrumentStop(index) {
-      const i = Math.max(0, Math.min(instruments.length - 1, index));
-      state.instIndex = i;
-      positionThumb();
-      hButtons.forEach((b, j) => {
-        b.setAttribute('aria-checked', j === i);
-        b.tabIndex = j === i ? 0 : -1;
-        b.classList.toggle('text-white', j === i);
-        b.classList.toggle('text-stone-400', j !== i);
-      });
-    }
-
-    function initSlider() {
-      renderHorizontalPicker();
-      // Keep the highlight aligned when the panel resizes (rotation, window resize, font load)
-      new ResizeObserver(positionThumb).observe(hRail);
-      setInstrumentStop(0);
-    }
-
-    /* ---------------- Colour theme switcher ---------------- */
-    let themeIndex = 0;
-
-    function applyTheme(index) {
-      themeIndex = (index + themes.length) % themes.length;
-      const t = themes[themeIndex];
-      document.querySelector('main').dataset.theme = t.id;
-      document.documentElement.dataset.theme = t.id;
-      $('bgLabel').textContent = t.label;
-      try { localStorage.setItem(THEME_KEY, t.id); } catch (_) {}
-    }
-
-    function cycleTheme() { applyTheme(themeIndex + 1); }
-
-    try {
-      const saved = themes.findIndex((t) => t.id === localStorage.getItem(THEME_KEY));
-      if (saved > 0) applyTheme(saved);
-    } catch (_) {}
-
-    /* ---------------- Reviews ---------------- */
-    let reviewStars = 0;
-
-    function renderReviews() {
-      const list = $('reviewsList');
-      list.replaceChildren(...REVIEWS.map((rv) => {
-        const card = el('figure', 'p-3 rounded-2xl bg-black/35 border border-white/10');
-        const stars = el('div', 'text-amber-300 text-xs', '★'.repeat(rv.stars) + '☆'.repeat(5 - rv.stars));
-        stars.setAttribute('aria-label', `${rv.stars} out of 5 stars`);
-        card.append(stars, el('blockquote', 'mt-1 text-[13px] text-stone-200 font-light leading-relaxed', `“${rv.text}”`),
-          el('figcaption', 'mt-1 text-[11px] text-stone-400', `— ${rv.name}`));
-        return card;
-      }));
-      $('reviewsSection').hidden = REVIEWS.length === 0;
-    }
-
-    function syncReviewForm() {
-      document.querySelectorAll('#reviewStars button').forEach((b, i) => {
-        b.className = 'text-3xl leading-none transition ' + (i < reviewStars ? 'text-amber-300' : 'text-stone-600 hover:text-stone-400');
-        b.setAttribute('aria-checked', i + 1 === reviewStars);
-      });
-      const ready = reviewStars > 0 && $('reviewName').value.trim() && $('reviewText').value.trim().length >= 3;
-      $('reviewSubmit').disabled = !ready;
-      $('reviewSubmit').textContent = !reviewStars ? 'Pick a rating' : ready ? 'Send review' : 'Add your name and review';
-    }
-
-    function openReview() {
-      $('reviewFields').hidden = false;
-      $('reviewThanks').hidden = true;
-      $('reviewError').classList.add('hidden');
-      if (!$('reviewName').value && state.first) $('reviewName').value = `${state.first} ${state.last.charAt(0)}${state.last ? '.' : ''}`.trim();
-      syncReviewForm();
-      openDialog($('reviewDialog'));
-    }
-
-    async function submitReview(e) {
-      e.preventDefault();
-      syncReviewForm();
-      if ($('reviewSubmit').disabled) return;
-      const name = $('reviewName').value.trim(), text = $('reviewText').value.trim();
-      const btn = $('reviewSubmit');
-      btn.disabled = true; btn.textContent = 'Sending…';
-      try {
-        const res = await fetch(CONFIG.formEndpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({
-            form: 'review',
-            rating: `${reviewStars} / 5`,
-            name, review: text,
-            ok_to_publish: $('reviewConsent').checked ? 'Yes' : 'No',
-            ...($('reviewHp').value ? { _gotcha: $('reviewHp').value } : {}),
-            _subject: `New review: ${'★'.repeat(reviewStars)} from ${name}`,
-          }),
-        });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        $('reviewForm').reset();
-        reviewStars = 0;
-        $('reviewFields').hidden = true;
-        $('reviewThanks').hidden = false;
-      } catch (_) {
-        $('reviewError').textContent = 'Couldn’t send your review. Check your connection and try again.';
-        $('reviewError').classList.remove('hidden');
-        syncReviewForm();
-      }
-    }
-
-    function initReviews() {
-      $('reviewStars').replaceChildren(...[1, 2, 3, 4, 5].map((n) => {
-        const b = el('button', '', '★');
-        b.type = 'button';
-        b.setAttribute('role', 'radio');
-        b.setAttribute('aria-label', `${n} star${n > 1 ? 's' : ''}`);
-        b.addEventListener('click', () => { reviewStars = n; syncReviewForm(); });
-        return b;
-      }));
-      ['reviewName', 'reviewText'].forEach((id) => $(id).addEventListener('input', syncReviewForm));
-      $('reviewForm').addEventListener('submit', submitReview);
-      document.querySelectorAll('[data-open-review]').forEach((b) => b.addEventListener('click', openReview));
-      renderReviews();
-      // A link like .../?review opens the form straight away (handy to text students after a lesson)
-      const params = new URLSearchParams(location.search);
-      if (params.has('review')) {
-        history.replaceState(null, '', location.pathname);
-        openReview();
-      }
-    }
-
-    /* ---------------- Explore button ---------------- */
-    function highlightServices() {
-      goToPage(1);
-      const panel = $('bookingPanel');
-      if (window.matchMedia('(max-width: 1023px)').matches) {
-        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-      panel.classList.add('ring-2', 'ring-red-500/60');
-      setTimeout(() => panel.classList.remove('ring-2', 'ring-red-500/60'), 900);
-    }
-
-    /* ---------------- Wire up ---------------- */
-    if (CONFIG.lessonsEnabled) { $('lessonsSection').style.display = ''; $('featuredClip').parentElement.style.display = 'none'; }
-    if (!CONFIG.inPersonEnabled) document.querySelectorAll('[data-inperson-only]').forEach((n) => { n.hidden = true; });
-    renderFormats();
-    initSlider();
-    $('sessionDateInput').min = earliestBookingISO();
-    renderTimeOptions();
-    loadSavedContact();
-    // Faint "Pick a date / Pick a time" hints while the native pickers are empty (iPhone shows them blank)
-    function syncEmptyHints() {
-      document.querySelectorAll('[data-empty-hint]').forEach((h) => { h.hidden = Boolean($(h.dataset.emptyHint).value); });
-    }
-    ['sessionDateInput', 'timeInput'].forEach((id) => ['input', 'change'].forEach((ev) => $(id).addEventListener(ev, syncEmptyHints)));
-    syncEmptyHints();
-    // Site version in the footer (same number the update check uses)
-    const siteVersion = document.querySelector('meta[name="site-version"]')?.content || '';
-    document.querySelectorAll('[data-site-version]').forEach((n) => { n.textContent = siteVersion && `Version ${siteVersion}`; });
-    document.querySelectorAll('[data-questions-link]').forEach((a) => { a.href = `mailto:${CONFIG.contactEmail}?subject=${encodeURIComponent('Question about drum lessons')}`; });
-    $('noteToggle').addEventListener('click', () => setNoteOpen($('clientNotes').hidden));
-    $('sessionDateInput').addEventListener('input', renderTimeOptions);
-    $('timeInput').addEventListener('input', updateSubmitState);
-    $('timeInput').addEventListener('change', updateSubmitState);
-    $('flexibleTime').addEventListener('change', renderTimeOptions);
-    $('nextBtn').addEventListener('click', () => goToPage(4));
-    $('page3').addEventListener('keydown', (e) => {
-      if (e.key !== 'Enter' || e.target.tagName === 'TEXTAREA' || e.target.type === 'checkbox') return;
-      e.preventDefault();
-      if (!$('nextBtn').disabled) goToPage(4);
-    });
-    $('forgetBtn').addEventListener('click', () => {
-      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
-      ['clientFirst', 'clientLast', 'clientEmail', 'clientPhone', 'clientStreet', 'clientCity', 'clientZip'].forEach((id) => { $(id).value = ''; });
-      $('forgetBtn').parentElement.textContent = 'Your saved details were cleared from this device.';
-      updateSubmitState();
-    });
-    $('paidBannerClose').addEventListener('click', () => { $('paidBanner').hidden = true; });
-    function openDialog(d) {
-      if (typeof d.showModal === 'function') { d.showModal(); return; }
-      // Older browsers (iOS < 15.4): show it pinned on top of the page instead
-      Object.assign(d.style, { position: 'fixed', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', zIndex: '100', margin: '0', maxHeight: '90vh', overflow: 'auto' });
-      d.setAttribute('open', '');
-    }
-    function closeDialog(d) { if (typeof d.close === 'function') d.close(); else d.removeAttribute('open'); }
-
-    document.querySelectorAll('[data-open-policy]').forEach((b) => b.addEventListener('click', () => openDialog($('policyDialog'))));
-    ['policyClose', 'policyOk'].forEach((id) => $(id).addEventListener('click', () => closeDialog($('policyDialog'))));
-    document.querySelectorAll('dialog').forEach((d) => {
-      // Close when tapping the dark area around the dialog
-      d.addEventListener('click', (e) => { if (e.target === d) closeDialog(d); });
-      d.querySelectorAll('[data-close-dialog]').forEach((b) => b.addEventListener('click', () => closeDialog(d)));
-    });
-    initReviews();
-    syncPayChoice();
-    showPaidBannerIfReturning();
-
-    document.querySelectorAll('[data-go]').forEach((b) =>
-      b.addEventListener('click', () => goToPage(Number(b.dataset.go))));
-    document.querySelectorAll('[data-step-dot]').forEach((b) =>
-      b.addEventListener('click', () => goToPage(Number(b.dataset.stepDot))));
-
-    ['sessionDateInput', 'clientFirst', 'clientLast', 'clientEmail', 'clientPhone', 'clientNotes',
-     'clientStreet', 'clientCity', 'clientZip'].forEach((id) =>
-      $(id).addEventListener('input', updateSubmitState));
-    ['clientStreet', 'clientCity', 'clientZip'].forEach((id) =>
-      $(id).addEventListener('input', () => { readContact(); scheduleTravelCheck(); }));
-    $('clientPhone').addEventListener('blur', (e) => { e.target.value = formatUSPhone(e.target.value); updateSubmitState(); });
-    $('guardianPhone').addEventListener('blur', (e) => { e.target.value = formatUSPhone(e.target.value); updateSubmitState(); });
-    $('isMinor').addEventListener('change', () => {
-      $('guardianBlock').hidden = !$('isMinor').checked;
-      if ($('isMinor').checked) $('guardianName').focus();
-      updateSubmitState();
-    });
-    ['guardianName', 'guardianPhone'].forEach((id) => $(id).addEventListener('input', updateSubmitState));
-
-    $('bookingForm').addEventListener('submit', submitBooking);
-    $('bookAnotherBtn').addEventListener('click', resetBooking);
-    $('editBookingBtn').addEventListener('click', () => {
-      state.correctionOf = state.lastBookingId;
-      updateSubmitState();
-      goToPage(4);
-    });
-    $('bgSwitchBtn').addEventListener('click', cycleTheme);
-
-    updateSubmitState();
-    goToPage(1, { focus: false });
-
-    /* ---------------- Stay up to date (version.txt must match the site-version meta tag) ----------------
-       Phones often restore an old copy of an open tab. When the page is opened or comes back
-       to the foreground, check the published copy; if it's newer, reload (or, mid-booking,
-       offer a Refresh button so nothing typed is lost). */
-    (function keepFresh() {
-      const mine = document.querySelector('meta[name="site-version"]')?.content;
-      if (!mine || location.protocol === 'file:') return;
-      let lastCheck = 0;
-
-      const busy = () => state.page > 1 || [...document.querySelectorAll('dialog')].some((d) => d.open);
-
-      function offerRefresh() {
-        if ($('updateBanner')) return;
-        const bar = el('div', 'fixed bottom-4 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-md px-4 py-3 rounded-2xl bg-[#1C1212]/95 border border-amber-400/40 backdrop-blur-xl text-amber-100 text-xs font-medium shadow-2xl flex items-center gap-3');
-        bar.id = 'updateBanner';
-        bar.setAttribute('role', 'status');
-        const btn = el('button', 'shrink-0 px-3 py-1.5 rounded-full btn-accent font-bold', 'Refresh');
-        btn.type = 'button';
-        btn.addEventListener('click', () => location.reload());
-        bar.append(el('span', 'flex-1', 'A newer version of this page is available.'), btn);
-        document.body.append(bar);
-      }
-
-      async function check() {
-        if (Date.now() - lastCheck < 30000) return;
-        lastCheck = Date.now();
-        try {
-          // version.txt is a few bytes, so this doesn't re-download the page on every visit
-          const res = await fetch('version.txt?check=' + Date.now(), { cache: 'no-store' });
-          if (!res.ok) return;
-          const live = (await res.text()).trim();
-          if (!live || live === mine) return;
-          if (busy()) { offerRefresh(); return; }
-          // Safety net: reload at most once per published version, so a mismatch can't loop
-          let reloadedFor = null;
-          try { reloadedFor = sessionStorage.getItem('bd-reloaded-for'); } catch (_) {}
-          if (reloadedFor === live) return;
-          try { sessionStorage.setItem('bd-reloaded-for', live); } catch (_) {}
-          location.reload();
-        } catch (_) { /* offline: try again next time */ }
-      }
-
-      setTimeout(check, 1500);
-      window.addEventListener('pageshow', (e) => { if (e.persisted) { lastCheck = 0; check(); } });
-      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
-    })();
-  </script>
+    setTimeout(check, 1500);
+    window.addEventListener('pageshow', (e) => { if (e.persisted) { last = 0; check(); } });
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+  })();
+})();
+</script>
 </body>
 </html>

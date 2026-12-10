@@ -1,6 +1,6 @@
-/** Tailwind scans index.html (markup and the class names used in its script) to build assets/site.css. */
+/** Tailwind scans lessons-archive.html (markup and the class names used in its script) to build assets/site.css. */
 module.exports = {
-  content: ['./index.html'],
+  content: ['./lessons-archive.html'],
   theme: { extend: {} },
   plugins: [],
 };

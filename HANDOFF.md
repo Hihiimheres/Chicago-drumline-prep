@@ -1,6 +1,8 @@
 # Boston Drumming Co. — handoff
 
-**State as of Dec 10, 2026.** Online drumline lessons (snare, tenors, bass, cymbals) over Zoom / FaceTime, booked and paid at **https://bostondrumming.com**. In-person lessons in Chicagoland are switched off for now ("coming soon" + waitlist).
+**Update (Dec 10, 2026, later):** the home page (`index.html`) is now a notebook-style practice log (clips, journey, tempo log, 40 rudiments); edit the `CLIPS` / `JOURNEY` / `TEMPO` / `DONE` lists in its script. The full lessons + booking page is kept in `lessons-archive.html` (noindex); to bring lessons back, copy it over `index.html` and bump the version. Design context: `PRODUCT.md`; design skill: `.claude/skills/impeccable/`.
+
+**Lessons state before that change:** Online drumline lessons (snare, tenors, bass, cymbals) over Zoom / FaceTime, booked and paid at **https://bostondrumming.com**. In-person lessons in Chicagoland are switched off for now ("coming soon" + waitlist).
 
 ## Where everything lives
 
