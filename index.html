@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("bd-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}document.documentElement.classList.add("js")})()</script>
 <!-- Bump on every update: open pages compare this with version.txt and refresh -->
-<meta name="site-version" content="2026-12-10.8">
+<meta name="site-version" content="2026-12-10.9">
 <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
 <link rel="manifest" href="site.webmanifest">
@@ -45,10 +45,10 @@ a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--red)}
 .book::before{content:"";position:absolute;left:clamp(32px,6vw,86px);top:0;bottom:0;width:2px;background:color-mix(in srgb,var(--red) 45%,transparent)}
 .holes{position:absolute;left:10px;top:60px;bottom:60px;display:flex;flex-direction:column;justify-content:space-around}
 .holes i{width:16px;height:16px;border-radius:50%;background:var(--desk);box-shadow:inset 0 2px 3px #000a}
-@media(max-width:640px){.top .sticking{display:none}.right,.right nav{width:100%}.right nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:4px 18px;padding-bottom:2px}.right nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap}.mode{font-size:21px;padding:0 10px;bottom:max(10px,env(safe-area-inset-bottom))}.holes{display:none}.book{padding-left:clamp(40px,10vw,56px)}}
-.bar{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.bar{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}
+@media(max-width:640px){.top .sticking{display:none}.brand{flex:1;min-width:0}.bar nav{order:3;width:100%;margin-left:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:4px 18px;padding-bottom:2px}.bar nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap}.holes{display:none}.book{padding-left:clamp(40px,10vw,56px)}}
+.bar nav{margin-left:auto}
 .brand{display:inline-block;background:var(--ink);color:var(--paper);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;text-decoration:none}
-.right{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
 nav{display:flex;flex-wrap:wrap;gap:4px 22px;font:700 26px Caveat,cursive}
 nav a{text-decoration:none;padding:2px 2px;border-bottom:2.5px solid transparent;transition:border-color .2s}
 nav a:hover{border-color:var(--red)}
@@ -129,9 +129,15 @@ h2::after{content:"";display:block;height:4px;margin-top:6px;background:var(--re
 .js h2.in::after{transform:scaleX(1)}
 /* ---- nav: sticks to the top, current section is underlined ---- */
 .bar{position:sticky;top:0;z-index:5;margin:-8px -8px 0;padding:10px 8px;background:var(--paper);border-bottom:1.5px solid var(--rule)}
-nav a[aria-current=true]{border-color:var(--red)}
-.mode{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:20;box-shadow:0 8px 18px -8px #000a;font:700 26px Caveat,cursive;background:var(--card);border:2.5px solid var(--rule);color:var(--ink);border-radius:999px;padding:0 14px;cursor:pointer;line-height:1.5;transition:border-color .2s,background .2s}
+.mode{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;padding:0;cursor:pointer;color:var(--ink);background:var(--card);border:2px solid var(--rule);box-shadow:0 2px 6px -2px #0005;transition:border-color .2s,transform .35s var(--ease),background-color .2s}
 .mode:hover{border-color:var(--red)}
+.mode:active{transform:scale(.92)}
+.mode svg{grid-area:1/1;transition:transform .5s var(--ease),opacity .25s}
+.i-sun{opacity:0;transform:rotate(-70deg) scale(.5);transform-origin:center}
+[data-theme=dark] .i-sun{opacity:1;transform:none}
+[data-theme=dark] .i-moon{opacity:0;transform:rotate(70deg) scale(.5)}
+.i-moon,.i-sun{transform-box:fill-box;transform-origin:center;transition:transform .5s var(--ease),opacity .25s}
+nav a[aria-current=true]{border-color:var(--red)}
 /* ---- clips settle in as they scroll into view (a list appearing as a list) ---- */
 .js .grid .taped{opacity:0;translate:0 26px;transition:opacity .6s var(--ease),translate .7s var(--ease),transform .3s var(--ease),box-shadow .3s}
 .js .grid .taped.in{opacity:1;translate:0 0}
@@ -140,14 +146,13 @@ nav a[aria-current=true]{border-color:var(--red)}
 </style>
 </head>
 <body>
-<button class="mode" id="modeBtn" type="button" aria-pressed="false" aria-label="Dark mode">☾ Night</button>
+
 <div class="book"><div class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
 <div class="bar">
  <a class="brand" href="./">Boston Drumming Co. · Practice log</a>
- <div class="right">
  <nav aria-label="Sections" id="nav"><a href="#clips" id="clipsLink" hidden>Past weeks</a><a href="#tempo">Tempo</a><a href="#rudiments">Rudiments</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
- </div>
+ <button class="mode" id="modeBtn" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Dark mode"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="i-moon"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></g><g class="i-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button>
 </div>
 
 <header class="top">
@@ -269,8 +274,8 @@ const SOCIALS = [];
       if (save) { root.classList.add('theming'); setTimeout(() => root.classList.remove('theming'), 450); }
       root.dataset.theme = t;
       btn.setAttribute('aria-pressed', String(t === 'dark'));
-      btn.textContent = t === 'dark' ? '☀ Day' : '☾ Night';
-      btn.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      const lbl = t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+      btn.setAttribute('aria-label', lbl); btn.title = lbl;
       if (meta) meta.content = t === 'dark' ? '#0f0e0d' : '#2a2622';
       if (save) { try { localStorage.setItem('bd-theme', t); } catch (_) {} }
     }
