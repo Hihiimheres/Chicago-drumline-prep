@@ -2,6 +2,8 @@
 
 Live site: https://bostondrumming.com/ (GitHub Pages, served from `main`; the domain is registered at Cloudflare, and the `CNAME` file tells GitHub Pages to serve it. The old hihiimheres.github.io/Chicago-drumline-prep address forwards here).
 
+**Picking this project up? Start with [HANDOFF.md](HANDOFF.md)** (how the site, booking Sheet, Stripe and domain fit together, and what's left to do).
+
 ## What's here
 
 | Path | What it is |
