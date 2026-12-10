@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("bd-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}document.documentElement.classList.add("js")})()</script>
 <!-- Bump on every update: open pages compare this with version.txt and refresh -->
-<meta name="site-version" content="2026-12-10.7">
+<meta name="site-version" content="2026-12-10.8">
 <link rel="icon" type="image/svg+xml" href="brand/logo-mark.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="brand/favicon-48.png">
 <link rel="manifest" href="site.webmanifest">
@@ -45,7 +45,7 @@ a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--red)}
 .book::before{content:"";position:absolute;left:clamp(32px,6vw,86px);top:0;bottom:0;width:2px;background:color-mix(in srgb,var(--red) 45%,transparent)}
 .holes{position:absolute;left:10px;top:60px;bottom:60px;display:flex;flex-direction:column;justify-content:space-around}
 .holes i{width:16px;height:16px;border-radius:50%;background:var(--desk);box-shadow:inset 0 2px 3px #000a}
-@media(max-width:640px){.right,.right nav{width:100%}.right nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:4px 18px;padding-bottom:2px}.right nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap}.mode{font-size:21px;padding:0 10px;bottom:max(10px,env(safe-area-inset-bottom))}.holes{display:none}.book{padding-left:clamp(40px,10vw,56px)}}
+@media(max-width:640px){.top .sticking{display:none}.right,.right nav{width:100%}.right nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:4px 18px;padding-bottom:2px}.right nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap}.mode{font-size:21px;padding:0 10px;bottom:max(10px,env(safe-area-inset-bottom))}.holes{display:none}.book{padding-left:clamp(40px,10vw,56px)}}
 .bar{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
 .brand{display:inline-block;background:var(--ink);color:var(--paper);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;text-decoration:none}
 .right{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
@@ -103,6 +103,11 @@ td:nth-child(n+2){color:var(--red);width:22%}
 .rud i{width:19px;height:19px;border:2.5px solid var(--ink);border-radius:3px;flex:none;display:grid;place-items:center;color:var(--red);font:700 24px/1 Caveat,cursive;font-style:normal}
 .rud li.done{color:var(--red)}
 .rud li.done i{border-color:var(--red)}
+details summary{list-style:none;cursor:pointer;font:700 26px Caveat,cursive;color:var(--ink);display:inline-block;border:2.5px solid var(--rule);border-radius:999px;padding:0 16px;margin-top:14px}
+details summary::-webkit-details-marker{display:none}
+details summary:hover{border-color:var(--red)}
+details[open] summary::after{content:" ▴"}
+@media(min-width:641px){details summary{display:none}}
 .count{font:700 30px Caveat,cursive;color:var(--red);margin-top:8px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px}
 @media(max-width:860px){.about{grid-template-columns:1fr}}
@@ -161,7 +166,7 @@ nav a[aria-current=true]{border-color:var(--red)}
 <section class="sec" id="tempo" aria-labelledby="tempoH"><h2 id="tempoH">Tempo log</h2><p class="note">Where I started, where I am, where I'm going. Blanks get filled in as I measure them.</p>
  <div class="tablewrap"><table><thead><tr><th scope="col">Rudiment</th><th scope="col">Started</th><th scope="col">Now</th><th scope="col">Goal</th></tr></thead><tbody id="tempoRows"></tbody></table></div></section>
 
-<section class="sec" id="rudiments" aria-labelledby="rudH"><h2 id="rudH">The 40 rudiments</h2><p class="note">Checked off once it's clean at tempo.</p><p class="count" id="rudCount"></p><ul class="rud" id="rud"></ul></section>
+<section class="sec" id="rudiments" aria-labelledby="rudH"><h2 id="rudH">The 40 rudiments</h2><p class="note">Checked off once it's clean at tempo.</p><p class="count" id="rudCount"></p><details id="rudDet"><summary>Show all 40</summary><ul class="rud" id="rud"></ul></details></section>
 
 <section class="sec" id="about" aria-labelledby="aboutH"><h2 id="aboutH">Notes from the band room</h2>
  <div class="about"><div class="card"><h3>3 years marching</h3><p>Drumline fundamentals, sectionals and show rehearsals.</p></div>
@@ -251,6 +256,7 @@ const SOCIALS = [];
     if (done) li.append(h('span', 'sr-only', ' (done)'));
     $('rud').append(li);
   });
+  if (matchMedia('(min-width: 641px)').matches) $('rudDet').open = true;
   $('rudCount').textContent = DONE.length + ' of ' + RUDIMENTS.length + (DONE.length ? '' : ': working through them now');
 
   SOCIALS.forEach((s) => { const a = h('a', '', s.label); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; $('socials').append(a); });
